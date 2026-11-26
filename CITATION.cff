@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these scripts or results, please cite this repository and the original data sources."
+title: "Lemula research"
+type: software
+authors:
+  - family-names: Polani
+    given-names: Dani
+repository-code: "https://github.com/dani-polani/lemula-research"
+url: "https://lemula.app"
+license:
+  - MIT
+  - CC-BY-4.0
+  - CC-BY-SA-4.0
+keywords:
+  - linguistics
+  - phonology
+  - linguistic typology
+  - constructed languages
