@@ -8,8 +8,8 @@ Inputs (fetch.sh downloads them and checks their SHA-256):
     phoible.csv     github.com/phoible/dev data/phoible.csv, commit 614c823 (PHOIBLE 2.0 with fixes to 2026-09-08).
     languages.csv   github.com/glottolog/glottolog-cldf cldf/languages.csv, tag v5.3 (Glottolog 5.3).
     wals-dir        github.com/cldf-datasets/wals cldf/{values,languages,codes}.csv, v2020.6.
-<out_json>, if given, receives the compact data file an interactive chart would load; counts.md reports its size
-either way. Standard library only. A rerun on the same inputs writes the same files byte for byte.
+<out_json>, if given, receives the data of the inventory checker (counts.md §8 lists the same data and its size
+either way). Standard library only. A rerun on the same inputs writes the same files byte for byte.
 
 Units of counting:
     inventory  one PHOIBLE inventory (one description of one lect); 3,020 in all.
@@ -1251,38 +1251,104 @@ def section_upsid(r: Report, invs: dict[int, Inventory]) -> None:
 
 # ---------------------------------------------------------------- widget data
 
+@dataclass(frozen=True)
+class ChartSound:
+    """A sound on the interactive chart. `symbol` is standard IPA with tie bars, as readers type it; `base` is the
+    sound key it stands for (NFD, no tie bars). A language has the sound when it has `base` in any form and, if
+    `modifier` is set, in a form with that modifier (pʰ: any aspirated p). A click stands for every click of its
+    place, whatever its accompaniment (kǃ, ŋǃ, ǃʰ...)."""
+    symbol: str
+    base: str
+    modifier: Optional[str] = None
+
+    @property
+    def is_vowel(self) -> bool:
+        return any(ch in VOWEL_LETTERS for ch in self.base)
+
+
+def chart_sound(symbol: str, base: Optional[str] = None, modifier: Optional[str] = None) -> ChartSound:
+    return ChartSound(unicodedata.normalize("NFC", symbol), normalize_symbol(base if base is not None else symbol),
+                      modifier)
+
+
+def plain_sounds(symbols: str) -> list[ChartSound]:
+    return [chart_sound(symbol) for symbol in symbols.split()]
+
+
+# The pulmonic consonants and the vowels of the IPA chart, then the sounds the chart leaves out that inventories
+# often have: the sounds of the inventory checker in the article on lemula.app.
+CHART_SOUNDS: list[ChartSound] = [
+    *plain_sounds("p b t d ʈ ɖ c ɟ k ɡ q ɢ ʔ m ɱ n ɳ ɲ ŋ ɴ ʙ r ʀ ⱱ ɾ ɽ"),
+    *plain_sounds("ɸ β f v θ ð s z ʃ ʒ ʂ ʐ ç ʝ x ɣ χ ʁ ħ ʕ h ɦ ɬ ɮ ʋ ɹ ɻ j ɰ l ɭ ʎ ʟ"),
+    *[chart_sound(f"{stop}͡{fricative}", stop + fricative)
+      for stop, fricative in [("t", "s"), ("d", "z"), ("t", "ʃ"), ("d", "ʒ"), ("t", "ɕ"), ("d", "ʑ"), ("ʈ", "ʂ"),
+                              ("ɖ", "ʐ"), ("c", "ç"), ("ɟ", "ʝ"), ("p", "f"), ("t", "ɬ")]],
+    *plain_sounds("w ʍ ɥ"),
+    chart_sound("k͡p", "kp"),
+    chart_sound("ɡ͡b", "ɡb"),
+    *plain_sounds("ɓ ɗ ʄ ɠ ʘ ǀ ǃ ǂ ǁ"),
+    *[chart_sound(f"{base}ʰ", base.replace("͡", ""), ASPIRATED) for base in ["p", "t", "k", "t͡s", "t͡ʃ"]],
+    *[chart_sound(f"{base}ʼ", base.replace("͡", ""), EJECTIVE) for base in ["p", "t", "k", "q", "t͡s", "t͡ʃ"]],
+    *[chart_sound(f"{base}ˤ", base, "ˤ") for base in ["t", "d", "s", "ð"]],
+    *plain_sounds("i y ɨ ʉ ɯ u ɪ ʏ ʊ e ø ɘ ɵ ɤ o ə ɛ œ ɜ ɞ ʌ ɔ æ ɐ a ɶ ɑ ɒ"),
+    *[chart_sound(f"{vowel}̃", vowel, NASALIZED) for vowel in ["i", "e", "ɛ", "a", "ɔ", "o", "u", "ɨ"]],
+]
+
+# A partner is a sound that languages with the first sound almost always have, more often than languages of the
+# same size do: large inventories have more of every sound, so a rare sound would otherwise "need" s, b and d.
+PARTNER_SHARE = 0.9
+PARTNER_OVER_SIZE = 1.1
+PARTNER_MIN_LANGUAGES = 30
+SIZE_BINS = 10
+
+
+def has_chart_sound(inv: Inventory, sound: ChartSound) -> bool:
+    if any(ch in CLICK_LETTERS for ch in sound.base):
+        return any(sound.base in key for key in inv.consonant_keys)
+    if sound.modifier is None:
+        return sound.base in inv.roots
+    return any(root_key(key, segment_class) == sound.base and sound.modifier in key
+               for segment_class, keys in (("consonant", inv.consonant_keys), ("vowel", inv.vowel_keys))
+               for key in keys)
+
+
+def size_bin_of(langs: list[Language]) -> list[int]:
+    """Each language's tenth of inventory size (consonants plus vowel qualities), ties kept in one bin."""
+    sizes = sorted(l.inv.consonant_count + l.inv.quality_count for l in langs)
+    edges = [sizes[len(sizes) * k // SIZE_BINS] for k in range(1, SIZE_BINS)]
+    return [sum(l.inv.consonant_count + l.inv.quality_count >= edge for edge in edges) for l in langs]
+
+
 def widget_data(langs: list[Language]) -> dict:
     n = len(langs)
-    roots: Counter = Counter()
-    for l in langs:
-        roots.update(l.inv.roots)
-    keys = key_counts(langs)
-    top_roots = ranked(roots, 150)
-    top_keys = ranked(keys, 150)
-    pairs = []
-    for _, label, x, y in PAIR_TESTS:
-        with_x = [l for l in langs if x(l)]
-        pairs.append([label, len(with_x), sum(1 for l in with_x if y(l))])
+    holders = {sound.symbol: {i for i, l in enumerate(langs) if has_chart_sound(l.inv, sound)}
+               for sound in CHART_SOUNDS}
+    is_vowel = {sound.symbol: sound.is_vowel for sound in CHART_SOUNDS}
+    bins = size_bin_of(langs)
+    bin_sizes = Counter(bins)
     partners: dict[str, list] = {}
-    root_sets = [l.inv.roots for l in langs]
-    for x in top_roots:
-        with_x = [s for s in root_sets if x in s]
+    for x, with_x in holders.items():
+        if len(with_x) < PARTNER_MIN_LANGUAGES:
+            continue
+        x_per_bin = Counter(bins[i] for i in with_x)
         found = []
-        for y in top_roots:
-            if y == x:
-                continue
-            both = sum(1 for s in with_x if y in s)
-            if both / len(with_x) >= 0.9 and both / len(with_x) - roots[y] / n >= 0.1:
-                found.append([display(y), both])
+        for y, with_y in holders.items():
+            both = len(with_x & with_y)
+            y_per_bin = Counter(bins[i] for i in with_y)
+            expected = sum(x_count * y_per_bin[b] / bin_sizes[b] for b, x_count in x_per_bin.items())
+            if (y != x and is_vowel[y] == is_vowel[x] and both / len(with_x) >= PARTNER_SHARE
+                    and both >= PARTNER_OVER_SIZE * expected):
+                found.append([y, both])
         if found:
-            partners[display(x)] = found
+            partners[x] = found
     return {
-        "source": "PHOIBLE 2.0 (phoible/dev 614c823), one inventory per Glottolog 5.3 language; CC BY-SA 3.0",
+        "source": "Adapted from PHOIBLE 2.0 (Moran & McCloy 2019, phoible/dev 614c823, CC BY-SA 3.0), one inventory "
+                  "per Glottolog 5.3 language. Licence: CC BY-SA 4.0.",
         "languages": n,
-        "roots": [[display(k), roots[k]] for k in top_roots],
-        "sounds": [[display(k), keys[k]] for k in top_keys],
-        "pairs": pairs,
+        "sounds": {symbol: len(with_sound) for symbol, with_sound in holders.items()},
         "partners": partners,
+        "consonants": sorted(Counter(l.inv.consonant_count for l in langs).items()),
+        "vowelQualities": sorted(Counter(l.inv.quality_count for l in langs).items()),
     }
 
 
@@ -1301,7 +1367,7 @@ def section_widget(r: Report, data: dict) -> None:
         "level 9.")
     r.w()
     rows = []
-    for part in ("roots", "sounds", "pairs", "partners"):
+    for part in ("sounds", "partners", "consonants", "vowelQualities"):
         blob = compact(data[part])
         entries = len(data[part]) if part != "partners" else sum(len(v) for v in data[part].values())
         rows.append([part, entries, len(blob), gz_size(blob)])
@@ -1311,9 +1377,19 @@ def section_widget(r: Report, data: dict) -> None:
     r.w()
     r.w(f"SHA-256 of the whole file: `{hashlib.sha256(whole).hexdigest()}`.")
     r.w()
-    r.w("roots = top 150 sounds in any form with language counts; sounds = top 150 exact forms; pairs = the X → Y "
-        "tests of section 5 (n with X, n with both); partners = for each of the top 150 roots, the roots Y with "
-        "P(Y | X) ≥ 90% and at least 10 points above P(Y).")
+    r.w(f"sounds = the {len(CHART_SOUNDS)} sounds of the chart with the number of languages that have each (any form; "
+        "pʰ = any aspirated p, ĩ = any nasal i, a click = any click of that place); partners = for each sound in at "
+        f"least {PARTNER_MIN_LANGUAGES} languages, the sounds Y of the same kind (consonant or vowel) with P(Y | X) ≥ {PARTNER_SHARE:.0%} that come with X "
+        f"at least {PARTNER_OVER_SIZE} times as often as within the same tenth of inventory sizes, with the number of "
+        "languages that have both; consonants and "
+        "vowelQualities = [count, languages] over the language sample.")
+    r.w()
+    n = data["languages"]
+    rows = []
+    for symbol, count in data["sounds"].items():
+        found = data["partners"].get(symbol, [])
+        rows.append([symbol, count, pct(count, n), ", ".join(f"{y} {pct(both, count)}" for y, both in found)])
+    r.w(md_table(["Sound", "Languages", "Share", "Partners"], rows))
     r.w()
 
 

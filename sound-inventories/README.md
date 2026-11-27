@@ -6,7 +6,7 @@ How many sounds languages have and which ones, which sounds come together, and h
 
 ```sh
 ./fetch.sh data
-python3 -I inventory_counts.py data/phoible/phoible.csv data/glottolog/languages.csv data/wals results/counts.md
+python3 -I inventory_counts.py data/phoible/phoible.csv data/glottolog/languages.csv data/wals results/counts.md results/checker.json
 pip install -r requirements.txt
 python3 -I inventory_figures.py data results/figures.md results/figures.json
 ```
@@ -26,6 +26,7 @@ python3 -I inventory_figures.py data results/figures.md results/figures.json
 | [`results/counts.md`](results/counts.md) | Inventory sizes, how common each sound is, sounds that come in series and pairs, comparison with WALS and published figures. |
 | [`results/figures.md`](results/figures.md) | Groups of sounds and where they are common, the pair matrix, conlangs against natural languages, the consonant and vowel charts by frequency. |
 | [`results/figures.json`](results/figures.json) | The data behind the charts. |
+| [`results/checker.json`](results/checker.json) | The data behind the inventory checker: how many languages have each of 136 sounds, the usual partners of each sound, and the distributions of consonant and vowel counts. `counts.md` §8 lists the same data as a table. |
 
 ## Sources
 
