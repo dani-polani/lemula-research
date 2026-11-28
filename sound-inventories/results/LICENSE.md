@@ -8,7 +8,7 @@ Attribution:
 - Glottolog 5.3: Hammarström, Harald, Robert Forkel, Martin Haspelmath & Sebastian Bank. https://glottolog.org. CC BY 4.0.
 - WALS Online: Dryer, Matthew S. & Martin Haspelmath (eds.). https://wals.info. CC BY 4.0.
 - Natural Earth: public domain. https://www.naturalearthdata.com.
-- CLIPS: the conlang inventories in `figures.md` and the conlang figures in `figures.json` are converted from CLIPS and corrected as described in [clips-corrections.md](../clips-corrections.md). CLIPS is distributed under the following licence:
+- CLIPS: the conlang inventories in `figures.md` and the conlang figures in `figures.json`, and the 21 CLIPS inventories in `conlangs.md` and `conlangs.json`, are converted from CLIPS and corrected as described in [clips-corrections.md](../clips-corrections.md). CLIPS is distributed under the following licence:
 
 ```
 MIT License

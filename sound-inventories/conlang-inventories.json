@@ -1,0 +1,838 @@
+{
+ "ido": {
+  "name": "Ido",
+  "creator": "Louis de Beaufront and Louis Couturat (Delegation for the Adoption of an International Auxiliary Language)",
+  "year": 1907,
+  "kind": "auxlang",
+  "consonants": [
+   "p",
+   "b",
+   "t",
+   "d",
+   "k",
+   "ɡ",
+   "t͡s",
+   "t͡ʃ",
+   "f",
+   "v",
+   "s",
+   "z",
+   "ʃ",
+   "ʒ",
+   "h",
+   "m",
+   "n",
+   "l",
+   "r",
+   "j",
+   "w"
+  ],
+  "vowels": [
+   "a",
+   "e",
+   "i",
+   "o",
+   "u"
+  ],
+  "variants": [
+   "ʒ ~ d͡ʒ (j: [d͡ʒ] allowed for speakers who cannot say [ʒ])",
+   "r: uvular r tolerated",
+   "e ~ ɛ, o ~ ɔ (open or close freely)",
+   "x = cluster /ks/ or /ɡz/; qu = /kw/ (not separate phonemes)"
+  ],
+  "sources": [
+   "https://web.archive.org/web/20150813213123/http://ido-vivo.info/kgd.pdf (de Beaufront, Kompleta Gramatiko Detaloza, 1925, pp. 7-10)",
+   "https://en.wikipedia.org/wiki/Ido"
+  ],
+  "notes": "Read directly from the 1925 grammar. r is 'Italian r', written as a trill; Wikipedia writes /ɾ/. Diphthongs au, eu in roots (not across affix boundaries). w is a letter of the alphabet with its own value [w] (westo, wato), so it is counted. Length not contrastive.",
+  "confidence": "high"
+ },
+ "novial": {
+  "name": "Novial",
+  "creator": "Otto Jespersen",
+  "year": 1928,
+  "kind": "auxlang",
+  "consonants": [
+   "p",
+   "b",
+   "t",
+   "d",
+   "k",
+   "ɡ",
+   "f",
+   "v",
+   "s",
+   "ʃ",
+   "d͡ʒ",
+   "h",
+   "m",
+   "n",
+   "l",
+   "r",
+   "j"
+  ],
+  "vowels": [
+   "a",
+   "e",
+   "i",
+   "o",
+   "u"
+  ],
+  "variants": [
+   "ʃ ~ t͡ʃ (ch and sh are one unit; Jespersen allows either pronunciation)",
+   "d͡ʒ ~ ʒ (j: English or French value)",
+   "s ~ z (Jespersen states [s] and [z] are not two phonemes)",
+   "ŋ before velars (allophone of n)",
+   "qu = /kw/ or /kv/; no separate w",
+   "x = /ks/ (or /ɡz/)",
+   "z, c only in proper names"
+  ],
+  "sources": [
+   "https://www.geocities.ws/idojc/AIL.html (transcription of Jespersen, An International Language, 1928: chapters Vowels, Consonants, C, CH/SH, Z)",
+   "http://www.blahedo.org/novial/spelling.html (Thomas Leigh, Novial pronunciation and spelling)",
+   "https://en.wikipedia.org/wiki/Novial"
+  ],
+  "notes": "1928 'phonetic' Novial. Jespersen explicitly treats s/z as one phoneme and ch/sh as one unit with [ʃ]~[t͡ʃ]; I write ʃ because he leans to it. For j he calls the English [d͡ʒ] 'more distinctive', so d͡ʒ is listed. Wikipedia's table lists t͡ʃ, d͡ʒ, ʃ and (ʒ) separately and omits z; it conflicts with Jespersen's own text, so the creator's analysis is followed. Later 'Orthographic Novial' (1930s) changes spelling only. Vowel length free; diphthongs eu, au, ai, oi.",
+  "confidence": "high"
+ },
+ "occidental": {
+  "name": "Occidental (Interlingue)",
+  "creator": "Edgar de Wahl",
+  "year": 1922,
+  "kind": "auxlang",
+  "consonants": [
+   "p",
+   "b",
+   "t",
+   "d",
+   "k",
+   "ɡ",
+   "t͡s",
+   "d͡z",
+   "f",
+   "v",
+   "s",
+   "z",
+   "ʃ",
+   "ʒ",
+   "h",
+   "m",
+   "n",
+   "l",
+   "r",
+   "j",
+   "w"
+  ],
+  "vowels": [
+   "a",
+   "e",
+   "i",
+   "o",
+   "u"
+  ],
+  "variants": [
+   "d͡z ~ t͡s (z 'soft (ds), if possible, otherwise hard (ts)')",
+   "ʃ ~ t͡ʃ (ch: tsch permitted)",
+   "ʒ ~ d͡ʒ (j and soft g: dj permitted)",
+   "vocalic y = i (official); [y] permitted",
+   "e, o open or closed; vowel length non-contrastive",
+   "ŋ: in Wikipedia's table only; not in the 1956 grammar (likely allophone of n before velars)",
+   "t before ia, ie, io, iu = [t͡s] (positional)"
+  ],
+  "sources": [
+   "https://web.archive.org/web/2013/http://interlingue.pbworks.com/w/page/4887780/Grammatica-de-Interlingue-%28English%29 (F. Haas, Grammatica de Interlingue in English, 1956, §§3-6)",
+   "https://en.wikipedia.org/wiki/Interlingue"
+  ],
+  "notes": "Wikipedia warns that sources on the vowels contradict each other; early texts had 7 vowels (y as [y], eu as [ø]), and by the 1940s the official recommendation became 5. I follow the 1956 grammar. Intervocalic s is [z] while ss stays [s], and z is [d͡z], so /z/ and /d͡z/ are both counted. w is rare but exists (west), and [w] occurs after q. Wikipedia's ŋ is dropped. Not de Wahl's own text: the 1956 grammar is from the official Occidental-Union circle after his death.",
+  "confidence": "medium"
+ },
+ "lingua_franca_nova": {
+  "name": "Lingua Franca Nova (Elefen)",
+  "creator": "C. George Boeree",
+  "year": 1998,
+  "kind": "auxlang",
+  "consonants": [
+   "p",
+   "b",
+   "t",
+   "d",
+   "k",
+   "ɡ",
+   "f",
+   "v",
+   "s",
+   "z",
+   "ʃ",
+   "ʒ",
+   "m",
+   "n",
+   "l",
+   "r"
+  ],
+  "vowels": [
+   "a",
+   "e",
+   "i",
+   "o",
+   "u"
+  ],
+  "variants": [
+   "h: marginal, only in some technical and cultural terms, may be silent",
+   "j, w: semivowel realisations of i, u before vowels (ioga, acua)",
+   "ʒ ~ d͡ʒ, ʃ ~ t͡ʃ, z ~ t͡s (permitted alternatives)",
+   "ŋ before c, g and in final -ng (allophone of n)",
+   "r: other rhotics acceptable",
+   "a ~ ɑ, e ~ ɛ ~ ej, o ~ ɔ ~ ow"
+  ],
+  "sources": [
+   "https://elefen.org/salon/gramatica/01.html (official grammar, Spele e pronunsia)",
+   "https://en.wikipedia.org/wiki/Lingua_Franca_Nova"
+  ],
+  "notes": "Designed from 1965, first published online 1998. The official grammar derives [j] and [w] from i and u by rule, so they are not counted; Wikipedia's table lists them as approximants. h excluded as marginal (the grammar: 'H no es comun'). Diphthongs ai, au, eu, oi. Length not contrastive.",
+  "confidence": "high"
+ },
+ "kotava": {
+  "name": "Kotava",
+  "creator": "Staren Fetcey",
+  "year": 1978,
+  "kind": "auxlang",
+  "consonants": [
+   "p",
+   "b",
+   "t",
+   "d",
+   "k",
+   "ɡ",
+   "f",
+   "v",
+   "s",
+   "z",
+   "ʃ",
+   "ʒ",
+   "x",
+   "m",
+   "n",
+   "l",
+   "r",
+   "j",
+   "w"
+  ],
+  "vowels": [
+   "a",
+   "e",
+   "i",
+   "o",
+   "u"
+  ],
+  "variants": [
+   "r: /ɾ, r/ given as alternatives",
+   "e ~ ɛ, o ~ ɔ",
+   "h (palatalisation marker after l, m, n) abolished in 2011"
+  ],
+  "sources": [
+   "https://www.kotava.org/en/Kotava_Grammar_v4.03_englava.pdf (Kotava Official Complete Grammar IV.03, ch. I)",
+   "https://en.wikipedia.org/wiki/Kotava"
+  ],
+  "notes": "Grammar: 5 vowels, 17 consonants plus 2 semivowels (w, y); the semivowels are counted as consonants here. The grammar gives r as /ɾ, r/ with no preference, so r is written. Diphthongs ay, ey, oy (iy, uy very rare). No length or nasal vowels.",
+  "confidence": "high"
+ },
+ "globasa": {
+  "name": "Globasa",
+  "creator": "Hector Ortega",
+  "year": 2019,
+  "kind": "auxlang",
+  "consonants": [
+   "p",
+   "b",
+   "t",
+   "d",
+   "k",
+   "ɡ",
+   "t͡ʃ",
+   "d͡ʒ",
+   "f",
+   "v",
+   "s",
+   "z",
+   "ʃ",
+   "x",
+   "m",
+   "n",
+   "l",
+   "ɾ",
+   "j",
+   "w"
+  ],
+  "vowels": [
+   "a",
+   "e",
+   "i",
+   "o",
+   "u"
+  ],
+  "variants": [
+   "p, t, k, t͡ʃ ideally aspirated [pʰ tʰ kʰ t͡ʃʰ]; unaspirated permitted",
+   "x ~ χ ~ ħ ~ h",
+   "d͡ʒ ~ ʒ ~ d͡ʑ ~ ɟ͡ʝ",
+   "ɾ ~ r ~ ɹ ~ ʁ and others",
+   "ʃ ~ ʂ ~ ɕ",
+   "w, y may be realised as unstressed u, i",
+   "[ŋ] only in proper nouns",
+   "a = [ä], e = [e̞], o = [o̞]"
+  ],
+  "sources": [
+   "https://salif.github.io/gramati-fe-globasa/eng/abece-ji-lafuzu.html (official Globasa grammar, Alphabet and Pronunciation)"
+  ],
+  "notes": "Grammar: 25 letters, each one phoneme (5 vowels, 20 consonants). The grammar writes /pʰ tʰ kʰ t͡ʃʰ/; aspiration is the ideal realisation, not a contrast (no plain voiceless series), so plain symbols are used. globasa.net returned a server error on 2026-11-28; the grammar mirror on salif.github.io was used. Double vowels and consonants are pronounced longer but not listed as phonemes.",
+  "confidence": "high"
+ },
+ "interslavic": {
+  "name": "Interslavic (Medžuslovjansky)",
+  "creator": "Jan van Steenbergen, Vojtěch Merunka and others",
+  "year": 2011,
+  "kind": "auxlang",
+  "consonants": [
+   "p",
+   "b",
+   "t",
+   "d",
+   "k",
+   "ɡ",
+   "t͡s",
+   "t͡ʃ",
+   "d͡ʒ",
+   "f",
+   "v",
+   "s",
+   "z",
+   "ʃ",
+   "ʒ",
+   "x",
+   "m",
+   "n",
+   "ɲ",
+   "l",
+   "ʎ",
+   "r",
+   "j"
+  ],
+  "vowels": [
+   "a",
+   "e",
+   "i",
+   "ɪ",
+   "o",
+   "u"
+  ],
+  "variants": [
+   "ě = /jɛ/ or palatalisation of the preceding consonant (not a separate vowel)",
+   "syllabic r",
+   "ɡ ~ ɦ, v ~ ʋ, t͡ʃ ~ t͡ʂ, ʃ ~ ʂ, ʒ ~ ʐ, d͡ʒ ~ d͡ʐ (national accents)",
+   "lj [lʲ ~ ʎ], nj [nʲ ~ ɲ]; l before e, ě, i tends to [lʲ]",
+   "etymological alphabet only: å [ɒ], ę [jæ], ų [ʊ ~ o], ė/ȯ [ə], ć [t͡ɕ], đ [d͡ʑ], soft t́ d́ ś ź ŕ [tʲ dʲ sʲ zʲ rʲ]"
+  ],
+  "sources": [
+   "http://steen.free.fr/interslavic/pronunciation.html",
+   "http://steen.free.fr/interslavic/orthography.html",
+   "https://en.wikipedia.org/wiki/Interslavic"
+  ],
+  "notes": "Standard alphabet only; the optional etymological letters are variants. y is [i ~ ɨ] in the source, with the English hint 'i in bit'; written ɪ as in Wikipedia's table. The source says pronunciation of most sounds is variable by speaker's nationality. Began 2006 as Slovianski, merged into Interslavic in 2011.",
+  "confidence": "medium"
+ },
+ "kelen": {
+  "name": "Kēlen",
+  "creator": "Sylvia Sotomayor",
+  "year": 1998,
+  "kind": "artlang-fiction",
+  "consonants": [
+   "p",
+   "t",
+   "s",
+   "c",
+   "k",
+   "ɸ",
+   "θ",
+   "ʃ",
+   "ç",
+   "x",
+   "m",
+   "n",
+   "ɲ",
+   "ŋ",
+   "l",
+   "ʎ",
+   "r"
+  ],
+  "vowels": [
+   "i",
+   "e",
+   "a",
+   "o",
+   "u",
+   "iː",
+   "eː",
+   "aː",
+   "oː",
+   "uː"
+  ],
+  "variants": [
+   "ɨ (y): short vowel in some dialects only",
+   "geminate sonorants mm nn ññ ŋŋ ll rr [mː nː ɲː ŋː lː rː]: listed among the 'thirteen sonorants' but not in the total of 17 consonants",
+   "stops and fricatives voiced between vowels and/or sonorants",
+   "s formerly [t͡s], still so in some dialects",
+   "h may be [h], ç may be [hj]"
+  ],
+  "sources": [
+   "https://www.terjemar.net/kelen/phono.php",
+   "https://en.wikipedia.org/wiki/K%C4%93len"
+  ],
+  "notes": "Sotomayor: '17 consonants and 16 vowels'. Her 16 vowels = 5 short + 5 long + 6 diphthongs (ae, āe, ao, āo, ie, iē); diphthongs are left out here. She states long and short vowels form minimal pairs and are separate vowels, so length is counted. Geminate sonorants are not counted, matching her total of 17. s is analysed as a stop. Wikipedia gives 1998; the creator's copyright line starts at 1980.",
+  "confidence": "high"
+ },
+ "ayeri": {
+  "name": "Ayeri",
+  "creator": "Carsten Becker",
+  "year": 2003,
+  "kind": "artlang-fiction",
+  "consonants": [
+   "p",
+   "b",
+   "t",
+   "d",
+   "k",
+   "ɡ",
+   "t͡ʃ",
+   "d͡ʒ",
+   "m",
+   "n",
+   "ŋ",
+   "v",
+   "s",
+   "h",
+   "ɾ",
+   "l",
+   "j"
+  ],
+  "vowels": [
+   "i",
+   "e",
+   "a",
+   "o",
+   "u"
+  ],
+  "variants": [
+   "iː eː aː oː uː: long vowels, lexicalised in a few words, otherwise from two identical vowels",
+   "ɪ ɛ ɔ ʊ: lax allophones in closed syllables",
+   "ə: allophone of final unstressed e; marginal in a few prefixes",
+   "h → [ç] before front, [x] before back vowels",
+   "u → [w] before vowels",
+   "t͡ʃ, d͡ʒ also allophones of /tj kj/, /dj gj/"
+  ],
+  "sources": [
+   "https://codeberg.org/carbeck/ayerigrammar/raw/branch/master/grammar.pdf (Becker, A Grammar of Ayeri, 2018, ch. 1.1)",
+   "https://ayeri.de/grammar/"
+  ],
+  "notes": "Becker: 17 consonants, 5 vowel qualities, consonant-vowel ratio '17 to 5'. The rhotic sits in the tap/flap row, so it is written ɾ. Long vowels appear in his vowel table and are marginally contrastive (sinā vs sina), but his own count is 5, so they are listed as variants. Diphthongs /aɪ eɪ ɔɪ ʊɪ aʊ/ excluded.",
+  "confidence": "high"
+ },
+ "kamakawi": {
+  "name": "Kamakawi",
+  "creator": "David J. Peterson",
+  "year": 2003,
+  "kind": "artlang-fiction",
+  "consonants": [
+   "p",
+   "t",
+   "k",
+   "f",
+   "h",
+   "m",
+   "n",
+   "l"
+  ],
+  "vowels": [
+   "i",
+   "e",
+   "a",
+   "o",
+   "u"
+  ],
+  "variants": [
+   "ʔ: allophone of /h/ medially; vowel-initial words begin with [ʔ]",
+   "v: allophone of /f/ between vowels",
+   "ɾ: allophone of /t/ in certain unstressed positions",
+   "j, w: realisations of i, u before vowels",
+   "ə: allophone of /a/ when not stressed, pretonic or word-initial",
+   "e ~ ɛ, o ~ ɔ"
+  ],
+  "sources": [
+   "https://dedalvs.com/kamakawi/phonology.html",
+   "https://dedalvs.com/kamakawi/ty/part1.html"
+  ],
+  "notes": "Peterson's consonant chart shows ʔ, f/v, y and w, but his own rules derive [ʔ] from /h/, [v] from /f/ and [j w] from /i u/; the 13-letter alphabet in the tutorial matches 8 consonants + 5 vowels. The chart writes e (=ɛ), o (=ɔ); the tutorial gives [e]/[ɛ], [o]/[ɔ] by position. No diphthongs by the creator's count.",
+  "confidence": "medium"
+ },
+ "teonaht": {
+  "name": "Teonaht",
+  "creator": "Sally Caves (Sarah Higley)",
+  "year": 1962,
+  "kind": "artlang-fiction",
+  "consonants": [
+   "p",
+   "b",
+   "t",
+   "d",
+   "k",
+   "ɡ",
+   "f",
+   "v",
+   "θ",
+   "ð",
+   "s",
+   "z",
+   "ʃ",
+   "ʒ",
+   "h",
+   "ɣ",
+   "t͡s",
+   "d͡z",
+   "t͡ʃ",
+   "d͡ʒ",
+   "m",
+   "n",
+   "ŋ",
+   "w",
+   "l",
+   "j",
+   "r"
+  ],
+  "vowels": [
+   "i",
+   "ɪ",
+   "e",
+   "ʌ",
+   "a",
+   "u"
+  ],
+  "variants": [
+   "o [ou]: an alphabet letter, but the source counts it as a diphthong",
+   "ʔ: between words ending and beginning with vowels (dialects use a glide or h)",
+   "x (hk): almost only in the vocative mutation",
+   "hl, hr, hm, hn, hng: initial clusters (voiceless sonorants), not alphabet letters",
+   "ɛ: allophone of e in some closed syllables",
+   "ə: word-final unstressed i and a",
+   "r: described as a retroflex flap, sometimes trilled, uvularised after k"
+  ],
+  "sources": [
+   "https://web.archive.org/web/2011/http://www.frontiernet.net/~scaves/phonolog.html (Caves, Teonaht Phonology and Script, 1998)",
+   "https://en.wikipedia.org/wiki/Teonaht"
+  ],
+  "notes": "Developed since 1962; the web grammar dates from 1998 and uses ASCII-IPA, converted here (T = θ, S = ʃ, Z = ʒ, N = ŋ, G = ɣ, I = ɪ, ^ = ʌ). G is described as 'as in German rath', which may mean a uvular [ʁ]; ɣ is the literal reading of the symbol. Caves says the paper grammar differs in places. Monophthongs exclude o because Caves lists ai and o as the two diphthongs in the alphabet; other diphthongs: ea, ey, eo, ya, yo, yõ, oy, õy, ao. Doubled letters mark stress, not length.",
+  "confidence": "medium"
+ },
+ "aui": {
+  "name": "aUI",
+  "creator": "John W. Weilgart",
+  "year": 1952,
+  "kind": "engelang",
+  "consonants": [
+   "p",
+   "b",
+   "t",
+   "d",
+   "k",
+   "ɡ",
+   "f",
+   "v",
+   "s",
+   "z",
+   "ʃ",
+   "ʒ",
+   "x",
+   "h",
+   "m",
+   "n",
+   "l",
+   "r",
+   "w"
+  ],
+  "vowels": [
+   "a",
+   "e",
+   "i",
+   "o",
+   "u",
+   "aː",
+   "eː",
+   "iː",
+   "oː",
+   "uː",
+   "ø",
+   "y"
+  ],
+  "variants": [
+   "r: [ʀ] or [r]",
+   "ø (Ø, formerly Q): [œ] or [øː]",
+   "y (Y) → [j] before vowels",
+   "i ~ ɪ",
+   "nasal vowels â ê î ô û, Â Ê Î Ô Û and Ŷ: used only for numerals"
+  ],
+  "sources": [
+   "https://auilanguage.org/basicrules/ (IPA table)",
+   "https://en.wikipedia.org/wiki/AUI_(constructed_language)"
+  ],
+  "notes": "31 morpheme-phonemes, each with a meaning. Length is contrastive: a 'Space' vs A 'Time', etc., so the five long vowels count. Y is one element: [y] before consonants, [j] before vowels; counted as the vowel y. For alternatives given without a preference (r, Ø) the plain symbol is used. Philosophical a priori language; classed engelang.",
+  "confidence": "high"
+ },
+ "adunaic": {
+  "name": "Adûnaic",
+  "creator": "J. R. R. Tolkien",
+  "year": 1955,
+  "kind": "artlang-fiction",
+  "consonants": [
+   "p",
+   "b",
+   "t",
+   "d",
+   "k",
+   "ɡ",
+   "f",
+   "θ",
+   "x",
+   "s",
+   "z",
+   "h",
+   "m",
+   "n",
+   "ŋ",
+   "r",
+   "l",
+   "j",
+   "w"
+  ],
+  "vowels": [
+   "a",
+   "i",
+   "u",
+   "aː",
+   "eː",
+   "iː",
+   "oː",
+   "uː"
+  ],
+  "variants": [
+   "v: written for w in some names (Eldamo marks it hypothetical)"
+  ],
+  "sources": [
+   "https://eldamo.org/content/phonetic-indexes/phonetics-ad.html",
+   "https://en.wikipedia.org/wiki/Ad%C3%BBnaic"
+  ],
+  "notes": "Both sources rest on Tolkien's 'Lowdham's Report on the Adûnaic Language' (written c. 1946, published 1992 in Sauron Defeated, pp. 414-440); Eldamo calls its table 'basically a rehash of the original'. The two sources agree. Three short vowels; long ē, ō come from old diphthongs, so length is contrastive and long vowels are counted. Diphthongs āi, āu, ōi, ēu. Year: Adûnaic names first appeared in the LotR appendices (1955); the phonology was published in 1992.",
+  "confidence": "high"
+ },
+ "trigedasleng": {
+  "name": "Trigedasleng",
+  "creator": "David J. Peterson",
+  "year": 2014,
+  "kind": "artlang-media",
+  "consonants": [
+   "p",
+   "b",
+   "t",
+   "d",
+   "k",
+   "ɡ",
+   "t͡ʃ",
+   "d͡ʒ",
+   "f",
+   "v",
+   "θ",
+   "s",
+   "z",
+   "ʃ",
+   "h",
+   "m",
+   "n",
+   "ŋ",
+   "ɹ",
+   "l",
+   "j",
+   "w"
+  ],
+  "vowels": [
+   "i",
+   "u",
+   "e",
+   "o",
+   "ɛ",
+   "ɔ",
+   "æ"
+  ],
+  "variants": [
+   "pʰ tʰ t͡ʃʰ kʰ: aspirated stops 'following usual English rules'",
+   "ɾ: flap, spelled d",
+   "ə: word-final a",
+   "i ~ ɪ, u ~ ʊ (merged high vowels)",
+   "ɔ ~ ɑ",
+   "vowels lengthened in monosyllabic content words"
+  ],
+  "sources": [
+   "https://dedalvs.com/work/the-100/trigedasleng_v10.pdf (Trigedasleng Reference Grammar and Lexicon, v10)"
+  ],
+  "notes": "Peterson's table is explicitly a phonetic inventory, so the phonemic set is my reduction of it using his romanisation rules: aspirates spelled like plain stops, [ɾ] spelled d, [ə] spelled a at word end. Versions v5, v9 and v10 give the same table. e and o are spelled ei, ou but listed by Peterson as vowels, not diphthongs; diphthongs are ai and au. The table header mentions phonemes 'in parentheses' for borrowings, but none are parenthesised in any version.",
+  "confidence": "medium"
+ },
+ "irathient": {
+  "name": "Irathient",
+  "creator": "David J. Peterson",
+  "year": 2013,
+  "kind": "artlang-media",
+  "consonants": [
+   "p",
+   "b",
+   "t",
+   "d",
+   "k",
+   "ɡ",
+   "ɟ",
+   "θ",
+   "s",
+   "z",
+   "ʃ",
+   "v",
+   "h",
+   "m",
+   "n",
+   "ɲ",
+   "ŋ",
+   "l",
+   "r",
+   "w"
+  ],
+  "vowels": [
+   "i",
+   "ɛ",
+   "ə",
+   "a",
+   "o",
+   "u"
+  ],
+  "variants": [
+   "f: only in borrowed words",
+   "hw: 'pronounced just like wh (see below)', but the guide has no wh entry; value unknown",
+   "ɟ ~ d͡ʒ (gy: English j acceptable)",
+   "r reduces to a tap in some clusters",
+   "p, t, k aspirated",
+   "ngg, nggy = /ŋɡ/, /ŋɟ/ sequences"
+  ],
+  "sources": [
+   "https://dedalvs.com/work/defiance/misc/irathient_pronunciation_v1-2.pdf (Irathient Pronunciation v1.2)"
+  ],
+  "notes": "Only an actor's romanisation guide is public, not a phonology; the inventory is read from its letter list. a is [ɑ] but transcribed [a] by Peterson. e is the vowel of 'get', ei a diphthong; diphthongs ai, ei. Doubled vowels and consonants are sequences. Created for Defiance (Syfy, 2013).",
+  "confidence": "medium"
+ },
+ "shivaisith": {
+  "name": "Shiväisith",
+  "creator": "David J. Peterson",
+  "year": 2013,
+  "kind": "artlang-media",
+  "consonants": [
+   "p",
+   "t",
+   "d",
+   "k",
+   "ɡ",
+   "t͡ʃ",
+   "d͡ʒ",
+   "f",
+   "v",
+   "θ",
+   "ð",
+   "s",
+   "ʃ",
+   "h",
+   "m",
+   "n",
+   "ɲ",
+   "l",
+   "ʎ",
+   "ɾ",
+   "j"
+  ],
+  "vowels": [
+   "i",
+   "y",
+   "ɛ",
+   "ø",
+   "æ",
+   "a",
+   "o",
+   "u",
+   "iː",
+   "yː",
+   "ɛː",
+   "øː",
+   "æː",
+   "aː",
+   "oː",
+   "uː"
+  ],
+  "variants": [
+   "n assimilates before k, g",
+   "geminate consonants pronounced as two instances"
+  ],
+  "sources": [
+   "https://dedalvs.com/work/thor/misc/actor_pronunciation.pdf (Shiväisith Pronunciation Guide)"
+  ],
+  "notes": "Letter list is complete (no b, z or w). Vowel length is contrastive with minimal pairs in the guide (säli 'cave' vs sääri 'time', vurith vs vuurith), so long vowels count. e and ee are the vowel of 'get', written ɛ. Diphthongs äi, öy, ei, au, ou. Made for Thor: The Dark World (2013).",
+  "confidence": "high"
+ },
+ "kryptonian_peterson": {
+  "name": "Kryptonian (2025)",
+  "creator": "David J. Peterson",
+  "year": 2025,
+  "kind": "artlang-media",
+  "consonants": [
+   "p",
+   "b",
+   "t",
+   "d",
+   "k",
+   "ɡ",
+   "kʷ",
+   "ɡʷ",
+   "t͡ʃ",
+   "d͡ʒ",
+   "f",
+   "v",
+   "θ",
+   "s",
+   "z",
+   "ʃ",
+   "ʒ",
+   "h",
+   "hʷ",
+   "m",
+   "n",
+   "w",
+   "ɾ",
+   "l",
+   "j"
+  ],
+  "vowels": [
+   "i",
+   "e",
+   "a",
+   "o",
+   "u"
+  ],
+  "variants": [
+   "ŋ before velars (from sound changes such as *nʀ > ŋgɾ)"
+  ],
+  "sources": [
+   "https://dedalvs.com/work/superman/misc/petereson_lacc_2025.pdf (Peterson, 'Kryptonian: a new chapter', LACC 2025 slides)"
+  ],
+  "notes": "The Kryptonian Peterson made for Superman (2025); it replaces earlier systems (Christine Schreyer's 2013 Man of Steel version and others). Source is conference slides with consonant and vowel charts, not a grammar. Diphthongs are not stated. Labialised kʷ ɡʷ hʷ are in the chart.",
+  "confidence": "medium"
+ }
+}
