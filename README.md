@@ -8,6 +8,7 @@ Scripts, data and results behind the linguistics articles on [lemula.app](https:
 |---|---|---|
 | [`sound-inventories/`](sound-inventories/) | Which sounds the world's languages have, how many, which come together, and how the inventories of published conlangs compare. | PHOIBLE 2.0, Glottolog 5.3, WALS, CLIPS, Natural Earth |
 | [`syllables/`](syllables/) | How common simple and complex syllables are, how long onsets and codas get, which consonants and clusters they allow, and how often clusters follow the sonority scale. | WALS, Phonotacticon 1.0, Lexibank 2, PHOIBLE 2.0, Glottolog 5.3, Natural Earth |
+| [`language-families/`](language-families/) | How many basic words related languages share and how that changes with time and borrowing, whether daughters agree on the word of their recorded ancestor, which sound correspondences cognates show, how many words unrelated languages have that look alike, and how many families and isolates the world has. | IE-CoR 1.2.1, Lexibank 2, Glottolog 5.3 and 5.4 |
 
 ## Licences
 
