@@ -1,0 +1,1984 @@
+test,language_id,language,family,genus,macroarea,row_value,col_value
+U1,anj,Anejom,Austronesian,Oceanic,Papunesia,VOS,
+U1,asu,Asuriní,Tupian,Maweti-Guarani,South America,OVS,
+U1,bto,Batak (Toba),Austronesian,Northwest Sumatra-Barrier Islands,Papunesia,VOS,
+U1,baq,Baure,Arawakan,Bolivia-Parana,South America,VOS,
+U1,cak,Cakchiquel,Mayan,Mayan,North America,VOS,
+U1,cyv,Cayuvava,Cayuvava,Cayuvava,South America,VOS,
+U1,cle,Chinantec (Lealao),Oto-Manguean,Chinantecan,North America,VOS,
+U1,ckl,Chinook (Lower),Penutian,Chinookan,North America,VOS,
+U1,chj,Chuj,Mayan,Mayan,North America,VOS,
+U1,cba,Chumash (Barbareño),Chumash,Chumash,North America,VOS,
+U1,cub,Cubeo,Tucanoan,Tucanoan,South America,OVS,
+U1,cem,Cèmuhî,Austronesian,Oceanic,Papunesia,VOS,
+U1,gel,Gela,Austronesian,Oceanic,Papunesia,VOS,
+U1,hix,Hixkaryana,Cariban,Cariban,South America,OVS,
+U1,kri,Kipea,Kariri,Kariri,South America,VOS,
+U1,krb,Kiribati,Austronesian,Oceanic,Papunesia,VOS,
+U1,kkq,Kuikúro,Cariban,Cariban,South America,OVS,
+U1,kxo,Kxoe,Khoe-Kwadi,Khoe-Kwadi,Africa,OSV,
+U1,lgu,Longgu,Austronesian,Oceanic,Papunesia,VOS,
+U1,mal,Malagasy,Austronesian,Barito,Africa,VOS,
+U1,myi,Mangarrayi,Mangarrayi-Maran,Mangarrayi,Australia,OVS,
+U1,nad,Nadëb,Nadahup,Nadahup,South America,OSV,
+U1,nia,Nias,Austronesian,Northwest Sumatra-Barrier Islands,Papunesia,VOS,
+U1,nca,Nicobarese (Car),Austro-Asiatic,Nicobarese,Eurasia,VOS,
+U1,otm,Otomí (Mezquital),Oto-Manguean,Otomian,North America,VOS,
+U1,par,Päri,Eastern Sudanic,Western Nilotic,Africa,OVS,
+U1,see,Seediq,Austronesian,Atayalic,Papunesia,VOS,
+U1,sel,Selknam,Chonan,Chonan Proper,South America,OVS,
+U1,tir,Tiriyo,Cariban,Cariban,South America,OVS,
+U1,tbt,Tobati,Austronesian,Oceanic,Papunesia,OSV,
+U1,tuk,Tukang Besi,Austronesian,Celebic,Papunesia,VOS,
+U1,tvl,Tuvaluan,Austronesian,Oceanic,Papunesia,OVS,
+U1,tzo,Tzotzil,Mayan,Mayan,North America,VOS,
+U1,ung,Ungarinjin,Worrorran,Worrorran,Australia,OVS,
+U1,urn,Urarina,Urarina,Urarina,South America,OVS,
+U1,war,Wari',Chapacura-Wanham,Chapacura-Wanham,South America,VOS,
+U1,wth,Wathawurrung,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,VOS,
+U1,wem,Wembawemba,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,VOS,
+U1,wn,Wik Ngathana,Pama-Nyungan,Northern Pama-Nyungan,Australia,OSV,
+U1,zqc,Zoque (Copainalá),Mixe-Zoque,Mixe-Zoque,North America,VOS,
+U2,abu,Abun,Abun,Abun,Papunesia,Prepositions,Genitive-Noun
+U2,adz,Adzera,Austronesian,Oceanic,Papunesia,Prepositions,Genitive-Noun
+U2,als,Alsea,Oregon Coast,Alsea,North America,Prepositions,Genitive-Noun
+U2,aln,Alune,Austronesian,Central Malayo-Polynesian,Papunesia,Prepositions,Genitive-Noun
+U2,aly,Alyawarra,Pama-Nyungan,Central Pama-Nyungan,Australia,Postpositions,Noun-Genitive
+U2,amq,Ambai,Austronesian,South Halmahera - West New Guinea,Papunesia,Prepositions,Genitive-Noun
+U2,awe,Arrernte (Western),Pama-Nyungan,Central Pama-Nyungan,Australia,Postpositions,Noun-Genitive
+U2,bik,Biak,Austronesian,South Halmahera - West New Guinea,Papunesia,Prepositions,Genitive-Noun
+U2,buu,Buru,Austronesian,Central Malayo-Polynesian,Papunesia,Prepositions,Genitive-Noun
+U2,cai,Chai,Eastern Sudanic,South Surmic,Africa,Postpositions,Noun-Genitive
+U2,dsh,Danish,Indo-European,Germanic,Eurasia,Prepositions,Genitive-Noun
+U2,dji,Djingili,Mirndi,Djingili,Australia,Postpositions,Noun-Genitive
+U2,dom,Domari,Indo-European,Indic,Eurasia,Prepositions,Genitive-Noun
+U2,grr,Garrwa,Garrwan,Garrwan,Australia,Prepositions,Genitive-Noun
+U2,hat,Hatam,Hatim-Mansim,Hatim-Mansim,Papunesia,Prepositions,Genitive-Noun
+U2,hmo,Hmong Njua,Hmong-Mien,Hmongic,Eurasia,Prepositions,Genitive-Noun
+U2,irr,Irarutu,Austronesian,South Halmahera - West New Guinea,Papunesia,Prepositions,Genitive-Noun
+U2,kby,Kabiyé,Niger-Congo,Grusi,Africa,Prepositions,Genitive-Noun
+U2,knr,Kanuri,Saharan,Western Saharan,Africa,Postpositions,Noun-Genitive
+U2,kbw,Karen (Bwe),Sino-Tibetan,Karen,Eurasia,Prepositions,Genitive-Noun
+U2,kpw,Karen (Pwo),Sino-Tibetan,Karen,Eurasia,Prepositions,Genitive-Noun
+U2,ksg,Karen (Sgaw),Sino-Tibetan,Karen,Eurasia,Prepositions,Genitive-Noun
+U2,klv,Kilivila,Austronesian,Oceanic,Papunesia,Prepositions,Genitive-Noun
+U2,knc,Kugu Nganhcara,Pama-Nyungan,Northern Pama-Nyungan,Australia,Postpositions,Noun-Genitive
+U2,lab,Labu,Austronesian,Oceanic,Papunesia,Prepositions,Genitive-Noun
+U2,lar,Laragia,Darwin Region,Laragiya,Australia,Postpositions,Noun-Genitive
+U2,lat,Latvian,Indo-European,Baltic,Eurasia,Prepositions,Genitive-Noun
+U2,let,Leti,Austronesian,Central Malayo-Polynesian,Papunesia,Prepositions,Genitive-Noun
+U2,lit,Lithuanian,Indo-European,Baltic,Eurasia,Prepositions,Genitive-Noun
+U2,kkv,Lusi,Austronesian,Oceanic,Papunesia,Prepositions,Genitive-Noun
+U2,mdm,Madimadi,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,Prepositions,Genitive-Noun
+U2,maj,Majang,Eastern Sudanic,Majang,Africa,Postpositions,Noun-Genitive
+U2,mnm,Manam,Austronesian,Oceanic,Papunesia,Postpositions,Noun-Genitive
+U2,mau,Maung,Iwaidjan,Iwaidjan,Australia,Prepositions,Genitive-Noun
+U2,mea,Meyah,East Bird's Head,East Bird's Head,Papunesia,Prepositions,Genitive-Noun
+U2,mco,Mixe (Coatlán),Mixe-Zoque,Mixe-Zoque,North America,Prepositions,Genitive-Noun
+U2,mlm,Mlabri (Minor),Austro-Asiatic,Khmuic,Eurasia,Prepositions,Genitive-Noun
+U2,mor,Mor,Austronesian,South Halmahera - West New Guinea,Papunesia,Prepositions,Genitive-Noun
+U2,mou,Moru,Central Sudanic,Moru-Ma'di,Africa,Postpositions,Noun-Genitive
+U2,nua,Nuaulu,Austronesian,Central Malayo-Polynesian,Papunesia,Prepositions,Genitive-Noun
+U2,orh,Oromo (Harar),Afro-Asiatic,Lowland East Cushitic,Africa,Postpositions,Noun-Genitive
+U2,orw,Oromo (Waata),Afro-Asiatic,Lowland East Cushitic,Africa,Postpositions,Noun-Genitive
+U2,plk,Palikur,Arawakan,Palikur,South America,Prepositions,Genitive-Noun
+U2,pat,Patep,Austronesian,Oceanic,Papunesia,Prepositions,Genitive-Noun
+U2,plh,Paulohi,Austronesian,Central Malayo-Polynesian,Papunesia,Prepositions,Genitive-Noun
+U2,zqs,Popoluca (Sierra),Mixe-Zoque,Mixe-Zoque,North America,Prepositions,Genitive-Noun
+U2,pul,Puluwat,Austronesian,Oceanic,Papunesia,Prepositions,Genitive-Noun
+U2,rwe,Romani (Welsh),Indo-European,Indic,Eurasia,Prepositions,Genitive-Noun
+U2,sah,Sahu,North Halmaheran,North Halmaheran,Papunesia,Prepositions,Genitive-Noun
+U2,sio,Sio,Austronesian,Oceanic,Papunesia,Prepositions,Genitive-Noun
+U2,sob,Sobei,Austronesian,Oceanic,Papunesia,Prepositions,Genitive-Noun
+U2,sgb,Sougb,East Bird's Head,East Bird's Head,Papunesia,Prepositions,Genitive-Noun
+U2,swe,Swedish,Indo-European,Germanic,Eurasia,Prepositions,Genitive-Noun
+U2,tab,Taba,Austronesian,South Halmahera - West New Guinea,Papunesia,Prepositions,Genitive-Noun
+U2,tpt,Tapieté,Tupian,Maweti-Guarani,South America,Prepositions,Genitive-Noun
+U2,trt,Ternate,North Halmaheran,North Halmaheran,Papunesia,Prepositions,Genitive-Noun
+U2,ttn,Tetun,Austronesian,Central Malayo-Polynesian,Papunesia,Prepositions,Genitive-Noun
+U2,ttd,Tetun Dili,Austronesian,Central Malayo-Polynesian,Papunesia,Prepositions,Genitive-Noun
+U2,tho,Thompson,Salishan,Interior Salish,North America,Prepositions,Genitive-Noun
+U2,tid,Tidore,North Halmaheran,North Halmaheran,Papunesia,Prepositions,Genitive-Noun
+U2,tiw,Tiwi,Tiwian,Tiwian,Australia,Prepositions,Genitive-Noun
+U2,tlo,Tobelo,North Halmaheran,North Halmaheran,Papunesia,Prepositions,Genitive-Noun
+U2,tbu,Tubu,Saharan,Western Saharan,Africa,Postpositions,Noun-Genitive
+U2,uli,Ulithian,Austronesian,Oceanic,Papunesia,Prepositions,Genitive-Noun
+U2,wrm,Warembori,Austronesian,South Halmahera - West New Guinea,Papunesia,Prepositions,Genitive-Noun
+U2,wma,West Makian,North Halmaheran,North Halmaheran,Papunesia,Prepositions,Genitive-Noun
+U2,wch,Wichí,Matacoan,Matacoan,South America,Prepositions,Genitive-Noun
+U3,cor,Cora,Uto-Aztecan,Corachol,North America,VSO,Postpositions
+U3,gjj,Guajajara,Tupian,Maweti-Guarani,South America,VSO,Postpositions
+U3,kje,Koreguaje,Tucanoan,Tucanoan,South America,VSO,Postpositions
+U3,maj,Majang,Eastern Sudanic,Majang,Africa,VSO,Postpositions
+U3,tsr,Taushiro,Taushiro,Taushiro,South America,VSO,Postpositions
+U3,tpn,Tepehuan (Northern),Uto-Aztecan,Tepiman,North America,VSO,Postpositions
+U4,irq,Iraqw,Afro-Asiatic,Southern Cushitic,Africa,SOV,Prepositions
+U4,kya,Kuku-Yalanji,Pama-Nyungan,Northern Pama-Nyungan,Australia,SOV,Prepositions
+U4,krd,Kurdish (Central),Indo-European,Iranian,Eurasia,SOV,Prepositions
+U4,naj,Neo-Aramaic (Arbel Jewish),Afro-Asiatic,Semitic,Eurasia,SOV,Prepositions
+U4,prs,Persian,Indo-European,Iranian,Eurasia,SOV,Prepositions
+U4,srb,Sorbian,Indo-European,Slavic,Eurasia,SOV,Prepositions
+U4,taj,Tajik,Indo-European,Iranian,Eurasia,SOV,Prepositions
+U4,tpt,Tapieté,Tupian,Maweti-Guarani,South America,SOV,Prepositions
+U4,tig,Tigrinya,Afro-Asiatic,Semitic,Africa,SOV,Prepositions
+U4,tgr,Tigré,Afro-Asiatic,Semitic,Africa,SOV,Prepositions
+U4,tlo,Tobelo,North Halmaheran,North Halmaheran,Papunesia,SOV,Prepositions
+U5,tgr,Tigré,Afro-Asiatic,Semitic,Africa,Noun-Genitive,Adjective-Noun
+U7,bam,Bambara,Mande,Western Mande,Africa,SOV,OVX
+U7,brp,Barupu,Skou,Warapu,Papunesia,SOV,OVX
+U7,bri,Bribri,Chibchan,Western Isthmic Chibchan,North America,SOV,OVX
+U7,bus,Busa,Mande,Eastern Mande,Africa,SOV,OVX
+U7,cde,Carib (De'kwana),Cariban,Cariban,South America,SOV,OVX
+U7,diy,Diyari,Pama-Nyungan,Central Pama-Nyungan,Australia,SOV,OVX
+U7,djp,Djapu,Pama-Nyungan,Western Pama-Nyungan,Australia,SOV,OVX
+U7,dum,Dumo,Skou,Western Skou,Papunesia,SOV,OVX
+U7,epe,Epena Pedee,Choco,Choco,South America,SOV,OVX
+U7,gmw,Gumawana,Austronesian,Oceanic,Papunesia,SOV,OVX
+U7,isa,I'saka,Skou,Krisa,Papunesia,SOV,OVX
+U7,krr,Kairiru,Austronesian,Oceanic,Papunesia,SOV,OVX
+U7,kma,Kamaiurá,Tupian,Maweti-Guarani,South America,SOV,OVX
+U7,kaa,Karó (Arára),Tupian,Ramarama,South America,SOV,OVX
+U7,koa,Koasati,Muskogean,Muskogean,North America,SOV,OVX
+U7,kse,Koyraboro Senni,Songhay,Songhay,Africa,SOV,OVX
+U7,kya,Kuku-Yalanji,Pama-Nyungan,Northern Pama-Nyungan,Australia,SOV,OVX
+U7,mkg,Mandinka (Gambian),Mande,Western Mande,Africa,SOV,OVX
+U7,maw,Maninka (Western),Mande,Western Mande,Africa,SOV,OVX
+U7,man,Mano,Mande,Eastern Mande,Africa,SOV,OVX
+U7,mka,Mauka,Mande,Western Mande,Africa,SOV,OVX
+U7,mek,Mekens,Tupian,Tupari,South America,SOV,OVX
+U7,mde,Mende,Mande,Western Mande,Africa,SOV,OVX
+U7,mpa,Murrinh-Patha,Southern Daly,Murrinh-Patha,Australia,SOV,OVX
+U7,naj,Neo-Aramaic (Arbel Jewish),Afro-Asiatic,Semitic,Eurasia,SOV,OVX
+U7,nbr,Ngäbere,Chibchan,Guaymiic,North America,SOV,OVX
+U7,slb,Saliba (in Papua New Guinea),Austronesian,Oceanic,Papunesia,SOV,OVX
+U7,svs,Savosavo,Solomons East Papuan,Savosavo,Papunesia,SOV,OVX
+U7,sme,Seme,Siamou,Siamou,Africa,SOV,OVX
+U7,srn,Sirionó,Tupian,Maweti-Guarani,South America,SOV,OVX
+U7,sup,Supyire,Niger-Congo,Senufo,Africa,SOV,OVX
+U7,sus,Susu,Mande,Western Mande,Africa,SOV,OVX
+U7,tpt,Tapieté,Tupian,Maweti-Guarani,South America,SOV,OVX
+U7,tnn,Tunen,Niger-Congo,Bantu,Africa,SOV,OVX
+U7,vai,Vai,Mande,Western Mande,Africa,SOV,OVX
+U7,wna,Wan,Mande,Eastern Mande,Africa,SOV,OVX
+U7,wom,Womo,Skou,Serra Hills,Papunesia,SOV,OVX
+U7,xas,Xasonga,Mande,Western Mande,Africa,SOV,OVX
+U7,yid,Yidiny,Pama-Nyungan,Northern Pama-Nyungan,Australia,SOV,OVX
+U9,abu,Abun,Abun,Abun,Papunesia,Final,Prepositions
+U9,amq,Ambai,Austronesian,South Halmahera - West New Guinea,Papunesia,Final,Prepositions
+U9,anj,Anejom,Austronesian,Oceanic,Papunesia,Final,Prepositions
+U9,anc,Angas,Afro-Asiatic,West Chadic,Africa,Final,Prepositions
+U9,api,Apinayé,Macro-Ge,Je Setentrional,South America,Initial,Postpositions
+U9,asy,Arabic (Syrian),Afro-Asiatic,Semitic,Eurasia,Final,Prepositions
+U9,arp,Arapesh (Mountain),Torricelli,Kombio-Arapesh,Papunesia,Final,Prepositions
+U9,aro,Arosi,Austronesian,Oceanic,Papunesia,Final,Prepositions
+U9,ata,Atayal,Austronesian,Atayalic,Papunesia,Final,Prepositions
+U9,bab,Babungo,Niger-Congo,Wide Grassfields,Africa,Final,Prepositions
+U9,bag,Bagirmi,Central Sudanic,Bongo-Bagirmi,Africa,Final,Prepositions
+U9,bho,Bhojpuri,Indo-European,Indic,Eurasia,Initial,Postpositions
+U9,bir,Birom,Niger-Congo,Benue-Congo Plateau,Africa,Final,Prepositions
+U9,bgo,Bongo,Central Sudanic,Bongo-Bagirmi,Africa,Final,Prepositions
+U9,bra,Brao,Austro-Asiatic,Bahnaric,Eurasia,Final,Prepositions
+U9,bud,Buduma,Afro-Asiatic,Biu-Mandara,Africa,Final,Prepositions
+U9,bya,Byansi,Sino-Tibetan,Bodic,Eurasia,Initial,Postpositions
+U9,cnl,Canela,Macro-Ge,Je Setentrional,South America,Initial,Postpositions
+U9,cso,Chatino (Sierra Occidental),Oto-Manguean,Zapotecan,North America,Final,Prepositions
+U9,chr,Chrau,Austro-Asiatic,Bahnaric,Eurasia,Final,Prepositions
+U9,drm,Darma,Sino-Tibetan,Bodic,Eurasia,Initial,Postpositions
+U9,dji,Djingili,Mirndi,Djingili,Australia,Initial,Postpositions
+U9,don,Dong (Southern),Tai-Kadai,Kam-Tai,Eurasia,Final,Prepositions
+U9,duk,Duka,Niger-Congo,Central Kainji,Africa,Final,Prepositions
+U9,egn,Engenni,Niger-Congo,Edoid,Africa,Final,Prepositions
+U9,ese,Ese Ejja,Pano-Tacanan,Tacanan,South America,Initial,Postpositions
+U9,eud,Eudeve,Uto-Aztecan,Opata-Eudeve,North America,Initial,Postpositions
+U9,fua,Fulfulde (Adamawa),Niger-Congo,Peul-Serer,Africa,Final,Prepositions
+U9,fut,Futuna-Aniwa,Austronesian,Oceanic,Papunesia,Final,Prepositions
+U9,fye,Fyem,Niger-Congo,Benue-Congo Plateau,Africa,Final,Prepositions
+U9,gav,Gavião,Tupian,Monde,South America,Initial,Postpositions
+U9,gbb,Gbeya Bossangoa,Niger-Congo,Gbaya-Manza-Ngbaka,Africa,Final,Prepositions
+U9,gel,Gela,Austronesian,Oceanic,Papunesia,Final,Prepositions
+U9,git,Gitksan,Tsimshianic,Tsimshianic,North America,Final,Prepositions
+U9,goe,Goemai,Afro-Asiatic,West Chadic,Africa,Final,Prepositions
+U9,grb,Grebo,Niger-Congo,Kru,Africa,Initial,Postpositions
+U9,gud,Gude,Afro-Asiatic,Biu-Mandara,Africa,Final,Prepositions
+U9,hat,Hatam,Hatim-Mansim,Hatim-Mansim,Papunesia,Final,Prepositions
+U9,hau,Hausa,Afro-Asiatic,West Chadic,Africa,Final,Prepositions
+U9,hdi,Hdi,Afro-Asiatic,Biu-Mandara,Africa,Final,Prepositions
+U9,hin,Hindi,Indo-European,Indic,Eurasia,Initial,Postpositions
+U9,hop,Hopi,Uto-Aztecan,Northern Uto-Aztecan,North America,Initial,Postpositions
+U9,ifm,Ifumu,Niger-Congo,Bantu,Africa,Final,Prepositions
+U9,ik,Ik,Eastern Sudanic,Kuliak,Africa,Final,Prepositions
+U9,jar,Izere,Niger-Congo,Benue-Congo Plateau,Africa,Final,Prepositions
+U9,izi,Izi,Niger-Congo,Igboid,Africa,Final,Prepositions
+U9,juk,Jukun,Niger-Congo,Jukunoid,Africa,Final,Prepositions
+U9,kby,Kabiyé,Niger-Congo,Grusi,Africa,Final,Prepositions
+U9,knk,Kanakuru,Afro-Asiatic,West Chadic,Africa,Final,Prepositions
+U9,kar,Kara (in Central African Republic),Central Sudanic,Bongo-Bagirmi,Africa,Final,Prepositions
+U9,krj,Karadjeri,Pama-Nyungan,Western Pama-Nyungan,Australia,Initial,Postpositions
+U9,kbw,Karen (Bwe),Sino-Tibetan,Karen,Eurasia,Final,Prepositions
+U9,kpw,Karen (Pwo),Sino-Tibetan,Karen,Eurasia,Final,Prepositions
+U9,ksg,Karen (Sgaw),Sino-Tibetan,Karen,Eurasia,Final,Prepositions
+U9,kmj,Karimojong,Eastern Sudanic,Eastern Nilotic,Africa,Final,Prepositions
+U9,kau,Kaulong,Austronesian,Oceanic,Papunesia,Final,Prepositions
+U9,kel,Kele,Austronesian,Oceanic,Papunesia,Final,Prepositions
+U9,ker,Kera,Afro-Asiatic,East Chadic,Africa,Final,Prepositions
+U9,ksa,Keresan (Santa Ana),Keresan,Keresan,North America,Initial,Postpositions
+U9,khm,Khmer,Austro-Asiatic,Khmer,Eurasia,Final,Prepositions
+U9,kmu,Khmu',Austro-Asiatic,Khmuic,Eurasia,Final,Prepositions
+U9,kil,Kiluba,Niger-Congo,Bantu,Africa,Final,Prepositions
+U9,kre,Kresh,Central Sudanic,Kresh,Africa,Final,Prepositions
+U9,kwn,Kwangali,Niger-Congo,Bantu,Africa,Final,Prepositions
+U9,lac,Lacandón,Mayan,Mayan,North America,Final,Prepositions
+U9,lag,Lagwan,Afro-Asiatic,Biu-Mandara,Africa,Final,Prepositions
+U9,lmg,Lamang,Afro-Asiatic,Biu-Mandara,Africa,Final,Prepositions
+U9,lao,Lao,Tai-Kadai,Kam-Tai,Eurasia,Final,Prepositions
+U9,lel,Lele,Afro-Asiatic,East Chadic,Africa,Final,Prepositions
+U9,len,Lenakel,Austronesian,Oceanic,Papunesia,Final,Prepositions
+U9,lew,Lewo,Austronesian,Oceanic,Papunesia,Final,Prepositions
+U9,lnd,Linda,Niger-Congo,Ubangi,Africa,Final,Prepositions
+U9,ldo,Londo,Niger-Congo,Bantu,Africa,Final,Prepositions
+U9,mae,Mae,Austronesian,Oceanic,Papunesia,Final,Prepositions
+U9,mmi,Mambai,Niger-Congo,Mbumic,Africa,Final,Prepositions
+U9,mmb,Mangap-Mbula,Austronesian,Oceanic,Papunesia,Final,Prepositions
+U9,myi,Mangarrayi,Mangarrayi-Maran,Mangarrayi,Australia,Final,Prepositions
+U9,mns,Mansi,Uralic,Ugric,Eurasia,Initial,Postpositions
+U9,mrg,Margi,Afro-Asiatic,Biu-Mandara,Africa,Final,Prepositions
+U9,mas,Masa,Afro-Asiatic,Masa,Africa,Final,Prepositions
+U9,max,Maxakalí,Macro-Ge,Maxakalian,South America,Initial,Postpositions
+U9,may,Maybrat,Maybrat,Maybrat,Papunesia,Final,Prepositions
+U9,mdo,Mbodomo,Niger-Congo,Gbaya-Manza-Ngbaka,Africa,Final,Prepositions
+U9,mbm,Mbum,Niger-Congo,Mbumic,Africa,Final,Prepositions
+U9,mea,Meyah,East Bird's Head,East Bird's Head,Papunesia,Final,Prepositions
+U9,hna,Mina,Afro-Asiatic,Biu-Mandara,Africa,Final,Prepositions
+U9,mxj,Mixtec (Jicaltepec),Oto-Manguean,Mixtec,North America,Final,Prepositions
+U9,mxp,Mixtec (Peñoles),Oto-Manguean,Mixtec,North America,Final,Prepositions
+U9,mxy,Mixtec (Yosondúa),Oto-Manguean,Mixtec,North America,Final,Prepositions
+U9,miy,Miya,Afro-Asiatic,West Chadic,Africa,Final,Prepositions
+U9,mon,Mon,Austro-Asiatic,Monic,Eurasia,Final,Prepositions
+U9,mpu,Mpur,Mpur,Mpur,Papunesia,Final,Prepositions
+U9,mum,Mumuye,Niger-Congo,Mumuye-Yandang,Africa,Final,Prepositions
+U9,mup,Mupun,Afro-Asiatic,West Chadic,Africa,Final,Prepositions
+U9,mgu,Musgu,Afro-Asiatic,Biu-Mandara,Africa,Final,Prepositions
+U9,mus,Mussau,Austronesian,Oceanic,Papunesia,Final,Prepositions
+U9,nan,Nandi,Eastern Sudanic,Eastern Nilotic,Africa,Final,Prepositions
+U9,nev,Nevome,Uto-Aztecan,Tepiman,North America,Initial,Postpositions
+U9,ngm,Ngambay,Central Sudanic,Bongo-Bagirmi,Africa,Final,Prepositions
+U9,ngb,Ngbaka (Minagende),Niger-Congo,Gbaya-Manza-Ngbaka,Africa,Final,Prepositions
+U9,nsg,Nisgha,Tsimshianic,Tsimshianic,North America,Final,Prepositions
+U9,nko,Nkore-Kiga,Niger-Congo,Bantu,Africa,Final,Prepositions
+U9,noo,Noon,Niger-Congo,Cangin,Africa,Final,Prepositions
+U9,nun,Nung (in Vietnam),Tai-Kadai,Kam-Tai,Eurasia,Final,Prepositions
+U9,obg,Ogbronuagum,Niger-Congo,Central Delta,Africa,Final,Prepositions
+U9,olo,Olo,Torricelli,Central Wapei,Papunesia,Final,Prepositions
+U9,pnx,Panará,Macro-Ge,Je Setentrional,South America,Initial,Postpositions
+U9,pan,Panjabi,Indo-European,Indic,Eurasia,Initial,Postpositions
+U9,per,Pero,Afro-Asiatic,West Chadic,Africa,Final,Prepositions
+U9,pod,Podoko,Afro-Asiatic,Biu-Mandara,Africa,Final,Prepositions
+U9,res,Resígaro,Arawakan,Japura-Colombia,South America,Initial,Postpositions
+U9,ret,Retuarã,Tucanoan,Tucanoan,South America,Initial,Postpositions
+U9,san,Sango,Niger-Congo,Ubangi,Africa,Final,Prepositions
+U9,sio,Sio,Austronesian,Oceanic,Papunesia,Final,Prepositions
+U9,sla,Slave,Na-Dene,Athapaskan,North America,Initial,Postpositions
+U9,so,So,Eastern Sudanic,Kuliak,Africa,Final,Prepositions
+U9,sob,Sobei,Austronesian,Oceanic,Papunesia,Final,Prepositions
+U9,sre,Sre,Austro-Asiatic,Bahnaric,Eurasia,Final,Prepositions
+U9,sti,Stieng,Austro-Asiatic,Bahnaric,Eurasia,Final,Prepositions
+U9,tac,Tacana,Pano-Tacanan,Tacanan,South America,Initial,Postpositions
+U9,taj,Tajik,Indo-European,Iranian,Eurasia,Final,Prepositions
+U9,tne,Temne,Niger-Congo,Northern Mel,Africa,Final,Prepositions
+U9,ter,Tera,Afro-Asiatic,Biu-Mandara,Africa,Final,Prepositions
+U9,tet,Tetela,Niger-Congo,Bantu,Africa,Final,Prepositions
+U9,ttn,Tetun,Austronesian,Central Malayo-Polynesian,Papunesia,Final,Prepositions
+U9,tha,Thai,Tai-Kadai,Kam-Tai,Eurasia,Final,Prepositions
+U9,tgk,Tigak,Austronesian,Oceanic,Papunesia,Final,Prepositions
+U9,tiw,Tiwi,Tiwian,Tiwian,Australia,Final,Prepositions
+U9,tri,Trique (Copala),Oto-Manguean,Trique,North America,Final,Prepositions
+U9,tuk,Tukang Besi,Austronesian,Celebic,Papunesia,Final,Prepositions
+U9,tna,Turkana,Eastern Sudanic,Eastern Nilotic,Africa,Final,Prepositions
+U9,uld,Uldeme,Afro-Asiatic,Biu-Mandara,Africa,Final,Prepositions
+U9,url,Urak Lawoi',Austronesian,Malayo-Sumbawan,Eurasia,Final,Prepositions
+U9,urd,Urdu,Indo-European,Indic,Eurasia,Initial,Postpositions
+U9,vie,Vietnamese,Austro-Asiatic,Vietic,Eurasia,Final,Prepositions
+U9,xav,Xavánte,Macro-Ge,Je Central,South America,Initial,Postpositions
+U9,yaq,Yaqui,Uto-Aztecan,Cahita,North America,Initial,Postpositions
+U9,yul,Yulu,Central Sudanic,Bongo-Bagirmi,Africa,Final,Prepositions
+U9,zai,Zapotec (Isthmus),Oto-Manguean,Zapotecan,North America,Final,Prepositions
+U9,zhn,Zhuang (Northern),Tai-Kadai,Kam-Tai,Eurasia,Final,Prepositions
+U9,zul,Zulu,Niger-Congo,Bantu,Africa,Final,Prepositions
+U10,agd,Agta (Dupaningan),Austronesian,Greater Central Philippine,Papunesia,VSO,Second position
+U10,kdz,Kadazan,Austronesian,North Borneo,Papunesia,VSO,Second position
+U10,mak,Makah,Wakashan,Southern Wakashan,North America,VSO,Second position
+U10,mam,Mam,Mayan,Mayan,North America,VSO,Second position
+U10,squ,Squamish,Salishan,Central Salish,North America,VSO,Second position
+U10,tag,Tagalog,Austronesian,Greater Central Philippine,Papunesia,VSO,Second position
+U10,tah,Tahitian,Austronesian,Oceanic,Papunesia,VSO,Second position
+U10,tpn,Tepehuan (Northern),Uto-Aztecan,Tepiman,North America,VSO,Second position
+U11,cze,Czech,Indo-European,Slavic,Eurasia,Interrogative word order,Not initial interrogative phrase
+U11,mng,Manggarai,Austronesian,Central Malayo-Polynesian,Papunesia,Interrogative word order,Not initial interrogative phrase
+U11,pal,Palauan,Austronesian,Palauan,Papunesia,Interrogative word order,Not initial interrogative phrase
+U12a,haw,Hawaiian,Austronesian,Oceanic,Papunesia,VSO,Not initial interrogative phrase
+U12a,hoa,Hoava,Austronesian,Oceanic,Papunesia,VSO,Not initial interrogative phrase
+U12a,kmj,Karimojong,Eastern Sudanic,Eastern Nilotic,Africa,VSO,Not initial interrogative phrase
+U12a,kkt,Kokota,Austronesian,Oceanic,Papunesia,VSO,Not initial interrogative phrase
+U12a,kro,Krongo,Kadu,Kadugli,Africa,VSO,Not initial interrogative phrase
+U12a,kuo,Kuot,Kuot,Kuot,Papunesia,VSO,Not initial interrogative phrase
+U12a,maa,Maasai,Eastern Sudanic,Eastern Nilotic,Africa,VSO,Not initial interrogative phrase
+U12a,maj,Majang,Eastern Sudanic,Majang,Africa,VSO,Not initial interrogative phrase
+U12a,mao,Maori,Austronesian,Oceanic,Papunesia,VSO,Not initial interrogative phrase
+U12a,mrl,Murle,Eastern Sudanic,South Surmic,Africa,VSO,Not initial interrogative phrase
+U12a,nan,Nandi,Eastern Sudanic,Eastern Nilotic,Africa,VSO,Not initial interrogative phrase
+U12a,nif,Niuafo'ou,Austronesian,Oceanic,Papunesia,VSO,Not initial interrogative phrase
+U12a,niu,Niuean,Austronesian,Oceanic,Papunesia,VSO,Not initial interrogative phrase
+U12a,pkt,Pokot,Eastern Sudanic,Southern Nilotic,Africa,VSO,Not initial interrogative phrase
+U12a,tah,Tahitian,Austronesian,Oceanic,Papunesia,VSO,Not initial interrogative phrase
+U12a,ten,Tennet,Eastern Sudanic,South Surmic,Africa,VSO,Not initial interrogative phrase
+U12a,tsi,Tsimshian (Coast),Tsimshianic,Tsimshianic,North America,VSO,Not initial interrogative phrase
+U12a,tna,Turkana,Eastern Sudanic,Eastern Nilotic,Africa,VSO,Not initial interrogative phrase
+U12a,zzo,Zapotec (Zoogocho),Oto-Manguean,Zapotecan,North America,VSO,Not initial interrogative phrase
+U12b,api,Apinayé,Macro-Ge,Je Setentrional,South America,SOV,Initial interrogative phrase
+U12b,bdm,Badimaya,Pama-Nyungan,Western Pama-Nyungan,Australia,SOV,Initial interrogative phrase
+U12b,bti,Betoi,Betoi,Betoi,South America,SOV,Initial interrogative phrase
+U12b,cnl,Canela,Macro-Ge,Je Setentrional,South America,SOV,Initial interrogative phrase
+U12b,cde,Carib (De'kwana),Cariban,Cariban,South America,SOV,Initial interrogative phrase
+U12b,cay,Cayapa,Barbacoan,Barbacoan,South America,SOV,Initial interrogative phrase
+U12b,des,Desano,Tucanoan,Tucanoan,South America,SOV,Initial interrogative phrase
+U12b,dhb,Dharumbal,Pama-Nyungan,Northern Pama-Nyungan,Australia,SOV,Initial interrogative phrase
+U12b,diy,Diyari,Pama-Nyungan,Central Pama-Nyungan,Australia,SOV,Initial interrogative phrase
+U12b,dji,Djingili,Mirndi,Djingili,Australia,SOV,Initial interrogative phrase
+U12b,daw,Dâw,Nadahup,Nadahup,South America,SOV,Initial interrogative phrase
+U12b,epe,Epena Pedee,Choco,Choco,South America,SOV,Initial interrogative phrase
+U12b,ese,Ese Ejja,Pano-Tacanan,Tacanan,South America,SOV,Initial interrogative phrase
+U12b,eud,Eudeve,Uto-Aztecan,Opata-Eudeve,North America,SOV,Initial interrogative phrase
+U12b,eve,Evenki,Altaic,Tungusic,Eurasia,SOV,Initial interrogative phrase
+U12b,ghb,Guahibo,Guahiban,Guahiban,South America,SOV,Initial interrogative phrase
+U12b,hmi,Huitoto (Minica),Witotoan,Witoto,South America,SOV,Initial interrogative phrase
+U12b,hpd,Hup,Nadahup,Nadahup,South America,SOV,Initial interrogative phrase
+U12b,kgu,Kalkatungu,Pama-Nyungan,Northern Pama-Nyungan,Australia,SOV,Initial interrogative phrase
+U12b,kma,Kamaiurá,Tupian,Maweti-Guarani,South America,SOV,Initial interrogative phrase
+U12b,kno,Kanoê,Kapixana,Kapixana,South America,SOV,Initial interrogative phrase
+U12b,knr,Kanuri,Saharan,Western Saharan,Africa,SOV,Initial interrogative phrase
+U12b,kaa,Karó (Arára),Tupian,Ramarama,South America,SOV,Initial interrogative phrase
+U12b,kyz,Kayabí,Tupian,Maweti-Guarani,South America,SOV,Initial interrogative phrase
+U12b,kyp,Kayapó,Macro-Ge,Je Setentrional,South America,SOV,Initial interrogative phrase
+U12b,kio,Kiowa,Kiowa-Tanoan,Kiowa-Tanoan,North America,SOV,Initial interrogative phrase
+U12b,kse,Koyraboro Senni,Songhay,Songhay,Africa,SOV,Initial interrogative phrase
+U12b,mne,Maidu (Northeast),Penutian,Maiduan,North America,SOV,Initial interrogative phrase
+U12b,mdn,Mandan,Siouan,Mandan,North America,SOV,Initial interrogative phrase
+U12b,mku,Maranungku,Western Daly,Wagaydy,Australia,SOV,Initial interrogative phrase
+U12b,mny,Margany,Pama-Nyungan,Northern Pama-Nyungan,Australia,SOV,Initial interrogative phrase
+U12b,mek,Mekens,Tupian,Tupari,South America,SOV,Initial interrogative phrase
+U12b,mde,Mende,Mande,Western Mande,Africa,SOV,Initial interrogative phrase
+U12b,mno,Mono (in United States),Uto-Aztecan,Northern Uto-Aztecan,North America,SOV,Initial interrogative phrase
+U12b,muu,Mundurukú,Tupian,Munduruku,South America,SOV,Initial interrogative phrase
+U12b,kho,Nama,Khoe-Kwadi,Khoe-Kwadi,Africa,SOV,Initial interrogative phrase
+U12b,nev,Nevome,Uto-Aztecan,Tepiman,North America,SOV,Initial interrogative phrase
+U12b,pno,Paiute (Northern),Uto-Aztecan,Northern Uto-Aztecan,North America,SOV,Initial interrogative phrase
+U12b,pir,Piro,Arawakan,Purus,South America,SOV,Initial interrogative phrase
+U12b,qim,Quechua (Imbabura),Quechuan,Quechuan,South America,SOV,Initial interrogative phrase
+U12b,ret,Retuarã,Tucanoan,Tucanoan,South America,SOV,Initial interrogative phrase
+U12b,src,Sarcee,Na-Dene,Athapaskan,North America,SOV,Initial interrogative phrase
+U12b,shh,Sharanahua,Pano-Tacanan,Panoan,South America,SOV,Initial interrogative phrase
+U12b,shi,Shiriana,Yanomam,Yanomam,South America,SOV,Initial interrogative phrase
+U12b,sia,Siane,Trans-New Guinea,Siane-Yagaria,Papunesia,SOV,Initial interrogative phrase
+U12b,srn,Sirionó,Tupian,Maweti-Guarani,South America,SOV,Initial interrogative phrase
+U12b,tpt,Tapieté,Tupian,Maweti-Guarani,South America,SOV,Initial interrogative phrase
+U12b,tce,Tarahumara (Central),Uto-Aztecan,Tarahumaran,North America,SOV,Initial interrogative phrase
+U12b,tar,Tariana,Arawakan,Japura-Colombia,South America,SOV,Initial interrogative phrase
+U12b,tig,Tigrinya,Afro-Asiatic,Semitic,Africa,SOV,Initial interrogative phrase
+U12b,tbu,Tubu,Saharan,Western Saharan,Africa,SOV,Initial interrogative phrase
+U12b,urk,Urubú-Kaapor,Tupian,Maweti-Guarani,South America,SOV,Initial interrogative phrase
+U12b,wlw,Warluwara,Pama-Nyungan,Western Pama-Nyungan,Australia,SOV,Initial interrogative phrase
+U12b,way,Wayampi,Tupian,Maweti-Guarani,South America,SOV,Initial interrogative phrase
+U12b,yuw,Yuwaalaraay,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,SOV,Initial interrogative phrase
+U12b,zay,Zayse,Afro-Asiatic,Ta-Ne-Omotic,Africa,SOV,Initial interrogative phrase
+U12b,zun,Zuni,Zuni,Zuni,North America,SOV,Initial interrogative phrase
+U12b,eme,Émérillon,Tupian,Maweti-Guarani,South America,SOV,Initial interrogative phrase
+U17,agc,Agta (Central),Austronesian,Greater Central Philippine,Papunesia,VSO,Adjective-Noun
+U17,agd,Agta (Dupaningan),Austronesian,Greater Central Philippine,Papunesia,VSO,Adjective-Noun
+U17,bco,Bella Coola,Salishan,Bella Coola,North America,VSO,Adjective-Noun
+U17,cha,Chamorro,Austronesian,Chamorro,Papunesia,VSO,Adjective-Noun
+U17,gud,Gude,Afro-Asiatic,Biu-Mandara,Africa,VSO,Adjective-Noun
+U17,hlu,Halkomelem (Upriver),Salishan,Central Salish,North America,VSO,Adjective-Noun
+U17,hei,Heiltsuk,Wakashan,Northern Wakashan,North America,VSO,Adjective-Noun
+U17,ilo,Ilocano,Austronesian,Northern Luzon,Papunesia,VSO,Adjective-Noun
+U17,jak,Jakaltek,Mayan,Mayan,North America,VSO,Adjective-Noun
+U17,shp,Klikitat,Penutian,Sahaptian,North America,VSO,Adjective-Noun
+U17,lil,Lillooet,Salishan,Interior Salish,North America,VSO,Adjective-Noun
+U17,maj,Majang,Eastern Sudanic,Majang,Africa,VSO,Adjective-Noun
+U17,mwb,Manobo (Western Bukidnon),Austronesian,Greater Central Philippine,Papunesia,VSO,Adjective-Noun
+U17,msq,Musqueam,Salishan,Central Salish,North America,VSO,Adjective-Noun
+U17,nsg,Nisgha,Tsimshianic,Tsimshianic,North America,VSO,Adjective-Noun
+U17,qui,Quileute,Chimakuan,Chimakuan,North America,VSO,Adjective-Noun
+U17,smp,Shompen,Shompen,Shompen,Eurasia,VSO,Adjective-Noun
+U17,qum,Sipakapense,Mayan,Mayan,North America,VSO,Adjective-Noun
+U17,squ,Squamish,Salishan,Central Salish,North America,VSO,Adjective-Noun
+U17,tsi,Tsimshian (Coast),Tsimshianic,Tsimshianic,North America,VSO,Adjective-Noun
+U18a,bai,Bai,Sino-Tibetan,Macro-Bai,Eurasia,Adjective-Noun,Noun-Demonstrative
+U18a,bak,Baka (in Cameroon),Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Demonstrative
+U18a,bka,Baka (in South Sudan),Central Sudanic,Bongo-Bagirmi,Africa,Adjective-Noun,Noun-Demonstrative
+U18a,bbu,Barambu,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Demonstrative
+U18a,bco,Bella Coola,Salishan,Bella Coola,North America,Adjective-Noun,Noun-Demonstrative
+U18a,chh,Chaha,Afro-Asiatic,Semitic,Africa,Adjective-Noun,Noun-Demonstrative
+U18a,gbs,Gbaya (Southwest),Niger-Congo,Gbaya-Manza-Ngbaka,Africa,Adjective-Noun,Noun-Demonstrative
+U18a,gbb,Gbeya Bossangoa,Niger-Congo,Gbaya-Manza-Ngbaka,Africa,Adjective-Noun,Noun-Demonstrative
+U18a,gok,Gokana,Niger-Congo,Ogonoid,Africa,Adjective-Noun,Noun-Demonstrative
+U18a,iaa,Iaai,Austronesian,Oceanic,Papunesia,Adjective-Noun,Noun-Demonstrative
+U18a,jak,Jakaltek,Mayan,Mayan,North America,Adjective-Noun,Noun-Demonstrative
+U18a,lnd,Linda,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Demonstrative
+U18a,maj,Majang,Eastern Sudanic,Majang,Africa,Adjective-Noun,Noun-Demonstrative
+U18a,myg,Mayogo,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Demonstrative
+U18a,mdo,Mbodomo,Niger-Congo,Gbaya-Manza-Ngbaka,Africa,Adjective-Noun,Noun-Demonstrative
+U18a,mnz,Munzombo,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Demonstrative
+U18a,mus,Mussau,Austronesian,Oceanic,Papunesia,Adjective-Noun,Noun-Demonstrative
+U18a,ndy,Ndyuka,other,Creoles and Pidgins,South America,Adjective-Noun,Noun-Demonstrative
+U18a,nsg,Nisgha,Tsimshianic,Tsimshianic,North America,Adjective-Noun,Noun-Demonstrative
+U18a,nza,Nzakara,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Demonstrative
+U18a,obg,Ogbronuagum,Niger-Congo,Central Delta,Africa,Adjective-Noun,Noun-Demonstrative
+U18a,san,Sango,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Demonstrative
+U18a,tin,Tinrin,Austronesian,Oceanic,Papunesia,Adjective-Noun,Noun-Demonstrative
+U18a,tsi,Tsimshian (Coast),Tsimshianic,Tsimshianic,North America,Adjective-Noun,Noun-Demonstrative
+U18a,xar,Xârâcùù,Austronesian,Oceanic,Papunesia,Adjective-Noun,Noun-Demonstrative
+U18b,amb,Ambulas,Sepik,Ndu,Papunesia,Adjective-Noun,Noun-Numeral
+U18b,bai,Bai,Sino-Tibetan,Macro-Bai,Eurasia,Adjective-Noun,Noun-Numeral
+U18b,bak,Baka (in Cameroon),Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Numeral
+U18b,bka,Baka (in South Sudan),Central Sudanic,Bongo-Bagirmi,Africa,Adjective-Noun,Noun-Numeral
+U18b,blt,Balti,Sino-Tibetan,Bodic,Eurasia,Adjective-Noun,Noun-Numeral
+U18b,bbu,Barambu,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Numeral
+U18b,bod,Bodo,Sino-Tibetan,Brahmaputran,Eurasia,Adjective-Noun,Noun-Numeral
+U18b,eip,Eipo,Trans-New Guinea,Mek,Papunesia,Adjective-Noun,Noun-Numeral
+U18b,for,Fore,Trans-New Guinea,Fore-Gimi,Papunesia,Adjective-Noun,Noun-Numeral
+U18b,gal,Galo,Sino-Tibetan,Tani,Eurasia,Adjective-Noun,Noun-Numeral
+U18b,gbs,Gbaya (Southwest),Niger-Congo,Gbaya-Manza-Ngbaka,Africa,Adjective-Noun,Noun-Numeral
+U18b,gbb,Gbeya Bossangoa,Niger-Congo,Gbaya-Manza-Ngbaka,Africa,Adjective-Noun,Noun-Numeral
+U18b,gud,Gude,Afro-Asiatic,Biu-Mandara,Africa,Adjective-Noun,Noun-Numeral
+U18b,gur,Gurung,Sino-Tibetan,Bodic,Eurasia,Adjective-Noun,Noun-Numeral
+U18b,hau,Hausa,Afro-Asiatic,West Chadic,Africa,Adjective-Noun,Noun-Numeral
+U18b,idu,Idu,Sino-Tibetan,Digaroan,Eurasia,Adjective-Noun,Noun-Numeral
+U18b,kew,Kewa,Trans-New Guinea,Enga_Kewa-Huli,Papunesia,Adjective-Noun,Noun-Numeral
+U18b,lnd,Linda,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Numeral
+U18b,ma,Ma,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Numeral
+U18b,maj,Majang,Eastern Sudanic,Majang,Africa,Adjective-Noun,Noun-Numeral
+U18b,myg,Mayogo,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Numeral
+U18b,mdo,Mbodomo,Niger-Congo,Gbaya-Manza-Ngbaka,Africa,Adjective-Noun,Noun-Numeral
+U18b,msg,Mising,Sino-Tibetan,Tani,Eurasia,Adjective-Noun,Noun-Numeral
+U18b,mnz,Munzombo,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Numeral
+U18b,new,Newari (Kathmandu),Sino-Tibetan,Himalayish,Eurasia,Adjective-Noun,Noun-Numeral
+U18b,nis,Nyishi,Sino-Tibetan,Tani,Eurasia,Adjective-Noun,Noun-Numeral
+U18b,nza,Nzakara,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Numeral
+U18b,paa,Pa'a,Afro-Asiatic,West Chadic,Africa,Adjective-Noun,Noun-Numeral
+U18b,paw,Pawaian,Teberan-Pawaian,Pawaian,Papunesia,Adjective-Noun,Noun-Numeral
+U18b,prk,Purki,Sino-Tibetan,Bodic,Eurasia,Adjective-Noun,Noun-Numeral
+U18b,san,Sango,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Numeral
+U18b,tam,Tamang (Eastern),Sino-Tibetan,Bodic,Eurasia,Adjective-Noun,Noun-Numeral
+U18b,thk,Thakali,Sino-Tibetan,Bodic,Eurasia,Adjective-Noun,Noun-Numeral
+U18b,tgl,Tshangla,Sino-Tibetan,Bodic,Eurasia,Adjective-Noun,Noun-Numeral
+U18b,ygr,Yagaria,Trans-New Guinea,Siane-Yagaria,Papunesia,Adjective-Noun,Noun-Numeral
+U18b,yar,Yareba,Trans-New Guinea,Yareban,Papunesia,Adjective-Noun,Noun-Numeral
+U18b,zan,Zande,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Numeral
+U18c,amb,Ambulas,Sepik,Ndu,Papunesia,Adjective-Noun,Demonstrative-Noun + Noun-Numeral
+U18c,bai,Bai,Sino-Tibetan,Macro-Bai,Eurasia,Adjective-Noun,Noun-Demonstrative + Noun-Numeral
+U18c,bak,Baka (in Cameroon),Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Demonstrative + Noun-Numeral
+U18c,bka,Baka (in South Sudan),Central Sudanic,Bongo-Bagirmi,Africa,Adjective-Noun,Noun-Demonstrative + Noun-Numeral
+U18c,blt,Balti,Sino-Tibetan,Bodic,Eurasia,Adjective-Noun,Demonstrative-Noun + Noun-Numeral
+U18c,bbu,Barambu,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Demonstrative + Noun-Numeral
+U18c,bod,Bodo,Sino-Tibetan,Brahmaputran,Eurasia,Adjective-Noun,Demonstrative-Noun + Noun-Numeral
+U18c,chh,Chaha,Afro-Asiatic,Semitic,Africa,Adjective-Noun,Noun-Demonstrative + Numeral-Noun
+U18c,for,Fore,Trans-New Guinea,Fore-Gimi,Papunesia,Adjective-Noun,Demonstrative-Noun + Noun-Numeral
+U18c,gbs,Gbaya (Southwest),Niger-Congo,Gbaya-Manza-Ngbaka,Africa,Adjective-Noun,Noun-Demonstrative + Noun-Numeral
+U18c,gbb,Gbeya Bossangoa,Niger-Congo,Gbaya-Manza-Ngbaka,Africa,Adjective-Noun,Noun-Demonstrative + Noun-Numeral
+U18c,gok,Gokana,Niger-Congo,Ogonoid,Africa,Adjective-Noun,Noun-Demonstrative + Numeral-Noun
+U18c,gur,Gurung,Sino-Tibetan,Bodic,Eurasia,Adjective-Noun,Demonstrative-Noun + Noun-Numeral
+U18c,iaa,Iaai,Austronesian,Oceanic,Papunesia,Adjective-Noun,Noun-Demonstrative + Numeral-Noun
+U18c,idu,Idu,Sino-Tibetan,Digaroan,Eurasia,Adjective-Noun,Demonstrative-Noun + Noun-Numeral
+U18c,jak,Jakaltek,Mayan,Mayan,North America,Adjective-Noun,Noun-Demonstrative + Numeral-Noun
+U18c,kew,Kewa,Trans-New Guinea,Enga_Kewa-Huli,Papunesia,Adjective-Noun,Demonstrative-Noun + Noun-Numeral
+U18c,lnd,Linda,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Demonstrative + Noun-Numeral
+U18c,maj,Majang,Eastern Sudanic,Majang,Africa,Adjective-Noun,Noun-Demonstrative + Noun-Numeral
+U18c,myg,Mayogo,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Demonstrative + Noun-Numeral
+U18c,mdo,Mbodomo,Niger-Congo,Gbaya-Manza-Ngbaka,Africa,Adjective-Noun,Noun-Demonstrative + Noun-Numeral
+U18c,msg,Mising,Sino-Tibetan,Tani,Eurasia,Adjective-Noun,Demonstrative-Noun + Noun-Numeral
+U18c,mnz,Munzombo,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Demonstrative + Noun-Numeral
+U18c,mus,Mussau,Austronesian,Oceanic,Papunesia,Adjective-Noun,Noun-Demonstrative + Numeral-Noun
+U18c,ndy,Ndyuka,other,Creoles and Pidgins,South America,Adjective-Noun,Noun-Demonstrative + Numeral-Noun
+U18c,new,Newari (Kathmandu),Sino-Tibetan,Himalayish,Eurasia,Adjective-Noun,Demonstrative-Noun + Noun-Numeral
+U18c,nsg,Nisgha,Tsimshianic,Tsimshianic,North America,Adjective-Noun,Noun-Demonstrative + Numeral-Noun
+U18c,nza,Nzakara,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Demonstrative + Noun-Numeral
+U18c,obg,Ogbronuagum,Niger-Congo,Central Delta,Africa,Adjective-Noun,Noun-Demonstrative + Numeral-Noun
+U18c,paw,Pawaian,Teberan-Pawaian,Pawaian,Papunesia,Adjective-Noun,Demonstrative-Noun + Noun-Numeral
+U18c,prk,Purki,Sino-Tibetan,Bodic,Eurasia,Adjective-Noun,Demonstrative-Noun + Noun-Numeral
+U18c,san,Sango,Niger-Congo,Ubangi,Africa,Adjective-Noun,Noun-Demonstrative + Noun-Numeral
+U18c,tam,Tamang (Eastern),Sino-Tibetan,Bodic,Eurasia,Adjective-Noun,Demonstrative-Noun + Noun-Numeral
+U18c,thk,Thakali,Sino-Tibetan,Bodic,Eurasia,Adjective-Noun,Demonstrative-Noun + Noun-Numeral
+U18c,tin,Tinrin,Austronesian,Oceanic,Papunesia,Adjective-Noun,Noun-Demonstrative + Numeral-Noun
+U18c,tgl,Tshangla,Sino-Tibetan,Bodic,Eurasia,Adjective-Noun,Demonstrative-Noun + Noun-Numeral
+U18c,tsi,Tsimshian (Coast),Tsimshianic,Tsimshianic,North America,Adjective-Noun,Noun-Demonstrative + Numeral-Noun
+U18c,xar,Xârâcùù,Austronesian,Oceanic,Papunesia,Adjective-Noun,Noun-Demonstrative + Numeral-Noun
+U21,ala,Alamblak,Sepik,Sepik Hill,Papunesia,Adjective-Degree word,OV and AdjN
+U21,amc,Amahuaca,Pano-Tacanan,Panoan,South America,Adjective-Degree word,OV and NAdj
+U21,ame,Amele,Trans-New Guinea,Mabuso,Papunesia,Adjective-Degree word,OV and NAdj
+U21,agm,Angami,Sino-Tibetan,Angami-Pochuri,Eurasia,Adjective-Degree word,OV and NAdj
+U21,apl,Apalaí,Cariban,Cariban,South America,Adjective-Degree word,OV and NAdj
+U21,asm,Asmat,Asmat-Kamrau Bay,Asmat-Kamrau Bay,Papunesia,Adjective-Degree word,OV and NAdj
+U21,awt,Awtuw,Sepik,Ram,Papunesia,Adjective-Degree word,OV and NAdj
+U21,bdw,Baham,Greater West Bomberai,West Bomberai,Papunesia,Adjective-Degree word,OV and NAdj
+U21,brp,Barupu,Skou,Warapu,Papunesia,Adjective-Degree word,OV and NAdj
+U21,bry,Baruya,Trans-New Guinea,Nuclear Angan,Papunesia,Adjective-Degree word,OV and NAdj
+U21,baw,Bawm,Sino-Tibetan,Kuki-Chin,Eurasia,Adjective-Degree word,OV and NAdj
+U21,car,Carib,Cariban,Cariban,South America,Adjective-Degree word,OV and AdjN
+U21,cmr,Chin (Mara),Sino-Tibetan,Kuki-Chin,Eurasia,Adjective-Degree word,OV and NAdj
+U21,ctm,Chitimacha,Chitimacha,Chitimacha,North America,Adjective-Degree word,OV and NAdj
+U21,cro,Crow,Siouan,Missouri River Siouan,North America,Adjective-Degree word,OV and NAdj
+U21,dag,Daga,Trans-New Guinea,Dagan,Papunesia,Adjective-Degree word,OV and NAdj
+U21,ese,Ese Ejja,Pano-Tacanan,Tacanan,South America,Adjective-Degree word,OV and NAdj
+U21,gln,Golin,Trans-New Guinea,Chimbu-Wahgi,Papunesia,Adjective-Degree word,OV and NAdj
+U21,gmw,Gumawana,Austronesian,Oceanic,Papunesia,Adjective-Degree word,OV and NAdj
+U21,hai,Haida,Haida,Haida,North America,Adjective-Degree word,OV and NAdj
+U21,hau,Hausa,Afro-Asiatic,West Chadic,Africa,Adjective-Degree word,VO and AdjN
+U21,hix,Hixkaryana,Cariban,Cariban,South America,Adjective-Degree word,OV and NAdj
+U21,isa,I'saka,Skou,Krisa,Papunesia,Adjective-Degree word,OV and NAdj
+U21,iaa,Iaai,Austronesian,Oceanic,Papunesia,Adjective-Degree word,VO and AdjN
+U21,jad,Jad,Sino-Tibetan,Bodic,Eurasia,Adjective-Degree word,OV and NAdj
+U21,jms,Jamsay,Dogon,Dogon,Africa,Adjective-Degree word,OV and NAdj
+U21,kng,Kaingang,Macro-Ge,Je Meridional,South America,Adjective-Degree word,OV and NAdj
+U21,krr,Kairiru,Austronesian,Oceanic,Papunesia,Adjective-Degree word,OV and NAdj
+U21,kmz,Kamasau,Torricelli,Marienberg,Papunesia,Adjective-Degree word,OV and NAdj
+U21,knr,Kanuri,Saharan,Western Saharan,Africa,Adjective-Degree word,OV and NAdj
+U21,kob,Kobon,Trans-New Guinea,Kalam-Kobon,Papunesia,Adjective-Degree word,OV and NAdj
+U21,kta,Koita,Trans-New Guinea,Koiarian,Papunesia,Adjective-Degree word,OV and NAdj
+U21,kre,Kresh,Central Sudanic,Kresh,Africa,Adjective-Degree word,VO and AdjN
+U21,kwo,Kwoma,Sepik,Nukuma,Papunesia,Adjective-Degree word,OV and AdjN
+U21,lal,Lalo,Sino-Tibetan,Burmese-Lolo,Eurasia,Adjective-Degree word,OV and NAdj
+U21,mac,Macushi,Cariban,Cariban,South America,Adjective-Degree word,OV and NAdj
+U21,mnm,Manam,Austronesian,Oceanic,Papunesia,Adjective-Degree word,OV and NAdj
+U21,mku,Maranungku,Western Daly,Wagaydy,Australia,Adjective-Degree word,OV and NAdj
+U21,mau,Maung,Iwaidjan,Iwaidjan,Australia,Adjective-Degree word,VO and AdjN
+U21,miz,Mizo,Sino-Tibetan,Kuki-Chin,Eurasia,Adjective-Degree word,OV and NAdj
+U21,mpa,Murrinh-Patha,Southern Daly,Murrinh-Patha,Australia,Adjective-Degree word,OV and NAdj
+U21,nab,Nabak,Trans-New Guinea,Huon,Papunesia,Adjective-Degree word,OV and NAdj
+U21,ngt,Naga (Tangkhul),Sino-Tibetan,Tangkhul-Maring,Eurasia,Adjective-Degree word,OV and NAdj
+U21,nam,Namia,Sepik,Yellow River,Papunesia,Adjective-Degree word,OV and NAdj
+U21,nnk,Nankina,Trans-New Guinea,Finisterre,Papunesia,Adjective-Degree word,OV and NAdj
+U21,nnd,Nend,Trans-New Guinea,Sogeram,Papunesia,Adjective-Degree word,OV and NAdj
+U21,nca,Nicobarese (Car),Austro-Asiatic,Nicobarese,Eurasia,Adjective-Degree word,VO and AdjN
+U21,oro,Orokaiva,Trans-New Guinea,Binanderean,Papunesia,Adjective-Degree word,OV and NAdj
+U21,pkn,Paakantyi,Pama-Nyungan,Central Pama-Nyungan,Australia,Adjective-Degree word,VO and AdjN
+U21,pit,Pitjantjatjara,Pama-Nyungan,Western Pama-Nyungan,Australia,Adjective-Degree word,OV and NAdj
+U21,ram,Rama,Chibchan,Rama,North America,Adjective-Degree word,OV and NAdj
+U21,syu,Salt-Yui,Trans-New Guinea,Chimbu-Wahgi,Papunesia,Adjective-Degree word,OV and NAdj
+U21,san,Sango,Niger-Congo,Ubangi,Africa,Adjective-Degree word,VO and AdjN
+U21,snm,Sanuma,Yanomam,Yanomam,South America,Adjective-Degree word,OV and NAdj
+U21,snt,Sentani,Sentanic,Sentanic,Papunesia,Adjective-Degree word,OV and NAdj
+U21,sng,Sinaugoro,Austronesian,Oceanic,Papunesia,Adjective-Degree word,OV and NAdj
+U21,srn,Sirionó,Tupian,Maweti-Guarani,South America,Adjective-Degree word,OV and NAdj
+U21,sro,Siroi,Trans-New Guinea,Rai Coast,Papunesia,Adjective-Degree word,OV and NAdj
+U21,tak,Takia,Austronesian,Oceanic,Papunesia,Adjective-Degree word,OV and NAdj
+U21,taw,Tawala,Austronesian,Oceanic,Papunesia,Adjective-Degree word,OV and NAdj
+U21,tib,Tibetan (Standard Spoken),Sino-Tibetan,Bodic,Eurasia,Adjective-Degree word,OV and NAdj
+U21,tun,Tunica,Tunica,Tunica,North America,Adjective-Degree word,OV and NAdj
+U21,ung,Ungarinjin,Worrorran,Worrorran,Australia,Adjective-Degree word,OV and NAdj
+U21,urk,Urubú-Kaapor,Tupian,Maweti-Guarani,South America,Adjective-Degree word,OV and NAdj
+U21,wbn,Wambon,Trans-New Guinea,Dumut,Papunesia,Adjective-Degree word,OV and NAdj
+U21,wra,Warao,Warao,Warao,South America,Adjective-Degree word,OV and NAdj
+U21,wsk,Waskia,Trans-New Guinea,Kowan,Papunesia,Adjective-Degree word,OV and NAdj
+U21,yar,Yareba,Trans-New Guinea,Yareban,Papunesia,Adjective-Degree word,OV and AdjN
+U21,ycn,Yucuna,Arawakan,Japura-Colombia,South America,Adjective-Degree word,VO and AdjN
+U21a,ala,Alamblak,Sepik,Sepik Hill,Papunesia,Adjective-Degree word,Adjective-Noun
+U21a,car,Carib,Cariban,Cariban,South America,Adjective-Degree word,Adjective-Noun
+U21a,hau,Hausa,Afro-Asiatic,West Chadic,Africa,Adjective-Degree word,Adjective-Noun
+U21a,iaa,Iaai,Austronesian,Oceanic,Papunesia,Adjective-Degree word,Adjective-Noun
+U21a,kre,Kresh,Central Sudanic,Kresh,Africa,Adjective-Degree word,Adjective-Noun
+U21a,kwo,Kwoma,Sepik,Nukuma,Papunesia,Adjective-Degree word,Adjective-Noun
+U21a,mau,Maung,Iwaidjan,Iwaidjan,Australia,Adjective-Degree word,Adjective-Noun
+U21a,nca,Nicobarese (Car),Austro-Asiatic,Nicobarese,Eurasia,Adjective-Degree word,Adjective-Noun
+U21a,pkn,Paakantyi,Pama-Nyungan,Central Pama-Nyungan,Australia,Adjective-Degree word,Adjective-Noun
+U21a,san,Sango,Niger-Congo,Ubangi,Africa,Adjective-Degree word,Adjective-Noun
+U21a,yar,Yareba,Trans-New Guinea,Yareban,Papunesia,Adjective-Degree word,Adjective-Noun
+U21a,ycn,Yucuna,Arawakan,Japura-Colombia,South America,Adjective-Degree word,Adjective-Noun
+U21b,ala,Alamblak,Sepik,Sepik Hill,Papunesia,Adjective-Degree word,OV
+U21b,amc,Amahuaca,Pano-Tacanan,Panoan,South America,Adjective-Degree word,OV
+U21b,ame,Amele,Trans-New Guinea,Mabuso,Papunesia,Adjective-Degree word,OV
+U21b,agm,Angami,Sino-Tibetan,Angami-Pochuri,Eurasia,Adjective-Degree word,OV
+U21b,apl,Apalaí,Cariban,Cariban,South America,Adjective-Degree word,OV
+U21b,asm,Asmat,Asmat-Kamrau Bay,Asmat-Kamrau Bay,Papunesia,Adjective-Degree word,OV
+U21b,awt,Awtuw,Sepik,Ram,Papunesia,Adjective-Degree word,OV
+U21b,bdw,Baham,Greater West Bomberai,West Bomberai,Papunesia,Adjective-Degree word,OV
+U21b,brp,Barupu,Skou,Warapu,Papunesia,Adjective-Degree word,OV
+U21b,bry,Baruya,Trans-New Guinea,Nuclear Angan,Papunesia,Adjective-Degree word,OV
+U21b,baw,Bawm,Sino-Tibetan,Kuki-Chin,Eurasia,Adjective-Degree word,OV
+U21b,bbw,Bininj Gun-Wok,Gunwinyguan,Marne,Australia,Adjective-Degree word,OV
+U21b,boq,Bokar,Sino-Tibetan,Tani,Eurasia,Adjective-Degree word,OV
+U21b,car,Carib,Cariban,Cariban,South America,Adjective-Degree word,OV
+U21b,cmr,Chin (Mara),Sino-Tibetan,Kuki-Chin,Eurasia,Adjective-Degree word,OV
+U21b,chs,Chin (Siyin),Sino-Tibetan,Kuki-Chin,Eurasia,Adjective-Degree word,OV
+U21b,ctm,Chitimacha,Chitimacha,Chitimacha,North America,Adjective-Degree word,OV
+U21b,cct,Choctaw,Muskogean,Muskogean,North America,Adjective-Degree word,OV
+U21b,cro,Crow,Siouan,Missouri River Siouan,North America,Adjective-Degree word,OV
+U21b,dag,Daga,Trans-New Guinea,Dagan,Papunesia,Adjective-Degree word,OV
+U21b,die,Diegueño (Mesa Grande),Hokan,Yuman,North America,Adjective-Degree word,OV
+U21b,ese,Ese Ejja,Pano-Tacanan,Tacanan,South America,Adjective-Degree word,OV
+U21b,gln,Golin,Trans-New Guinea,Chimbu-Wahgi,Papunesia,Adjective-Degree word,OV
+U21b,gmw,Gumawana,Austronesian,Oceanic,Papunesia,Adjective-Degree word,OV
+U21b,hai,Haida,Haida,Haida,North America,Adjective-Degree word,OV
+U21b,hix,Hixkaryana,Cariban,Cariban,South America,Adjective-Degree word,OV
+U21b,isa,I'saka,Skou,Krisa,Papunesia,Adjective-Degree word,OV
+U21b,jad,Jad,Sino-Tibetan,Bodic,Eurasia,Adjective-Degree word,OV
+U21b,jms,Jamsay,Dogon,Dogon,Africa,Adjective-Degree word,OV
+U21b,kng,Kaingang,Macro-Ge,Je Meridional,South America,Adjective-Degree word,OV
+U21b,krr,Kairiru,Austronesian,Oceanic,Papunesia,Adjective-Degree word,OV
+U21b,kmz,Kamasau,Torricelli,Marienberg,Papunesia,Adjective-Degree word,OV
+U21b,knr,Kanuri,Saharan,Western Saharan,Africa,Adjective-Degree word,OV
+U21b,kob,Kobon,Trans-New Guinea,Kalam-Kobon,Papunesia,Adjective-Degree word,OV
+U21b,kta,Koita,Trans-New Guinea,Koiarian,Papunesia,Adjective-Degree word,OV
+U21b,kwo,Kwoma,Sepik,Nukuma,Papunesia,Adjective-Degree word,OV
+U21b,kwt,Kwomtari,Kwomtari,Kwomtari,Papunesia,Adjective-Degree word,OV
+U21b,lah,Lahu,Sino-Tibetan,Burmese-Lolo,Eurasia,Adjective-Degree word,OV
+U21b,lai,Lai,Sino-Tibetan,Kuki-Chin,Eurasia,Adjective-Degree word,OV
+U21b,lal,Lalo,Sino-Tibetan,Burmese-Lolo,Eurasia,Adjective-Degree word,OV
+U21b,mac,Macushi,Cariban,Cariban,South America,Adjective-Degree word,OV
+U21b,mgi,Magi,Trans-New Guinea,Mailuan,Papunesia,Adjective-Degree word,OV
+U21b,mnm,Manam,Austronesian,Oceanic,Papunesia,Adjective-Degree word,OV
+U21b,mku,Maranungku,Western Daly,Wagaydy,Australia,Adjective-Degree word,OV
+U21b,miz,Mizo,Sino-Tibetan,Kuki-Chin,Eurasia,Adjective-Degree word,OV
+U21b,mpa,Murrinh-Patha,Southern Daly,Murrinh-Patha,Australia,Adjective-Degree word,OV
+U21b,nab,Nabak,Trans-New Guinea,Huon,Papunesia,Adjective-Degree word,OV
+U21b,ngt,Naga (Tangkhul),Sino-Tibetan,Tangkhul-Maring,Eurasia,Adjective-Degree word,OV
+U21b,nam,Namia,Sepik,Yellow River,Papunesia,Adjective-Degree word,OV
+U21b,nnk,Nankina,Trans-New Guinea,Finisterre,Papunesia,Adjective-Degree word,OV
+U21b,nnd,Nend,Trans-New Guinea,Sogeram,Papunesia,Adjective-Degree word,OV
+U21b,oro,Orokaiva,Trans-New Guinea,Binanderean,Papunesia,Adjective-Degree word,OV
+U21b,pit,Pitjantjatjara,Pama-Nyungan,Western Pama-Nyungan,Australia,Adjective-Degree word,OV
+U21b,ram,Rama,Chibchan,Rama,North America,Adjective-Degree word,OV
+U21b,syu,Salt-Yui,Trans-New Guinea,Chimbu-Wahgi,Papunesia,Adjective-Degree word,OV
+U21b,snm,Sanuma,Yanomam,Yanomam,South America,Adjective-Degree word,OV
+U21b,snt,Sentani,Sentanic,Sentanic,Papunesia,Adjective-Degree word,OV
+U21b,sng,Sinaugoro,Austronesian,Oceanic,Papunesia,Adjective-Degree word,OV
+U21b,srn,Sirionó,Tupian,Maweti-Guarani,South America,Adjective-Degree word,OV
+U21b,sro,Siroi,Trans-New Guinea,Rai Coast,Papunesia,Adjective-Degree word,OV
+U21b,tak,Takia,Austronesian,Oceanic,Papunesia,Adjective-Degree word,OV
+U21b,tar,Tariana,Arawakan,Japura-Colombia,South America,Adjective-Degree word,OV
+U21b,taw,Tawala,Austronesian,Oceanic,Papunesia,Adjective-Degree word,OV
+U21b,tib,Tibetan (Standard Spoken),Sino-Tibetan,Bodic,Eurasia,Adjective-Degree word,OV
+U21b,tja,Tiipay (Jamul),Hokan,Yuman,North America,Adjective-Degree word,OV
+U21b,tun,Tunica,Tunica,Tunica,North America,Adjective-Degree word,OV
+U21b,ung,Ungarinjin,Worrorran,Worrorran,Australia,Adjective-Degree word,OV
+U21b,urk,Urubú-Kaapor,Tupian,Maweti-Guarani,South America,Adjective-Degree word,OV
+U21b,wbn,Wambon,Trans-New Guinea,Dumut,Papunesia,Adjective-Degree word,OV
+U21b,wra,Warao,Warao,Warao,South America,Adjective-Degree word,OV
+U21b,wsk,Waskia,Trans-New Guinea,Kowan,Papunesia,Adjective-Degree word,OV
+U21b,yar,Yareba,Trans-New Guinea,Yareban,Papunesia,Adjective-Degree word,OV
+U27,abi,Abipón,Guaicuruan,Abipon,South America,Strongly suffixing,Prepositions
+U27,agc,Agta (Central),Austronesian,Greater Central Philippine,Papunesia,Strongly suffixing,Prepositions
+U27,alw,Alawa,Mangarrayi-Maran,Mara,Australia,Strongly suffixing,Prepositions
+U27,alb,Albanian,Indo-European,Albanian,Eurasia,Strongly suffixing,Prepositions
+U27,ams,Arabic (Modern Standard),Afro-Asiatic,Semitic,Eurasia,Strongly suffixing,Prepositions
+U27,bkr,Batak (Karo),Austronesian,Northwest Sumatra-Barrier Islands,Papunesia,Strongly suffixing,Prepositions
+U27,bco,Bella Coola,Salishan,Bella Coola,North America,Strongly suffixing,Prepositions
+U27,bul,Bulgarian,Indo-European,Slavic,Eurasia,Strongly suffixing,Prepositions
+U27,cti,Chin (Tiddim),Sino-Tibetan,Kuki-Chin,Eurasia,Strong prefixing,Postpositions
+U27,chp,Chipewyan,Na-Dene,Athapaskan,North America,Strong prefixing,Postpositions
+U27,cmy,Chontal Maya,Mayan,Mayan,North America,Strongly suffixing,Prepositions
+U27,crn,Cornish,Indo-European,Celtic,Eurasia,Strongly suffixing,Prepositions
+U27,dsh,Danish,Indo-European,Germanic,Eurasia,Strongly suffixing,Prepositions
+U27,did,Didinga,Eastern Sudanic,South Surmic,Africa,Strongly suffixing,Prepositions
+U27,dom,Domari,Indo-European,Indic,Eurasia,Strongly suffixing,Prepositions
+U27,dut,Dutch,Indo-European,Germanic,Eurasia,Strongly suffixing,Prepositions
+U27,eng,English,Indo-European,Germanic,Eurasia,Strongly suffixing,Prepositions
+U27,fre,French,Indo-European,Romance,Eurasia,Strongly suffixing,Prepositions
+U27,grr,Garrwa,Garrwan,Garrwan,Australia,Strongly suffixing,Prepositions
+U27,gbb,Gbeya Bossangoa,Niger-Congo,Gbaya-Manza-Ngbaka,Africa,Strongly suffixing,Prepositions
+U27,ger,German,Indo-European,Germanic,Eurasia,Strongly suffixing,Prepositions
+U27,grk,Greek (Modern),Indo-European,Greek,Eurasia,Strongly suffixing,Prepositions
+U27,gua,Guaraní,Tupian,Maweti-Guarani,South America,Strong prefixing,Postpositions
+U27,gud,Gude,Afro-Asiatic,Biu-Mandara,Africa,Strongly suffixing,Prepositions
+U27,hal,Halia,Austronesian,Oceanic,Papunesia,Strongly suffixing,Prepositions
+U27,ice,Icelandic,Indo-European,Germanic,Eurasia,Strongly suffixing,Prepositions
+U27,ik,Ik,Eastern Sudanic,Kuliak,Africa,Strongly suffixing,Prepositions
+U27,ind,Indonesian,Austronesian,Malayo-Sumbawan,Papunesia,Strongly suffixing,Prepositions
+U27,irq,Iraqw,Afro-Asiatic,Southern Cushitic,Africa,Strongly suffixing,Prepositions
+U27,ita,Italian,Indo-European,Romance,Eurasia,Strongly suffixing,Prepositions
+U27,knk,Kanakuru,Afro-Asiatic,West Chadic,Africa,Strongly suffixing,Prepositions
+U27,kar,Kara (in Central African Republic),Central Sudanic,Bongo-Bagirmi,Africa,Strongly suffixing,Prepositions
+U27,ker,Kera,Afro-Asiatic,East Chadic,Africa,Strongly suffixing,Prepositions
+U27,kya,Kuku-Yalanji,Pama-Nyungan,Northern Pama-Nyungan,Australia,Strongly suffixing,Prepositions
+U27,laa,Laal,Laal,Laal,Africa,Strongly suffixing,Prepositions
+U27,lac,Lacandón,Mayan,Mayan,North America,Strongly suffixing,Prepositions
+U27,lmg,Lamang,Afro-Asiatic,Biu-Mandara,Africa,Strongly suffixing,Prepositions
+U27,lel,Lele,Afro-Asiatic,East Chadic,Africa,Strongly suffixing,Prepositions
+U27,llm,Lelemi,Niger-Congo,Na-Togo,Africa,Strong prefixing,Postpositions
+U27,lit,Lithuanian,Indo-European,Baltic,Eurasia,Strongly suffixing,Prepositions
+U27,mdm,Madimadi,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,Strongly suffixing,Prepositions
+U27,mlg,Malgwa,Afro-Asiatic,Biu-Mandara,Africa,Strongly suffixing,Prepositions
+U27,miy,Miya,Afro-Asiatic,West Chadic,Africa,Strongly suffixing,Prepositions
+U27,mgu,Musgu,Afro-Asiatic,Biu-Mandara,Africa,Strongly suffixing,Prepositions
+U27,nav,Navajo,Na-Dene,Athapaskan,North America,Strong prefixing,Postpositions
+U27,ndt,Ndut,Niger-Congo,Cangin,Africa,Strongly suffixing,Prepositions
+U27,naj,Neo-Aramaic (Arbel Jewish),Afro-Asiatic,Semitic,Eurasia,Strongly suffixing,Prepositions
+U27,ngz,Ngizim,Afro-Asiatic,West Chadic,Africa,Strongly suffixing,Prepositions
+U27,nca,Nicobarese (Car),Austro-Asiatic,Nicobarese,Eurasia,Strongly suffixing,Prepositions
+U27,nkn,Nkonya,Niger-Congo,Tano,Africa,Strong prefixing,Postpositions
+U27,noo,Noon,Niger-Congo,Cangin,Africa,Strongly suffixing,Prepositions
+U27,nor,Norwegian,Indo-European,Germanic,Eurasia,Strongly suffixing,Prepositions
+U27,nue,Nuer,Eastern Sudanic,Western Nilotic,Africa,Strongly suffixing,Prepositions
+U27,paa,Pa'a,Afro-Asiatic,West Chadic,Africa,Strongly suffixing,Prepositions
+U27,plk,Palikur,Arawakan,Palikur,South America,Strongly suffixing,Prepositions
+U27,pol,Polish,Indo-European,Slavic,Eurasia,Strongly suffixing,Prepositions
+U27,por,Portuguese,Indo-European,Romance,Eurasia,Strongly suffixing,Prepositions
+U27,rwe,Romani (Welsh),Indo-European,Indic,Eurasia,Strongly suffixing,Prepositions
+U27,rom,Romanian,Indo-European,Romance,Eurasia,Strongly suffixing,Prepositions
+U27,rus,Russian,Indo-European,Slavic,Eurasia,Strongly suffixing,Prepositions
+U27,scr,Serbian-Croatian,Indo-European,Slavic,Eurasia,Strongly suffixing,Prepositions
+U27,ser,Seri,Hokan,Seri,North America,Strong prefixing,Postpositions
+U27,sla,Slave,Na-Dene,Athapaskan,North America,Strong prefixing,Postpositions
+U27,slo,Slovene,Indo-European,Slavic,Eurasia,Strongly suffixing,Prepositions
+U27,spa,Spanish,Indo-European,Romance,Eurasia,Strongly suffixing,Prepositions
+U27,squ,Squamish,Salishan,Central Salish,North America,Strongly suffixing,Prepositions
+U27,swe,Swedish,Indo-European,Germanic,Eurasia,Strongly suffixing,Prepositions
+U27,tnc,Tanacross,Na-Dene,Athapaskan,North America,Strong prefixing,Postpositions
+U27,ter,Tera,Afro-Asiatic,Biu-Mandara,Africa,Strongly suffixing,Prepositions
+U27,ukr,Ukrainian,Indo-European,Slavic,Eurasia,Strongly suffixing,Prepositions
+U27,wel,Welsh,Indo-European,Celtic,Eurasia,Strongly suffixing,Prepositions
+U27,yok,Yokuts (Yaudanchi),Penutian,Yokuts,North America,Strongly suffixing,Prepositions
+U30,ace,Acehnese,Austronesian,Malayo-Sumbawan,Eurasia,Both the A and P arguments,No tense-aspect inflection
+U30,anj,Anejom,Austronesian,Oceanic,Papunesia,Only the P argument,No tense-aspect inflection
+U30,au,Au,Torricelli,Central Wapei,Papunesia,Both the A and P arguments,No tense-aspect inflection
+U30,baw,Bawm,Sino-Tibetan,Kuki-Chin,Eurasia,Both the A and P arguments,No tense-aspect inflection
+U30,cnl,Canela,Macro-Ge,Je Setentrional,South America,Only the P argument,No tense-aspect inflection
+U30,cop,Coptic,Afro-Asiatic,Egyptian-Coptic,Africa,Only the A argument,No tense-aspect inflection
+U30,fij,Fijian,Austronesian,Oceanic,Papunesia,Both the A and P arguments,No tense-aspect inflection
+U30,gua,Guaraní,Tupian,Maweti-Guarani,South America,Both the A and P arguments,No tense-aspect inflection
+U30,hat,Hatam,Hatim-Mansim,Hatim-Mansim,Papunesia,Only the A argument,No tense-aspect inflection
+U30,irq,Iraqw,Afro-Asiatic,Southern Cushitic,Africa,Only the A argument,No tense-aspect inflection
+U30,khs,Khasi,Austro-Asiatic,Khasian,Eurasia,Only the A argument,No tense-aspect inflection
+U30,kom,Komo,Koman,Koman,Africa,Both the A and P arguments,No tense-aspect inflection
+U30,kos,Kosraean,Austronesian,Oceanic,Papunesia,Both the A and P arguments,No tense-aspect inflection
+U30,kut,Kutenai,Kutenai,Kutenai,North America,Both the A and P arguments,No tense-aspect inflection
+U30,mlk,Malakmalak,Northern Daly,Northern Daly,Australia,Both the A and P arguments,No tense-aspect inflection
+U30,mku,Maranungku,Western Daly,Wagaydy,Australia,Both the A and P arguments,No tense-aspect inflection
+U30,may,Maybrat,Maybrat,Maybrat,Papunesia,Only the A argument,No tense-aspect inflection
+U30,miz,Mizo,Sino-Tibetan,Kuki-Chin,Eurasia,Both the A and P arguments,No tense-aspect inflection
+U30,mup,Mupun,Afro-Asiatic,West Chadic,Africa,Only the P argument,No tense-aspect inflection
+U30,kho,Nama,Khoe-Kwadi,Khoe-Kwadi,Africa,Only the P argument,No tense-aspect inflection
+U30,sah,Sahu,North Halmaheran,North Halmaheran,Papunesia,Both the A and P arguments,No tense-aspect inflection
+U30,sal,Salinan,Hokan,Salinan,North America,Both the A and P arguments,No tense-aspect inflection
+U30,tid,Tidore,North Halmaheran,North Halmaheran,Papunesia,Only the A argument,No tense-aspect inflection
+U30,tgk,Tigak,Austronesian,Oceanic,Papunesia,Only the P argument,No tense-aspect inflection
+U30,tin,Tinrin,Austronesian,Oceanic,Papunesia,Only the A argument,No tense-aspect inflection
+U30,tla,Tolai,Austronesian,Oceanic,Papunesia,Only the A argument,No tense-aspect inflection
+U30,tsi,Tsimshian (Coast),Tsimshianic,Tsimshianic,North America,Both the A and P arguments,No tense-aspect inflection
+U30,ung,Ungarinjin,Worrorran,Worrorran,Australia,Both the A and P arguments,No tense-aspect inflection
+U30,urk,Urubú-Kaapor,Tupian,Maweti-Guarani,South America,Only the A argument,No tense-aspect inflection
+U30,war,Wari',Chapacura-Wanham,Chapacura-Wanham,South America,Both the A and P arguments,No tense-aspect inflection
+U30,wma,West Makian,North Halmaheran,North Halmaheran,Papunesia,Only the A argument,No tense-aspect inflection
+U30,yap,Yapese,Austronesian,Yapese,Papunesia,Only the P argument,No tense-aspect inflection
+U30,yuk,Yukulta,Tangkic,Tangkic,Australia,Both the A and P arguments,No tense-aspect inflection
+U30,yur,Yurok,Algic,Yurok,North America,Both the A and P arguments,No tense-aspect inflection
+U36,kmu,Khmu',Austro-Asiatic,Khmuic,Eurasia,Two,No plural
+U36,may,Maybrat,Maybrat,Maybrat,Papunesia,Two,No plural
+U36,nca,Nicobarese (Car),Austro-Asiatic,Nicobarese,Eurasia,Three,No plural
+U36,orh,Oromo (Harar),Afro-Asiatic,Lowland East Cushitic,Africa,Two,No plural
+U36,pau,Paumarí,Arauan,Arauan,South America,Four,No plural
+U36,prh,Pirahã,Mura,Mura,South America,Four,No plural
+U36,tid,Tidore,North Halmaheran,North Halmaheran,Papunesia,Three,No plural
+U38,aym,Aymara (Central),Aymaran,Aymaran,South America,Nominative - accusative (marked nominative),
+U38,bma,Berber (Middle Atlas),Afro-Asiatic,Berber,Africa,Nominative - accusative (marked nominative),
+U38,igb,Igbo,Niger-Congo,Igboid,Africa,Nominative - accusative (marked nominative),
+U38,mar,Maricopa,Hokan,Yuman,North America,Nominative - accusative (marked nominative),
+U38,mrl,Murle,Eastern Sudanic,South Surmic,Africa,Nominative - accusative (marked nominative),
+U38,orh,Oromo (Harar),Afro-Asiatic,Lowland East Cushitic,Africa,Nominative - accusative (marked nominative),
+U41,abk,Abkhaz,Northwest Caucasian,Northwest Caucasian,Eurasia,SOV,No case affixes or adpositional clitics
+U41,abv,Abui,Greater West Bomberai,Alor-Pantar,Papunesia,SOV,No case affixes or adpositional clitics
+U41,adg,Adang,Greater West Bomberai,Alor-Pantar,Papunesia,SOV,No case affixes or adpositional clitics
+U41,ain,Ainu,Ainu,Ainu,Eurasia,SOV,No case affixes or adpositional clitics
+U41,akh,Akha,Sino-Tibetan,Burmese-Lolo,Eurasia,SOV,No case affixes or adpositional clitics
+U41,ame,Amele,Trans-New Guinea,Mabuso,Papunesia,SOV,No case affixes or adpositional clitics
+U41,ang,Anggor,Senagi,Senagi,Papunesia,SOV,No case affixes or adpositional clitics
+U41,apt,Apatani,Sino-Tibetan,Tani,Eurasia,SOV,No case affixes or adpositional clitics
+U41,api,Apinayé,Macro-Ge,Je Setentrional,South America,SOV,No case affixes or adpositional clitics
+U41,asm,Asmat,Asmat-Kamrau Bay,Asmat-Kamrau Bay,Papunesia,SOV,No case affixes or adpositional clitics
+U41,brp,Barupu,Skou,Warapu,Papunesia,SOV,No case affixes or adpositional clitics
+U41,baw,Bawm,Sino-Tibetan,Kuki-Chin,Eurasia,SOV,No case affixes or adpositional clitics
+U41,bri,Bribri,Chibchan,Western Isthmic Chibchan,North America,SOV,No case affixes or adpositional clitics
+U41,cnl,Canela,Macro-Ge,Je Setentrional,South America,SOV,No case affixes or adpositional clitics
+U41,car,Carib,Cariban,Cariban,South America,SOV,No case affixes or adpositional clitics
+U41,cde,Carib (De'kwana),Cariban,Cariban,South America,SOV,No case affixes or adpositional clitics
+U41,cro,Crow,Siouan,Missouri River Siouan,North America,SOV,No case affixes or adpositional clitics
+U41,dan,Dan,Mande,Eastern Mande,Africa,SOV,No case affixes or adpositional clitics
+U41,drm,Darma,Sino-Tibetan,Bodic,Eurasia,SOV,No case affixes or adpositional clitics
+U41,dum,Dumo,Skou,Western Skou,Papunesia,SOV,No case affixes or adpositional clitics
+U41,ese,Ese Ejja,Pano-Tacanan,Tacanan,South America,SOV,No case affixes or adpositional clitics
+U41,gln,Golin,Trans-New Guinea,Chimbu-Wahgi,Papunesia,SOV,No case affixes or adpositional clitics
+U41,gmw,Gumawana,Austronesian,Oceanic,Papunesia,SOV,No case affixes or adpositional clitics
+U41,irx,Iranxe,Iranxe,Iranxe,South America,SOV,No case affixes or adpositional clitics
+U41,irq,Iraqw,Afro-Asiatic,Southern Cushitic,Africa,SOV,No case affixes or adpositional clitics
+U41,jng,Jingpho,Sino-Tibetan,Brahmaputran,Eurasia,SOV,No case affixes or adpositional clitics
+U41,jin,Jino,Sino-Tibetan,Burmese-Lolo,Eurasia,SOV,No case affixes or adpositional clitics
+U41,krr,Kairiru,Austronesian,Oceanic,Papunesia,SOV,No case affixes or adpositional clitics
+U41,kmz,Kamasau,Torricelli,Marienberg,Papunesia,SOV,No case affixes or adpositional clitics
+U41,kaa,Karó (Arára),Tupian,Ramarama,South America,SOV,No case affixes or adpositional clitics
+U41,kob,Kobon,Trans-New Guinea,Kalam-Kobon,Papunesia,SOV,No case affixes or adpositional clitics
+U41,kmb,Kombai,Trans-New Guinea,Ndeiram,Papunesia,SOV,No case affixes or adpositional clitics
+U41,kse,Koyraboro Senni,Songhay,Songhay,Africa,SOV,No case affixes or adpositional clitics
+U41,kmn,Kuman,Trans-New Guinea,Chimbu-Wahgi,Papunesia,SOV,No case affixes or adpositional clitics
+U41,krd,Kurdish (Central),Indo-European,Iranian,Eurasia,SOV,No case affixes or adpositional clitics
+U41,lah,Lahu,Sino-Tibetan,Burmese-Lolo,Eurasia,SOV,No case affixes or adpositional clitics
+U41,lai,Lai,Sino-Tibetan,Kuki-Chin,Eurasia,SOV,No case affixes or adpositional clitics
+U41,lkt,Lakhota,Siouan,Mississippi Valley Siouan,North America,SOV,No case affixes or adpositional clitics
+U41,lal,Lalo,Sino-Tibetan,Burmese-Lolo,Eurasia,SOV,No case affixes or adpositional clitics
+U41,lep,Lepcha,Sino-Tibetan,Himalayish,Eurasia,SOV,No case affixes or adpositional clitics
+U41,lis,Lisu,Sino-Tibetan,Burmese-Lolo,Eurasia,SOV,No case affixes or adpositional clitics
+U41,mkj,Makasae,Greater West Bomberai,East Timor,Papunesia,SOV,No case affixes or adpositional clitics
+U41,man,Mano,Mande,Eastern Mande,Africa,SOV,No case affixes or adpositional clitics
+U41,mku,Maranungku,Western Daly,Wagaydy,Australia,SOV,No case affixes or adpositional clitics
+U41,mru,Maru,Sino-Tibetan,Burmese-Lolo,Eurasia,SOV,No case affixes or adpositional clitics
+U41,mka,Mauka,Mande,Western Mande,Africa,SOV,No case affixes or adpositional clitics
+U41,mek,Mekens,Tupian,Tupari,South America,SOV,No case affixes or adpositional clitics
+U41,mde,Mende,Mande,Western Mande,Africa,SOV,No case affixes or adpositional clitics
+U41,mtu,Motu,Austronesian,Oceanic,Papunesia,SOV,No case affixes or adpositional clitics
+U41,mun,Mundari,Austro-Asiatic,Munda,Eurasia,SOV,No case affixes or adpositional clitics
+U41,kho,Nama,Khoe-Kwadi,Khoe-Kwadi,Africa,SOV,No case affixes or adpositional clitics
+U41,nmb,Nambikuára (Southern),Nambikuaran,Nambikuaran,South America,SOV,No case affixes or adpositional clitics
+U41,nav,Navajo,Na-Dene,Athapaskan,North America,SOV,No case affixes or adpositional clitics
+U41,nev,Nevome,Uto-Aztecan,Tepiman,North America,SOV,No case affixes or adpositional clitics
+U41,nwd,Newar (Dolakha),Sino-Tibetan,Himalayish,Eurasia,SOV,No case affixes or adpositional clitics
+U41,oro,Orokaiva,Trans-New Guinea,Binanderean,Papunesia,SOV,No case affixes or adpositional clitics
+U41,osa,Osage,Siouan,Mississippi Valley Siouan,North America,SOV,No case affixes or adpositional clitics
+U41,paw,Pawaian,Teberan-Pawaian,Pawaian,Papunesia,SOV,No case affixes or adpositional clitics
+U41,prs,Persian,Indo-European,Iranian,Eurasia,SOV,No case affixes or adpositional clitics
+U41,pum,Pumi,Sino-Tibetan,Na-Qiangic,Eurasia,SOV,No case affixes or adpositional clitics
+U41,ram,Rama,Chibchan,Rama,North America,SOV,No case affixes or adpositional clitics
+U41,ras,Rashad,Kordofanian,Rashad,Africa,SOV,No case affixes or adpositional clitics
+U41,raw,Rawang,Sino-Tibetan,Nungish,Eurasia,SOV,No case affixes or adpositional clitics
+U41,rum,Rumu,Trans-New Guinea,Turama-Kikorian,Papunesia,SOV,No case affixes or adpositional clitics
+U41,run,Runga,Maban,Maban,Africa,SOV,No case affixes or adpositional clitics
+U41,slb,Saliba (in Papua New Guinea),Austronesian,Oceanic,Papunesia,SOV,No case affixes or adpositional clitics
+U41,syu,Salt-Yui,Trans-New Guinea,Chimbu-Wahgi,Papunesia,SOV,No case affixes or adpositional clitics
+U41,src,Sarcee,Na-Dene,Athapaskan,North America,SOV,No case affixes or adpositional clitics
+U41,snt,Sentani,Sentanic,Sentanic,Papunesia,SOV,No case affixes or adpositional clitics
+U41,ser,Seri,Hokan,Seri,North America,SOV,No case affixes or adpositional clitics
+U41,sil,Sila,Eastern Sudanic,Daju,Africa,SOV,No case affixes or adpositional clitics
+U41,sla,Slave,Na-Dene,Athapaskan,North America,SOV,No case affixes or adpositional clitics
+U41,som,Somali,Afro-Asiatic,Lowland East Cushitic,Africa,SOV,No case affixes or adpositional clitics
+U41,sup,Supyire,Niger-Congo,Senufo,Africa,SOV,No case affixes or adpositional clitics
+U41,taj,Tajik,Indo-European,Iranian,Eurasia,SOV,No case affixes or adpositional clitics
+U41,tmg,Tamagario,Kayagar,Kayagar,Papunesia,SOV,No case affixes or adpositional clitics
+U41,taw,Tawala,Austronesian,Oceanic,Papunesia,SOV,No case affixes or adpositional clitics
+U41,trb,Teribe,Chibchan,Western Isthmic Chibchan,North America,SOV,No case affixes or adpositional clitics
+U41,tgr,Tigré,Afro-Asiatic,Semitic,Africa,SOV,No case affixes or adpositional clitics
+U41,tbu,Tubu,Saharan,Western Saharan,Africa,SOV,No case affixes or adpositional clitics
+U41,tnn,Tunen,Niger-Congo,Bantu,Africa,SOV,No case affixes or adpositional clitics
+U41,tte,Tutelo,Siouan,Ohio Valley Siouan,North America,SOV,No case affixes or adpositional clitics
+U41,una,Una,Trans-New Guinea,Mek,Papunesia,SOV,No case affixes or adpositional clitics
+U41,urd,Urdu,Indo-European,Indic,Eurasia,SOV,No case affixes or adpositional clitics
+U41,vai,Vai,Mande,Western Mande,Africa,SOV,No case affixes or adpositional clitics
+U41,wsk,Waskia,Trans-New Guinea,Kowan,Papunesia,SOV,No case affixes or adpositional clitics
+U41,xas,Xasonga,Mande,Western Mande,Africa,SOV,No case affixes or adpositional clitics
+U41b,ame,Amele,Trans-New Guinea,Mabuso,Papunesia,SOV,No morphological case-marking
+U41b,asm,Asmat,Asmat-Kamrau Bay,Asmat-Kamrau Bay,Papunesia,SOV,No morphological case-marking
+U41b,bam,Bambara,Mande,Western Mande,Africa,SOV,No morphological case-marking
+U41b,cnl,Canela,Macro-Ge,Je Setentrional,South America,SOV,No morphological case-marking
+U41b,car,Carib,Cariban,Cariban,South America,SOV,No morphological case-marking
+U41b,hai,Haida,Haida,Haida,North America,SOV,No morphological case-marking
+U41b,kob,Kobon,Trans-New Guinea,Kalam-Kobon,Papunesia,SOV,No morphological case-marking
+U41b,kmb,Kombai,Trans-New Guinea,Ndeiram,Papunesia,SOV,No morphological case-marking
+U41b,kse,Koyraboro Senni,Songhay,Songhay,Africa,SOV,No morphological case-marking
+U41b,lkt,Lakhota,Siouan,Mississippi Valley Siouan,North America,SOV,No morphological case-marking
+U41b,lav,Lavukaleve,Solomons East Papuan,Lavukaleve,Papunesia,SOV,No morphological case-marking
+U41b,mrd,Marind,Trans-New Guinea,Marind-Yaqay,Papunesia,SOV,No morphological case-marking
+U41b,nav,Navajo,Na-Dene,Athapaskan,North America,SOV,No morphological case-marking
+U41b,snt,Sentani,Sentanic,Sentanic,Papunesia,SOV,No morphological case-marking
+U41b,sla,Slave,Na-Dene,Athapaskan,North America,SOV,No morphological case-marking
+U41b,una,Una,Trans-New Guinea,Mek,Papunesia,SOV,No morphological case-marking
+U41b,urk,Urubú-Kaapor,Tupian,Maweti-Guarani,South America,SOV,No morphological case-marking
+U41b,zun,Zuni,Zuni,Zuni,North America,SOV,No morphological case-marking
+U43,cle,Chinantec (Lealao),Oto-Manguean,Chinantecan,North America,Two,No gender distinctions
+U43,hin,Hindi,Indo-European,Indic,Eurasia,Two,No gender distinctions
+U43,hzb,Hunzib,Nakh-Daghestanian,Avar-Andic-Tsezic,Eurasia,Five or more,No gender distinctions
+U43,ing,Ingush,Nakh-Daghestanian,Nakh,Eurasia,Five or more,No gender distinctions
+U43,ket,Ket,Yeniseian,Yeniseian,Eurasia,Three,No gender distinctions
+U43,kis,Kisi,Niger-Congo,Southern Mel,Africa,Five or more,No gender distinctions
+U43,lak,Lak,Nakh-Daghestanian,Lak,Eurasia,Four,No gender distinctions
+U43,mac,Macushi,Cariban,Cariban,South America,Two,No gender distinctions
+U43,myi,Mangarrayi,Mangarrayi-Maran,Mangarrayi,Australia,Three,No gender distinctions
+U43,mxc,Mixtec (Chalcatongo),Oto-Manguean,Mixtec,North America,Five or more,No gender distinctions
+U43,ond,Oneida,Iroquoian,Northern Iroquoian,North America,Three,No gender distinctions
+U43,tag,Tagalog,Austronesian,Greater Central Philippine,Papunesia,Two,No gender distinctions
+U43,wam,Wambaya,Mirndi,Wambayan,Australia,Four,No gender distinctions
+U43,wrd,Wardaman,Yangmanic,Yangmanic,Australia,Three,No gender distinctions
+U43,yim,Yimas,Ramu-Lower Sepik,Lower Sepik,Papunesia,Five or more,No gender distinctions
+U45,dga,Dagaare,Niger-Congo,Oti-Volta,Africa,3rd person non-singular only,
+D1,acg,Achagua,Arawakan,Japura-Colombia,South America,VO,Postpositions
+D1,adi,Adioukrou,Niger-Congo,Agneby,Africa,VO,Postpositions
+D1,bgs,Baga Sitemu,Niger-Congo,Northern Mel,Africa,VO,Postpositions
+D1,ble,Baoulé,Niger-Congo,Tano,Africa,VO,Postpositions
+D1,bae,Baré,Arawakan,Japura-Colombia,South America,VO,Postpositions
+D1,bil,Bilua,Solomons East Papuan,Bilua,Papunesia,VO,Postpositions
+D1,coc,Cocama,Tupian,Maweti-Guarani,South America,VO,Postpositions
+D1,cor,Cora,Uto-Aztecan,Corachol,North America,VO,Postpositions
+D1,dga,Dagaare,Niger-Congo,Oti-Volta,Africa,VO,Postpositions
+D1,dgb,Dagbani,Niger-Congo,Oti-Volta,Africa,VO,Postpositions
+D1,est,Estonian,Uralic,Finnic,Eurasia,VO,Postpositions
+D1,ewe,Ewe,Niger-Congo,Gbe,Africa,VO,Postpositions
+D1,fin,Finnish,Uralic,Finnic,Eurasia,VO,Postpositions
+D1,grb,Grebo,Niger-Congo,Kru,Africa,VO,Postpositions
+D1,gjj,Guajajara,Tupian,Maweti-Guarani,South America,VO,Postpositions
+D1,gua,Guaraní,Tupian,Maweti-Guarani,South America,VO,Postpositions
+D1,hun,Hungarian,Uralic,Ugric,Eurasia,VO,Postpositions
+D1,iqu,Iquito,Zaparoan,Zaparoan,South America,VO,Postpositions
+D1,irq,Iraqw,Afro-Asiatic,Southern Cushitic,Africa,OV,Prepositions
+D1,juh,Ju|'hoan,Kxa,Ju-Kung,Africa,VO,Postpositions
+D1,kas,Kashmiri,Indo-European,Indic,Eurasia,VO,Postpositions
+D1,kir,Kirma,Niger-Congo,Kirma-Tyurama,Africa,VO,Postpositions
+D1,kzy,Komi-Zyrian,Uralic,Permic,Eurasia,VO,Postpositions
+D1,kje,Koreguaje,Tucanoan,Tucanoan,South America,VO,Postpositions
+D1,kch,Koyra Chiini,Songhay,Songhay,Africa,VO,Postpositions
+D1,kya,Kuku-Yalanji,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Prepositions
+D1,krd,Kurdish (Central),Indo-European,Iranian,Eurasia,OV,Prepositions
+D1,llm,Lelemi,Niger-Congo,Na-Togo,Africa,VO,Postpositions
+D1,ara,Lokono,Arawakan,Antillean Arawakan,South America,VO,Postpositions
+D1,mpr,Maipure,Arawakan,Alto-Orinoco,South America,VO,Postpositions
+D1,maj,Majang,Eastern Sudanic,Majang,Africa,VO,Postpositions
+D1,myi,Mangarrayi,Mangarrayi-Maran,Mangarrayi,Australia,OV,Prepositions
+D1,moe,Mordvin (Erzya),Uralic,Mordvin,Eurasia,VO,Postpositions
+D1,naj,Neo-Aramaic (Arbel Jewish),Afro-Asiatic,Semitic,Eurasia,OV,Prepositions
+D1,nkn,Nkonya,Niger-Congo,Tano,Africa,VO,Postpositions
+D1,prs,Persian,Indo-European,Iranian,Eurasia,OV,Prepositions
+D1,par,Päri,Eastern Sudanic,Western Nilotic,Africa,OV,Prepositions
+D1,sno,Saami (Northern),Uralic,Saami,Eurasia,VO,Postpositions
+D1,sle,Samba Leko,Niger-Congo,Samba-Duru,Africa,VO,Postpositions
+D1,srb,Sorbian,Indo-European,Slavic,Eurasia,OV,Prepositions
+D1,taj,Tajik,Indo-European,Iranian,Eurasia,OV,Prepositions
+D1,tpt,Tapieté,Tupian,Maweti-Guarani,South America,OV,Prepositions
+D1,tsr,Taushiro,Taushiro,Taushiro,South America,VO,Postpositions
+D1,tpn,Tepehuan (Northern),Uto-Aztecan,Tepiman,North America,VO,Postpositions
+D1,tps,Tepehuan (Southeastern),Uto-Aztecan,Tepiman,North America,VO,Postpositions
+D1,tig,Tigrinya,Afro-Asiatic,Semitic,Africa,OV,Prepositions
+D1,tgr,Tigré,Afro-Asiatic,Semitic,Africa,OV,Prepositions
+D1,trm,Tirmaga,Eastern Sudanic,South Surmic,Africa,VO,Postpositions
+D1,tlo,Tobelo,North Halmaheran,North Halmaheran,Papunesia,OV,Prepositions
+D1,tvl,Tuvaluan,Austronesian,Oceanic,Papunesia,OV,Prepositions
+D1,wal,Walman,Torricelli,West Palei,Papunesia,VO,Postpositions
+D1,wry,Waray (in Australia),Gunwinyguan,Western Gunwinyguan,Australia,VO,Postpositions
+D1,yag,Yagua,Peba-Yaguan,Peba-Yaguan,South America,VO,Postpositions
+D1,ycn,Yucuna,Arawakan,Japura-Colombia,South America,VO,Postpositions
+D1,zch,Zoque (Chimalapa),Mixe-Zoque,Mixe-Zoque,North America,VO,Postpositions
+D2,xoo,!Xóõ,Tu,Tu,Africa,VO,Genitive-Noun
+D2,xam,/Xam,Tu,Tu,Africa,VO,Genitive-Noun
+D2,huc,=|Hoan,Kxa,=|Hoan,Africa,VO,Genitive-Noun
+D2,abu,Abun,Abun,Abun,Papunesia,VO,Genitive-Noun
+D2,acg,Achagua,Arawakan,Japura-Colombia,South America,VO,Genitive-Noun
+D2,adi,Adioukrou,Niger-Congo,Agneby,Africa,VO,Genitive-Noun
+D2,adz,Adzera,Austronesian,Oceanic,Papunesia,VO,Genitive-Noun
+D2,akn,Akan,Niger-Congo,Tano,Africa,VO,Genitive-Noun
+D2,als,Alsea,Oregon Coast,Alsea,North America,VO,Genitive-Noun
+D2,aln,Alune,Austronesian,Central Malayo-Polynesian,Papunesia,VO,Genitive-Noun
+D2,aly,Alyawarra,Pama-Nyungan,Central Pama-Nyungan,Australia,OV,Noun-Genitive
+D2,amq,Ambai,Austronesian,South Halmahera - West New Guinea,Papunesia,VO,Genitive-Noun
+D2,anu,Anufo,Niger-Congo,Tano,Africa,VO,Genitive-Noun
+D2,ayi,Anyi,Niger-Congo,Tano,Africa,VO,Genitive-Noun
+D2,abo,Arbore,Afro-Asiatic,Lowland East Cushitic,Africa,OV,Noun-Genitive
+D2,ari,Aribwatsa,Austronesian,Oceanic,Papunesia,VO,Genitive-Noun
+D2,ayo,Ayomán,Jirajaran,Jirajaran,South America,VO,Genitive-Noun
+D2,ayr,Ayoreo,Zamucoan,Zamucoan,South America,VO,Genitive-Noun
+D2,bai,Bai,Sino-Tibetan,Macro-Bai,Eurasia,VO,Genitive-Noun
+D2,brp,Barupu,Skou,Warapu,Papunesia,OV,Noun-Genitive
+D2,bae,Baré,Arawakan,Japura-Colombia,South America,VO,Genitive-Noun
+D2,bsr,Basari,Niger-Congo,Tenda,Africa,OV,Noun-Genitive
+D2,bik,Biak,Austronesian,South Halmahera - West New Guinea,Papunesia,VO,Genitive-Noun
+D2,bil,Bilua,Solomons East Papuan,Bilua,Papunesia,VO,Genitive-Noun
+D2,bmb,Bimoba,Niger-Congo,Oti-Volta,Africa,VO,Genitive-Noun
+D2,bii,Biri,Pama-Nyungan,Northern Pama-Nyungan,Australia,VO,Genitive-Noun
+D2,bla,Blackfoot,Algic,Algonquian,North America,VO,Genitive-Noun
+D2,pnu,Bunu (Younuo),Hmong-Mien,Hmongic,Eurasia,VO,Genitive-Noun
+D2,buu,Buru,Austronesian,Central Malayo-Polynesian,Papunesia,VO,Genitive-Noun
+D2,cax,Campa (Axininca),Arawakan,Pre-Andine Arawakan,South America,VO,Genitive-Noun
+D2,cnt,Cantonese,Sino-Tibetan,Chinese,Eurasia,VO,Genitive-Noun
+D2,coc,Cocama,Tupian,Maweti-Guarani,South America,VO,Genitive-Noun
+D2,dga,Dagaare,Niger-Congo,Oti-Volta,Africa,VO,Genitive-Noun
+D2,dgb,Dagbani,Niger-Congo,Oti-Volta,Africa,VO,Genitive-Noun
+D2,dsh,Danish,Indo-European,Germanic,Eurasia,VO,Genitive-Noun
+D2,dji,Djingili,Mirndi,Djingili,Australia,OV,Noun-Genitive
+D2,dom,Domari,Indo-European,Indic,Eurasia,VO,Genitive-Noun
+D2,doy,Doyayo,Niger-Congo,Samba-Duru,Africa,VO,Genitive-Noun
+D2,ega,Ega,Niger-Congo,Ega,Africa,VO,Genitive-Noun
+D2,est,Estonian,Uralic,Finnic,Eurasia,VO,Genitive-Noun
+D2,ewe,Ewe,Niger-Congo,Gbe,Africa,VO,Genitive-Noun
+D2,fin,Finnish,Uralic,Finnic,Eurasia,VO,Genitive-Noun
+D2,grr,Garrwa,Garrwan,Garrwan,Australia,VO,Genitive-Noun
+D2,grb,Grebo,Niger-Congo,Kru,Africa,VO,Genitive-Noun
+D2,gjj,Guajajara,Tupian,Maweti-Guarani,South America,VO,Genitive-Noun
+D2,gua,Guaraní,Tupian,Maweti-Guarani,South America,VO,Genitive-Noun
+D2,ga,Gã,Niger-Congo,Ga-Dangme,Africa,VO,Genitive-Noun
+D2,hat,Hatam,Hatim-Mansim,Hatim-Mansim,Papunesia,VO,Genitive-Noun
+D2,hmo,Hmong Njua,Hmong-Mien,Hmongic,Eurasia,VO,Genitive-Noun
+D2,hun,Hungarian,Uralic,Ugric,Eurasia,VO,Genitive-Noun
+D2,isa,I'saka,Skou,Krisa,Papunesia,OV,Noun-Genitive
+D2,iqu,Iquito,Zaparoan,Zaparoan,South America,VO,Genitive-Noun
+D2,irq,Iraqw,Afro-Asiatic,Southern Cushitic,Africa,OV,Noun-Genitive
+D2,irr,Irarutu,Austronesian,South Halmahera - West New Guinea,Papunesia,VO,Genitive-Noun
+D2,iwa,Iwaidja,Iwaidjan,Iwaidjan,Australia,VO,Genitive-Noun
+D2,jab,Jabêm,Austronesian,Oceanic,Papunesia,VO,Genitive-Noun
+D2,juh,Ju|'hoan,Kxa,Ju-Kung,Africa,VO,Genitive-Noun
+D2,kby,Kabiyé,Niger-Congo,Grusi,Africa,VO,Genitive-Noun
+D2,krr,Kairiru,Austronesian,Oceanic,Papunesia,OV,Noun-Genitive
+D2,kbu,Kanembu,Saharan,Western Saharan,Africa,OV,Noun-Genitive
+D2,knr,Kanuri,Saharan,Western Saharan,Africa,OV,Noun-Genitive
+D2,kbw,Karen (Bwe),Sino-Tibetan,Karen,Eurasia,VO,Genitive-Noun
+D2,kpw,Karen (Pwo),Sino-Tibetan,Karen,Eurasia,VO,Genitive-Noun
+D2,ksg,Karen (Sgaw),Sino-Tibetan,Karen,Eurasia,VO,Genitive-Noun
+D2,kas,Kashmiri,Indo-European,Indic,Eurasia,VO,Genitive-Noun
+D2,kyl,Kayah Li (Eastern),Sino-Tibetan,Karen,Eurasia,VO,Genitive-Noun
+D2,klv,Kilivila,Austronesian,Oceanic,Papunesia,VO,Genitive-Noun
+D2,kir,Kirma,Niger-Congo,Kirma-Tyurama,Africa,VO,Genitive-Noun
+D2,kla,Klao,Niger-Congo,Kru,Africa,VO,Genitive-Noun
+D2,kzy,Komi-Zyrian,Uralic,Permic,Eurasia,VO,Genitive-Noun
+D2,kni,Konni,Niger-Congo,Oti-Volta,Africa,VO,Genitive-Noun
+D2,kje,Koreguaje,Tucanoan,Tucanoan,South America,VO,Genitive-Noun
+D2,kfe,Koromfe,Niger-Congo,Koromfe,Africa,VO,Genitive-Noun
+D2,kch,Koyra Chiini,Songhay,Songhay,Africa,VO,Genitive-Noun
+D2,knc,Kugu Nganhcara,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Genitive
+D2,krd,Kurdish (Central),Indo-European,Iranian,Eurasia,OV,Noun-Genitive
+D2,thy,Kuuk Thaayorre,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Genitive
+D2,lab,Labu,Austronesian,Oceanic,Papunesia,VO,Genitive-Noun
+D2,lar,Laragia,Darwin Region,Laragiya,Australia,OV,Noun-Genitive
+D2,lat,Latvian,Indo-European,Baltic,Eurasia,VO,Genitive-Noun
+D2,llm,Lelemi,Niger-Congo,Na-Togo,Africa,VO,Genitive-Noun
+D2,let,Leti,Austronesian,Central Malayo-Polynesian,Papunesia,VO,Genitive-Noun
+D2,lit,Lithuanian,Indo-European,Baltic,Eurasia,VO,Genitive-Noun
+D2,ara,Lokono,Arawakan,Antillean Arawakan,South America,VO,Genitive-Noun
+D2,kkv,Lusi,Austronesian,Oceanic,Papunesia,VO,Genitive-Noun
+D2,mdm,Madimadi,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,VO,Genitive-Noun
+D2,mpr,Maipure,Arawakan,Alto-Orinoco,South America,VO,Genitive-Noun
+D2,mnm,Manam,Austronesian,Oceanic,Papunesia,OV,Noun-Genitive
+D2,mnd,Mandarin,Sino-Tibetan,Chinese,Eurasia,VO,Genitive-Noun
+D2,map,Mapudungun,Araucanian,Araucanian,South America,VO,Genitive-Noun
+D2,msl,Masalit,Maban,Maban,Africa,OV,Noun-Genitive
+D2,mau,Maung,Iwaidjan,Iwaidjan,Australia,VO,Genitive-Noun
+D2,mba,Mba,Niger-Congo,Ubangi,Africa,VO,Genitive-Noun
+D2,mea,Meyah,East Bird's Head,East Bird's Head,Papunesia,VO,Genitive-Noun
+D2,mie,Mien,Hmong-Mien,Mienic,Eurasia,VO,Genitive-Noun
+D2,mlm,Mlabri (Minor),Austro-Asiatic,Khmuic,Eurasia,VO,Genitive-Noun
+D2,moo,Mooré,Niger-Congo,Oti-Volta,Africa,VO,Genitive-Noun
+D2,mor,Mor,Austronesian,South Halmahera - West New Guinea,Papunesia,VO,Genitive-Noun
+D2,mos,Mosetén,Mosetenan,Mosetenan,South America,VO,Genitive-Noun
+D2,mpa,Murrinh-Patha,Southern Daly,Murrinh-Patha,Australia,OV,Noun-Genitive
+D2,mut,Mutsun,Penutian,Costanoan,North America,VO,Genitive-Noun
+D2,ncm,Ncàm,Niger-Congo,Oti-Volta,Africa,VO,Genitive-Noun
+D2,naj,Neo-Aramaic (Arbel Jewish),Afro-Asiatic,Semitic,Eurasia,OV,Noun-Genitive
+D2,nkb,Ngalkbun,Gunwinyguan,Marne,Australia,OV,Noun-Genitive
+D2,nkn,Nkonya,Niger-Congo,Tano,Africa,VO,Genitive-Noun
+D2,nua,Nuaulu,Austronesian,Central Malayo-Polynesian,Papunesia,VO,Genitive-Noun
+D2,oji,Ojibwa (Eastern),Algic,Algonquian,North America,VO,Genitive-Noun
+D2,ori,Orig,Kordofanian,Rashad,Africa,OV,Noun-Genitive
+D2,orh,Oromo (Harar),Afro-Asiatic,Lowland East Cushitic,Africa,OV,Noun-Genitive
+D2,orw,Oromo (Waata),Afro-Asiatic,Lowland East Cushitic,Africa,OV,Noun-Genitive
+D2,plk,Palikur,Arawakan,Palikur,South America,VO,Genitive-Noun
+D2,pat,Patep,Austronesian,Oceanic,Papunesia,VO,Genitive-Noun
+D2,plh,Paulohi,Austronesian,Central Malayo-Polynesian,Papunesia,VO,Genitive-Noun
+D2,prs,Persian,Indo-European,Iranian,Eurasia,OV,Noun-Genitive
+D2,zqs,Popoluca (Sierra),Mixe-Zoque,Mixe-Zoque,North America,VO,Genitive-Noun
+D2,pul,Puluwat,Austronesian,Oceanic,Papunesia,VO,Genitive-Noun
+D2,par,Päri,Eastern Sudanic,Western Nilotic,Africa,OV,Noun-Genitive
+D2,ras,Rashad,Kordofanian,Rashad,Africa,OV,Noun-Genitive
+D2,rwe,Romani (Welsh),Indo-European,Indic,Eurasia,VO,Genitive-Noun
+D2,sno,Saami (Northern),Uralic,Saami,Eurasia,VO,Genitive-Noun
+D2,sah,Sahu,North Halmaheran,North Halmaheran,Papunesia,VO,Genitive-Noun
+D2,sle,Samba Leko,Niger-Congo,Samba-Duru,Africa,VO,Genitive-Noun
+D2,sil,Sila,Eastern Sudanic,Daju,Africa,OV,Noun-Genitive
+D2,sio,Sio,Austronesian,Oceanic,Papunesia,VO,Genitive-Noun
+D2,sob,Sobei,Austronesian,Oceanic,Papunesia,VO,Genitive-Noun
+D2,sgb,Sougb,East Bird's Head,East Bird's Head,Papunesia,VO,Genitive-Noun
+D2,sud,Sudest,Austronesian,Oceanic,Papunesia,VO,Genitive-Noun
+D2,swe,Swedish,Indo-European,Germanic,Eurasia,VO,Genitive-Noun
+D2,tab,Taba,Austronesian,South Halmahera - West New Guinea,Papunesia,VO,Genitive-Noun
+D2,taj,Tajik,Indo-European,Iranian,Eurasia,OV,Noun-Genitive
+D2,tpn,Tepehuan (Northern),Uto-Aztecan,Tepiman,North America,VO,Genitive-Noun
+D2,ttn,Tetun,Austronesian,Central Malayo-Polynesian,Papunesia,VO,Genitive-Noun
+D2,ttd,Tetun Dili,Austronesian,Central Malayo-Polynesian,Papunesia,VO,Genitive-Noun
+D2,tho,Thompson,Salishan,Interior Salish,North America,VO,Genitive-Noun
+D2,tid,Tidore,North Halmaheran,North Halmaheran,Papunesia,VO,Genitive-Noun
+D2,tgr,Tigré,Afro-Asiatic,Semitic,Africa,OV,Noun-Genitive
+D2,tiw,Tiwi,Tiwian,Tiwian,Australia,VO,Genitive-Noun
+D2,tbu,Tubu,Saharan,Western Saharan,Africa,OV,Noun-Genitive
+D2,tgn,Tugun,Austronesian,Central Malayo-Polynesian,Papunesia,VO,Genitive-Noun
+D2,tnn,Tunen,Niger-Congo,Bantu,Africa,OV,Noun-Genitive
+D2,tvl,Tuvaluan,Austronesian,Oceanic,Papunesia,OV,Noun-Genitive
+D2,uli,Ulithian,Austronesian,Oceanic,Papunesia,VO,Genitive-Noun
+D2,vaf,Vafsi,Indo-European,Iranian,Eurasia,OV,Noun-Genitive
+D2,wwa,Waama,Niger-Congo,Oti-Volta,Africa,VO,Genitive-Noun
+D2,wrm,Warembori,Austronesian,South Halmahera - West New Guinea,Papunesia,VO,Genitive-Noun
+D2,wem,Wembawemba,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,VO,Genitive-Noun
+D2,wma,West Makian,North Halmaheran,North Halmaheran,Papunesia,VO,Genitive-Noun
+D2,wch,Wichí,Matacoan,Matacoan,South America,VO,Genitive-Noun
+D2,yag,Yagua,Peba-Yaguan,Peba-Yaguan,South America,VO,Genitive-Noun
+D2,yin,Yindjibarndi,Pama-Nyungan,Western Pama-Nyungan,Australia,VO,Genitive-Noun
+D2,ycn,Yucuna,Arawakan,Japura-Colombia,South America,VO,Genitive-Noun
+D2,zpr,Zaparo,Zaparoan,Zaparoan,South America,VO,Genitive-Noun
+D2,zch,Zoque (Chimalapa),Mixe-Zoque,Mixe-Zoque,North America,VO,Genitive-Noun
+D2,zqc,Zoque (Copainalá),Mixe-Zoque,Mixe-Zoque,North America,VO,Genitive-Noun
+D3,aar,Aari,Afro-Asiatic,South Omotic,Africa,OV,Noun-Relative clause
+D3,abv,Abui,Greater West Bomberai,Alor-Pantar,Papunesia,OV,Noun-Relative clause
+D3,aly,Alyawarra,Pama-Nyungan,Central Pama-Nyungan,Australia,OV,Noun-Relative clause
+D3,ame,Amele,Trans-New Guinea,Mabuso,Papunesia,OV,Noun-Relative clause
+D3,ami,Amis,Austronesian,East Formosan,Papunesia,VO,Relative clause-Noun
+D3,agm,Angami,Sino-Tibetan,Angami-Pochuri,Eurasia,OV,Noun-Relative clause
+D3,ang,Anggor,Senagi,Senagi,Papunesia,OV,Noun-Relative clause
+D3,apw,Apache (Western),Na-Dene,Athapaskan,North America,OV,Noun-Relative clause
+D3,ana,Araona,Pano-Tacanan,Tacanan,South America,OV,Noun-Relative clause
+D3,abo,Arbore,Afro-Asiatic,Lowland East Cushitic,Africa,OV,Noun-Relative clause
+D3,arw,Armenian (Western),Indo-European,Armenian,Eurasia,OV,Noun-Relative clause
+D3,amp,Arrernte (Mparntwe),Pama-Nyungan,Central Pama-Nyungan,Australia,OV,Noun-Relative clause
+D3,bai,Bai,Sino-Tibetan,Macro-Bai,Eurasia,VO,Relative clause-Noun
+D3,baa,Barai,Trans-New Guinea,Koiarian,Papunesia,OV,Noun-Relative clause
+D3,brs,Barasano,Tucanoan,Tucanoan,South America,OV,Noun-Relative clause
+D3,brp,Barupu,Skou,Warapu,Papunesia,OV,Noun-Relative clause
+D3,bsr,Basari,Niger-Congo,Tenda,Africa,OV,Noun-Relative clause
+D3,bej,Beja,Afro-Asiatic,Beja,Africa,OV,Noun-Relative clause
+D3,zag,Beria,Saharan,Eastern Saharan,Africa,OV,Noun-Relative clause
+D3,bok,Boko,Mande,Eastern Mande,Africa,OV,Noun-Relative clause
+D3,bus,Busa,Mande,Eastern Mande,Africa,OV,Noun-Relative clause
+D3,cah,Cahuilla,Uto-Aztecan,Northern Uto-Aztecan,North America,OV,Noun-Relative clause
+D3,cnt,Cantonese,Sino-Tibetan,Chinese,Eurasia,VO,Relative clause-Noun
+D3,cde,Carib (De'kwana),Cariban,Cariban,South America,OV,Noun-Relative clause
+D3,chp,Chipewyan,Na-Dene,Athapaskan,North America,OV,Noun-Relative clause
+D3,ctm,Chitimacha,Chitimacha,Chitimacha,North America,OV,Noun-Relative clause
+D3,cmn,Comanche,Uto-Aztecan,Northern Uto-Aztecan,North America,OV,Noun-Relative clause
+D3,cub,Cubeo,Tucanoan,Tucanoan,South America,OV,Noun-Relative clause
+D3,dag,Daga,Trans-New Guinea,Dagan,Papunesia,OV,Noun-Relative clause
+D3,dan,Dan,Mande,Eastern Mande,Africa,OV,Noun-Relative clause
+D3,dni,Dani (Lower Grand Valley),Trans-New Guinea,Dani,Papunesia,OV,Noun-Relative clause
+D3,des,Desano,Tucanoan,Tucanoan,South America,OV,Noun-Relative clause
+D3,dyi,Dyirbal,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Relative clause
+D3,emb,Emberá (Northern),Choco,Choco,South America,OV,Noun-Relative clause
+D3,eud,Eudeve,Uto-Aztecan,Opata-Eudeve,North America,OV,Noun-Relative clause
+D3,fur,Fur,Fur,Fur,Africa,OV,Noun-Relative clause
+D3,gap,Gapapaiwa,Austronesian,Oceanic,Papunesia,OV,Noun-Relative clause
+D3,geo,Georgian,Kartvelian,Kartvelian,Eurasia,OV,Noun-Relative clause
+D3,grw,Greenlandic (West),Eskimo-Aleut,Eskimo,Eurasia,OV,Noun-Relative clause
+D3,ghb,Guahibo,Guahiban,Guahiban,South America,OV,Noun-Relative clause
+D3,hak,Hakka,Sino-Tibetan,Chinese,Eurasia,VO,Relative clause-Noun
+D3,hid,Hidatsa,Siouan,Missouri River Siouan,North America,OV,Noun-Relative clause
+D3,hix,Hixkaryana,Cariban,Cariban,South America,OV,Noun-Relative clause
+D3,hui,Huichol,Uto-Aztecan,Corachol,North America,OV,Noun-Relative clause
+D3,isa,I'saka,Skou,Krisa,Papunesia,OV,Noun-Relative clause
+D3,iau,Iau,Lakes Plain,Central Tariku,Papunesia,OV,Noun-Relative clause
+D3,idn,Iduna,Austronesian,Oceanic,Papunesia,OV,Noun-Relative clause
+D3,irq,Iraqw,Afro-Asiatic,Southern Cushitic,Africa,OV,Noun-Relative clause
+D3,kbt,Kabatei,Indo-European,Iranian,Eurasia,OV,Noun-Relative clause
+D3,krr,Kairiru,Austronesian,Oceanic,Papunesia,OV,Noun-Relative clause
+D3,kma,Kamaiurá,Tupian,Maweti-Guarani,South America,OV,Noun-Relative clause
+D3,knr,Kanuri,Saharan,Western Saharan,Africa,OV,Noun-Relative clause
+D3,khl,Khalaj,Altaic,Turkic,Eurasia,OV,Noun-Relative clause
+D3,knz,Kham (Tibetan) (Nangchen),Sino-Tibetan,Bodic,Eurasia,OV,Noun-Relative clause
+D3,klw,Kiliwa,Hokan,Yuman,North America,OV,Noun-Relative clause
+D3,klr,Koluri,Indo-European,Iranian,Eurasia,OV,Noun-Relative clause
+D3,kse,Koyraboro Senni,Songhay,Songhay,Africa,OV,Noun-Relative clause
+D3,knc,Kugu Nganhcara,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Relative clause
+D3,knm,Kunama,Kunama,Kunama,Africa,OV,Noun-Relative clause
+D3,krd,Kurdish (Central),Indo-European,Iranian,Eurasia,OV,Noun-Relative clause
+D3,thy,Kuuk Thaayorre,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Relative clause
+D3,kwz,Kwaza,Kwaza,Kwaza,South America,OV,Noun-Relative clause
+D3,mab,Maba,Maban,Maban,Africa,OV,Noun-Relative clause
+D3,mkj,Makasae,Greater West Bomberai,East Timor,Papunesia,OV,Noun-Relative clause
+D3,mnm,Manam,Austronesian,Oceanic,Papunesia,OV,Noun-Relative clause
+D3,mnd,Mandarin,Sino-Tibetan,Chinese,Eurasia,VO,Relative clause-Noun
+D3,myi,Mangarrayi,Mangarrayi-Maran,Mangarrayi,Australia,OV,Noun-Relative clause
+D3,maw,Maninka (Western),Mande,Western Mande,Africa,OV,Noun-Relative clause
+D3,msl,Masalit,Maban,Maban,Africa,OV,Noun-Relative clause
+D3,mno,Mono (in United States),Uto-Aztecan,Northern Uto-Aztecan,North America,OV,Noun-Relative clause
+D3,mot,Motuna,South Bougainville,South Bougainville,Papunesia,OV,Noun-Relative clause
+D3,bio,Nai,Kwomtari,Kwomtari,Papunesia,OV,Noun-Relative clause
+D3,nar,Nara (in Ethiopia),Eastern Sudanic,Nara,Africa,OV,Noun-Relative clause
+D3,nat,Natchez,Natchez,Natchez,North America,OV,Noun-Relative clause
+D3,naj,Neo-Aramaic (Arbel Jewish),Afro-Asiatic,Semitic,Eurasia,OV,Noun-Relative clause
+D3,nbd,Nubian (Dongolese),Eastern Sudanic,Nubian,Africa,OV,Noun-Relative clause
+D3,nku,Nubian (Kunuz),Eastern Sudanic,Nubian,Africa,OV,Noun-Relative clause
+D3,orh,Oromo (Harar),Afro-Asiatic,Lowland East Cushitic,Africa,OV,Noun-Relative clause
+D3,orw,Oromo (Waata),Afro-Asiatic,Lowland East Cushitic,Africa,OV,Noun-Relative clause
+D3,pno,Paiute (Northern),Uto-Aztecan,Northern Uto-Aztecan,North America,OV,Noun-Relative clause
+D3,psh,Pashto,Indo-European,Iranian,Eurasia,OV,Noun-Relative clause
+D3,ptt,Pattani,Sino-Tibetan,Bodic,Eurasia,OV,Noun-Relative clause
+D3,prs,Persian,Indo-European,Iranian,Eurasia,OV,Noun-Relative clause
+D3,pba,Pima Bajo,Uto-Aztecan,Tepiman,North America,OV,Noun-Relative clause
+D3,par,Päri,Eastern Sudanic,Western Nilotic,Africa,OV,Noun-Relative clause
+D3,run,Runga,Maban,Maban,Africa,OV,Noun-Relative clause
+D3,slb,Saliba (in Papua New Guinea),Austronesian,Oceanic,Papunesia,OV,Noun-Relative clause
+D3,sdw,Sandawe,Sandawe,Sandawe,Africa,OV,Noun-Relative clause
+D3,src,Sarcee,Na-Dene,Athapaskan,North America,OV,Noun-Relative clause
+D3,shb,Shabo,Shabo,Shabo,Africa,OV,Noun-Relative clause
+D3,skr,Sikaritai,Lakes Plain,East Tariku,Papunesia,OV,Noun-Relative clause
+D3,snh,Sinhala,Indo-European,Indic,Eurasia,OV,Noun-Relative clause
+D3,sro,Siroi,Trans-New Guinea,Rai Coast,Papunesia,OV,Noun-Relative clause
+D3,som,Somali,Afro-Asiatic,Lowland East Cushitic,Africa,OV,Noun-Relative clause
+D3,taj,Tajik,Indo-European,Iranian,Eurasia,OV,Noun-Relative clause
+D3,tak,Takia,Austronesian,Oceanic,Papunesia,OV,Noun-Relative clause
+D3,tls,Talysh (Southern),Indo-European,Iranian,Eurasia,OV,Noun-Relative clause
+D3,tpt,Tapieté,Tupian,Maweti-Guarani,South America,OV,Noun-Relative clause
+D3,tce,Tarahumara (Central),Uto-Aztecan,Tarahumaran,North America,OV,Noun-Relative clause
+D3,tar,Tariana,Arawakan,Japura-Colombia,South America,OV,Noun-Relative clause
+D3,taw,Tawala,Austronesian,Oceanic,Papunesia,OV,Noun-Relative clause
+D3,tny,Tenyer,Niger-Congo,Senufo,Africa,OV,Noun-Relative clause
+D3,trb,Teribe,Chibchan,Western Isthmic Chibchan,North America,OV,Noun-Relative clause
+D3,tbt,Tobati,Austronesian,Oceanic,Papunesia,OV,Noun-Relative clause
+D3,tbu,Tubu,Saharan,Western Saharan,Africa,OV,Noun-Relative clause
+D3,tnn,Tunen,Niger-Congo,Bantu,Africa,OV,Noun-Relative clause
+D3,tun,Tunica,Tunica,Tunica,North America,OV,Noun-Relative clause
+D3,tvl,Tuvaluan,Austronesian,Oceanic,Papunesia,OV,Noun-Relative clause
+D3,ung,Ungarinjin,Worrorran,Worrorran,Australia,OV,Noun-Relative clause
+D3,ute,Ute,Uto-Aztecan,Northern Uto-Aztecan,North America,OV,Noun-Relative clause
+D3,vaf,Vafsi,Indo-European,Iranian,Eurasia,OV,Noun-Relative clause
+D3,wah,Wahgi,Trans-New Guinea,Chimbu-Wahgi,Papunesia,OV,Noun-Relative clause
+D3,wak,Wakhi,Indo-European,Iranian,Eurasia,OV,Noun-Relative clause
+D3,wic,Wichita,Caddoan,Northern Caddoan,North America,OV,Noun-Relative clause
+D3,yaq,Yaqui,Uto-Aztecan,Cahita,North America,OV,Noun-Relative clause
+D3,yuc,Yuchi,Yuchi,Yuchi,North America,OV,Noun-Relative clause
+D3,yuk,Yukulta,Tangkic,Tangkic,Australia,OV,Noun-Relative clause
+D3,eme,Émérillon,Tupian,Maweti-Guarani,South America,OV,Noun-Relative clause
+D4,aar,Aari,Afro-Asiatic,South Omotic,Africa,OV,Noun-Adjective
+D4,abk,Abkhaz,Northwest Caucasian,Northwest Caucasian,Eurasia,OV,Noun-Adjective
+D4,abv,Abui,Greater West Bomberai,Alor-Pantar,Papunesia,OV,Noun-Adjective
+D4,adg,Adang,Greater West Bomberai,Alor-Pantar,Papunesia,OV,Noun-Adjective
+D4,ady,Adyghe (Abzakh),Northwest Caucasian,Northwest Caucasian,Eurasia,OV,Noun-Adjective
+D4,awi,Aekyom,Kamula-Elevala,Elevala,Papunesia,OV,Noun-Adjective
+D4,agc,Agta (Central),Austronesian,Greater Central Philippine,Papunesia,VO,Adjective-Noun
+D4,agd,Agta (Dupaningan),Austronesian,Greater Central Philippine,Papunesia,VO,Adjective-Noun
+D4,aja,Aja,Central Sudanic,Kresh,Africa,VO,Adjective-Noun
+D4,akh,Akha,Sino-Tibetan,Burmese-Lolo,Eurasia,OV,Noun-Adjective
+D4,als,Alsea,Oregon Coast,Alsea,North America,VO,Adjective-Noun
+D4,aly,Alyawarra,Pama-Nyungan,Central Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,amc,Amahuaca,Pano-Tacanan,Panoan,South America,OV,Noun-Adjective
+D4,amn,Amanab,Border,Border,Papunesia,OV,Noun-Adjective
+D4,ame,Amele,Trans-New Guinea,Mabuso,Papunesia,OV,Noun-Adjective
+D4,ami,Amis,Austronesian,East Formosan,Papunesia,VO,Adjective-Noun
+D4,amx,Anamuxra,Trans-New Guinea,Josephstaal,Papunesia,OV,Noun-Adjective
+D4,agm,Angami,Sino-Tibetan,Angami-Pochuri,Eurasia,OV,Noun-Adjective
+D4,ang,Anggor,Senagi,Senagi,Papunesia,OV,Noun-Adjective
+D4,agt,Anguthimri,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,ano,Anong,Sino-Tibetan,Nungish,Eurasia,OV,Noun-Adjective
+D4,ao,Ao,Sino-Tibetan,Central Naga,Eurasia,OV,Noun-Adjective
+D4,apl,Apalaí,Cariban,Cariban,South America,OV,Noun-Adjective
+D4,apt,Apatani,Sino-Tibetan,Tani,Eurasia,OV,Noun-Adjective
+D4,api,Apinayé,Macro-Ge,Je Setentrional,South America,OV,Noun-Adjective
+D4,abn,Arabana,Pama-Nyungan,Central Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,ana,Araona,Pano-Tacanan,Tacanan,South America,OV,Noun-Adjective
+D4,arp,Arapesh (Mountain),Torricelli,Kombio-Arapesh,Papunesia,VO,Adjective-Noun
+D4,abo,Arbore,Afro-Asiatic,Lowland East Cushitic,Africa,OV,Noun-Adjective
+D4,amp,Arrernte (Mparntwe),Pama-Nyungan,Central Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,asm,Asmat,Asmat-Kamrau Bay,Asmat-Kamrau Bay,Papunesia,OV,Noun-Adjective
+D4,atm,Atacameño,Kunza,Kunza,South America,OV,Noun-Adjective
+D4,awt,Awtuw,Sepik,Ram,Papunesia,OV,Noun-Adjective
+D4,awy,Awyi,Border,Border,Papunesia,OV,Noun-Adjective
+D4,bdm,Badimaya,Pama-Nyungan,Western Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,bdw,Baham,Greater West Bomberai,West Bomberai,Papunesia,OV,Noun-Adjective
+D4,bai,Bai,Sino-Tibetan,Macro-Bai,Eurasia,VO,Adjective-Noun
+D4,bak,Baka (in Cameroon),Niger-Congo,Ubangi,Africa,VO,Adjective-Noun
+D4,bka,Baka (in South Sudan),Central Sudanic,Bongo-Bagirmi,Africa,VO,Adjective-Noun
+D4,bam,Bambara,Mande,Western Mande,Africa,OV,Noun-Adjective
+D4,bgm,Bangime,Bangime,Bangime,Africa,OV,Noun-Adjective
+D4,brl,Baragaunle,Sino-Tibetan,Bodic,Eurasia,OV,Noun-Adjective
+D4,baa,Barai,Trans-New Guinea,Koiarian,Papunesia,OV,Noun-Adjective
+D4,bbu,Barambu,Niger-Congo,Ubangi,Africa,VO,Adjective-Noun
+D4,brp,Barupu,Skou,Warapu,Papunesia,OV,Noun-Adjective
+D4,bry,Baruya,Trans-New Guinea,Nuclear Angan,Papunesia,OV,Noun-Adjective
+D4,bsr,Basari,Niger-Congo,Tenda,Africa,OV,Noun-Adjective
+D4,bsq,Basque,Basque,Basque,Eurasia,OV,Noun-Adjective
+D4,baw,Bawm,Sino-Tibetan,Kuki-Chin,Eurasia,OV,Noun-Adjective
+D4,bco,Bella Coola,Salishan,Bella Coola,North America,VO,Adjective-Noun
+D4,zag,Beria,Saharan,Eastern Saharan,Africa,OV,Noun-Adjective
+D4,bln,Bilin,Afro-Asiatic,Central Cushitic,Africa,OV,Noun-Adjective
+D4,blx,Biloxi,Siouan,Ohio Valley Siouan,North America,OV,Noun-Adjective
+D4,bil,Bilua,Solomons East Papuan,Bilua,Papunesia,VO,Adjective-Noun
+D4,bin,Binandere,Trans-New Guinea,Binanderean,Papunesia,OV,Noun-Adjective
+D4,bii,Biri,Pama-Nyungan,Northern Pama-Nyungan,Australia,VO,Adjective-Noun
+D4,biu,Bisu,Sino-Tibetan,Burmese-Lolo,Eurasia,OV,Noun-Adjective
+D4,bla,Blackfoot,Algic,Algonquian,North America,VO,Adjective-Noun
+D4,bok,Boko,Mande,Eastern Mande,Africa,OV,Noun-Adjective
+D4,bon,Bongu,Trans-New Guinea,Rai Coast,Papunesia,OV,Noun-Adjective
+D4,bri,Bribri,Chibchan,Western Isthmic Chibchan,North America,OV,Noun-Adjective
+D4,bun,Buin,South Bougainville,South Bougainville,Papunesia,OV,Noun-Adjective
+D4,bul,Bulgarian,Indo-European,Slavic,Eurasia,VO,Adjective-Noun
+D4,ghr,Bunan,Sino-Tibetan,Bodic,Eurasia,OV,Noun-Adjective
+D4,brm,Burmese,Sino-Tibetan,Burmese-Lolo,Eurasia,OV,Noun-Adjective
+D4,bus,Busa,Mande,Eastern Mande,Africa,OV,Noun-Adjective
+D4,cak,Cakchiquel,Mayan,Mayan,North America,VO,Adjective-Noun
+D4,cnl,Canela,Macro-Ge,Je Setentrional,South America,OV,Noun-Adjective
+D4,cnt,Cantonese,Sino-Tibetan,Chinese,Eurasia,VO,Adjective-Noun
+D4,cde,Carib (De'kwana),Cariban,Cariban,South America,OV,Noun-Adjective
+D4,cas,Cashibo,Pano-Tacanan,Panoan,South America,OV,Noun-Adjective
+D4,ctw,Catawba,Siouan,Catawban,North America,OV,Noun-Adjective
+D4,cyv,Cayuvava,Cayuvava,Cayuvava,South America,VO,Adjective-Noun
+D4,chb,Chambri,Ramu-Lower Sepik,Lower Sepik,Papunesia,OV,Noun-Adjective
+D4,cha,Chamorro,Austronesian,Chamorro,Papunesia,VO,Adjective-Noun
+D4,chi,Chimariko,Hokan,Chimariko,North America,OV,Noun-Adjective
+D4,cmr,Chin (Mara),Sino-Tibetan,Kuki-Chin,Eurasia,OV,Noun-Adjective
+D4,cti,Chin (Tiddim),Sino-Tibetan,Kuki-Chin,Eurasia,OV,Noun-Adjective
+D4,ckl,Chinook (Lower),Penutian,Chinookan,North America,VO,Adjective-Noun
+D4,ctm,Chitimacha,Chitimacha,Chitimacha,North America,OV,Noun-Adjective
+D4,chx,Chontal (Huamelultec Oaxaca),Hokan,Tequistlatecan,North America,VO,Adjective-Noun
+D4,cmy,Chontal Maya,Mayan,Mayan,North America,VO,Adjective-Noun
+D4,cbo,Chácobo,Pano-Tacanan,Panoan,South America,OV,Noun-Adjective
+D4,cro,Crow,Siouan,Missouri River Siouan,North America,OV,Noun-Adjective
+D4,cui,Cuiba,Guahiban,Guahiban,South America,OV,Noun-Adjective
+D4,cup,Cupeño,Uto-Aztecan,Northern Uto-Aztecan,North America,OV,Noun-Adjective
+D4,cze,Czech,Indo-European,Slavic,Eurasia,VO,Adjective-Noun
+D4,dag,Daga,Trans-New Guinea,Dagan,Papunesia,OV,Noun-Adjective
+D4,dan,Dan,Mande,Eastern Mande,Africa,OV,Noun-Adjective
+D4,dsh,Danish,Indo-European,Germanic,Eurasia,VO,Adjective-Noun
+D4,dha,Dhaasanac,Afro-Asiatic,Lowland East Cushitic,Africa,OV,Noun-Adjective
+D4,dig,Digaro,Sino-Tibetan,Digaroan,Eurasia,OV,Noun-Adjective
+D4,dms,Dimasa,Sino-Tibetan,Brahmaputran,Eurasia,OV,Noun-Adjective
+D4,dim,Dime,Afro-Asiatic,South Omotic,Africa,OV,Noun-Adjective
+D4,diy,Diyari,Pama-Nyungan,Central Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,dji,Djingili,Mirndi,Djingili,Australia,OV,Noun-Adjective
+D4,dom,Domari,Indo-European,Indic,Eurasia,VO,Adjective-Noun
+D4,dds,Donno So,Dogon,Dogon,Africa,OV,Noun-Adjective
+D4,dum,Dumo,Skou,Western Skou,Papunesia,OV,Noun-Adjective
+D4,dun,Duna,Duna-Bogaya,Duna,Papunesia,OV,Noun-Adjective
+D4,dyi,Dyirbal,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,daw,Dâw,Nadahup,Nadahup,South America,OV,Noun-Adjective
+D4,edo,Edolo,Trans-New Guinea,Bosavi,Papunesia,OV,Noun-Adjective
+D4,emb,Emberá (Northern),Choco,Choco,South America,OV,Noun-Adjective
+D4,eng,English,Indo-European,Germanic,Eurasia,VO,Adjective-Noun
+D4,epe,Epena Pedee,Choco,Choco,South America,OV,Noun-Adjective
+D4,ese,Ese Ejja,Pano-Tacanan,Tacanan,South America,OV,Noun-Adjective
+D4,est,Estonian,Uralic,Finnic,Eurasia,VO,Adjective-Noun
+D4,fas,Fasu,Trans-New Guinea,Fasu,Papunesia,OV,Noun-Adjective
+D4,fin,Finnish,Uralic,Finnic,Eurasia,VO,Adjective-Noun
+D4,foe,Foe,Trans-New Guinea,Foe,Papunesia,OV,Noun-Adjective
+D4,ful,Fulniô,Fulniô,Fulniô,South America,OV,Noun-Adjective
+D4,fur,Fur,Fur,Fur,Africa,OV,Noun-Adjective
+D4,gar,Garo,Sino-Tibetan,Brahmaputran,Eurasia,OV,Noun-Adjective
+D4,gav,Gavião,Tupian,Monde,South America,OV,Noun-Adjective
+D4,gbs,Gbaya (Southwest),Niger-Congo,Gbaya-Manza-Ngbaka,Africa,VO,Adjective-Noun
+D4,gbb,Gbeya Bossangoa,Niger-Congo,Gbaya-Manza-Ngbaka,Africa,VO,Adjective-Noun
+D4,gok,Gokana,Niger-Congo,Ogonoid,Africa,VO,Adjective-Noun
+D4,gln,Golin,Trans-New Guinea,Chimbu-Wahgi,Papunesia,OV,Noun-Adjective
+D4,goo,Gooniyandi,Bunuban,Bunuban,Australia,OV,Noun-Adjective
+D4,gan,Great Andamanese,Great Andamanese,Great Andamanese,Eurasia,OV,Noun-Adjective
+D4,grk,Greek (Modern),Indo-European,Greek,Eurasia,VO,Adjective-Noun
+D4,grw,Greenlandic (West),Eskimo-Aleut,Eskimo,Eurasia,OV,Noun-Adjective
+D4,gud,Gude,Afro-Asiatic,Biu-Mandara,Africa,VO,Adjective-Noun
+D4,gug,Gugada,Pama-Nyungan,Western Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,guh,Guhu-Samane,Trans-New Guinea,Guhu-Samane,Papunesia,OV,Noun-Adjective
+D4,gmw,Gumawana,Austronesian,Oceanic,Papunesia,OV,Noun-Adjective
+D4,gnb,Gunbalang,Gunwinyguan,Marne,Australia,VO,Adjective-Noun
+D4,guu,Guugu Yimidhirr,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,gyc,Gyarong (Cogtse),Sino-Tibetan,Na-Qiangic,Eurasia,OV,Noun-Adjective
+D4,hai,Haida,Haida,Haida,North America,OV,Noun-Adjective
+D4,hlu,Halkomelem (Upriver),Salishan,Central Salish,North America,VO,Adjective-Noun
+D4,ham,Hamtai,Trans-New Guinea,Nuclear Angan,Papunesia,OV,Noun-Adjective
+D4,har,Haruai,Piawi,Piawi,Papunesia,OV,Noun-Adjective
+D4,hau,Hausa,Afro-Asiatic,West Chadic,Africa,VO,Adjective-Noun
+D4,hei,Heiltsuk,Wakashan,Northern Wakashan,North America,VO,Adjective-Noun
+D4,hid,Hidatsa,Siouan,Missouri River Siouan,North America,OV,Noun-Adjective
+D4,hix,Hixkaryana,Cariban,Cariban,South America,OV,Noun-Adjective
+D4,hma,Hmar,Sino-Tibetan,Kuki-Chin,Eurasia,OV,Noun-Adjective
+D4,hlp,Hualapai,Hokan,Yuman,North America,OV,Noun-Adjective
+D4,htc,Huastec,Mayan,Mayan,North America,VO,Adjective-Noun
+D4,hve,Huave (San Mateo del Mar),Huavean,Huavean,North America,VO,Adjective-Noun
+D4,hun,Hungarian,Uralic,Ugric,Eurasia,VO,Adjective-Noun
+D4,hpd,Hup,Nadahup,Nadahup,South America,OV,Noun-Adjective
+D4,isa,I'saka,Skou,Krisa,Papunesia,OV,Noun-Adjective
+D4,iaa,Iaai,Austronesian,Oceanic,Papunesia,VO,Adjective-Noun
+D4,ice,Icelandic,Indo-European,Germanic,Eurasia,VO,Adjective-Noun
+D4,idn,Iduna,Austronesian,Oceanic,Papunesia,OV,Noun-Adjective
+D4,ifu,Ifugao (Batad),Austronesian,Northern Luzon,Papunesia,VO,Adjective-Noun
+D4,ika,Ika,Chibchan,Arhuacic,South America,OV,Noun-Adjective
+D4,ilo,Ilocano,Austronesian,Northern Luzon,Papunesia,VO,Adjective-Noun
+D4,imo,Imonda,Border,Border,Papunesia,OV,Noun-Adjective
+D4,inn,Innamincka,Pama-Nyungan,Central Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,irx,Iranxe,Iranxe,Iranxe,South America,OV,Noun-Adjective
+D4,irq,Iraqw,Afro-Asiatic,Southern Cushitic,Africa,OV,Noun-Adjective
+D4,iwa,Iwaidja,Iwaidjan,Iwaidjan,Australia,VO,Adjective-Noun
+D4,jbt,Jabutí,Macro-Ge,Jabutí,South America,OV,Noun-Adjective
+D4,jad,Jad,Sino-Tibetan,Bodic,Eurasia,OV,Noun-Adjective
+D4,jak,Jakaltek,Mayan,Mayan,North America,VO,Adjective-Noun
+D4,jms,Jamsay,Dogon,Dogon,Africa,OV,Noun-Adjective
+D4,jrw,Jarawa (in Andamans),South Andamanese,South Andamanese,Eurasia,OV,Noun-Adjective
+D4,jng,Jingpho,Sino-Tibetan,Brahmaputran,Eurasia,OV,Noun-Adjective
+D4,jin,Jino,Sino-Tibetan,Burmese-Lolo,Eurasia,OV,Noun-Adjective
+D4,kng,Kaingang,Macro-Ge,Je Meridional,South America,OV,Noun-Adjective
+D4,krr,Kairiru,Austronesian,Oceanic,Papunesia,OV,Noun-Adjective
+D4,kae,Kaki Ae,Tate,Tate,Papunesia,OV,Noun-Adjective
+D4,klq,Kalam,Trans-New Guinea,Kalam-Kobon,Papunesia,OV,Noun-Adjective
+D4,kgu,Kalkatungu,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,kll,Kaluli,Trans-New Guinea,Bosavi,Papunesia,OV,Noun-Adjective
+D4,kma,Kamaiurá,Tupian,Maweti-Guarani,South America,OV,Noun-Adjective
+D4,kmz,Kamasau,Torricelli,Marienberg,Papunesia,OV,Noun-Adjective
+D4,kbo,Kambot,Keram,Ap Ma,Papunesia,OV,Noun-Adjective
+D4,kno,Kanoê,Kapixana,Kapixana,South America,OV,Noun-Adjective
+D4,knr,Kanuri,Saharan,Western Saharan,Africa,OV,Noun-Adjective
+D4,jva,Karajá,Macro-Ge,Karajá,South America,OV,Noun-Adjective
+D4,kaa,Karó (Arára),Tupian,Ramarama,South America,OV,Noun-Adjective
+D4,kas,Kashmiri,Indo-European,Indic,Eurasia,VO,Adjective-Noun
+D4,kyz,Kayabí,Tupian,Maweti-Guarani,South America,OV,Noun-Adjective
+D4,khd,Kham (Dege),Sino-Tibetan,Bodic,Eurasia,OV,Noun-Adjective
+D4,knz,Kham (Tibetan) (Nangchen),Sino-Tibetan,Bodic,Eurasia,OV,Noun-Adjective
+D4,klw,Kiliwa,Hokan,Yuman,North America,OV,Noun-Adjective
+D4,kie,Kire,Ramu-Lower Sepik,Ruboni,Papunesia,OV,Noun-Adjective
+D4,shp,Klikitat,Penutian,Sahaptian,North America,VO,Adjective-Noun
+D4,koa,Koasati,Muskogean,Muskogean,North America,OV,Noun-Adjective
+D4,kob,Kobon,Trans-New Guinea,Kalam-Kobon,Papunesia,OV,Noun-Adjective
+D4,kmo,Koiali (Mountain),Trans-New Guinea,Koiarian,Papunesia,OV,Noun-Adjective
+D4,kta,Koita,Trans-New Guinea,Koiarian,Papunesia,OV,Noun-Adjective
+D4,kok,Kokborok,Sino-Tibetan,Brahmaputran,Eurasia,OV,Noun-Adjective
+D4,kmb,Kombai,Trans-New Guinea,Ndeiram,Papunesia,OV,Noun-Adjective
+D4,kzy,Komi-Zyrian,Uralic,Permic,Eurasia,VO,Adjective-Noun
+D4,kse,Koyraboro Senni,Songhay,Songhay,Africa,OV,Noun-Adjective
+D4,kyn,Koyukon,Na-Dene,Athapaskan,North America,OV,Noun-Adjective
+D4,krh,Krahô,Macro-Ge,Je Setentrional,South America,OV,Noun-Adjective
+D4,kqq,Krenak,Macro-Ge,Aimore,South America,OV,Noun-Adjective
+D4,kre,Kresh,Central Sudanic,Kresh,Africa,VO,Adjective-Noun
+D4,knc,Kugu Nganhcara,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,kya,Kuku-Yalanji,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,kmn,Kuman,Trans-New Guinea,Chimbu-Wahgi,Papunesia,OV,Noun-Adjective
+D4,knm,Kunama,Kunama,Kunama,Africa,OV,Noun-Adjective
+D4,kmp,Kunimaipa,Trans-New Guinea,Core Goilalan,Papunesia,OV,Noun-Adjective
+D4,krd,Kurdish (Central),Indo-European,Iranian,Eurasia,OV,Noun-Adjective
+D4,thy,Kuuk Thaayorre,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,kuu,Kuuku Ya'u,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,kwk,Kwakw'ala,Wakashan,Northern Wakashan,North America,VO,Adjective-Noun
+D4,kwz,Kwaza,Kwaza,Kwaza,South America,OV,Noun-Adjective
+D4,kwb,Kwerba,Tor-Kwerba,Kwerba,Papunesia,OV,Noun-Adjective
+D4,kyk,Kyaka,Trans-New Guinea,Enga_Kewa-Huli,Papunesia,OV,Noun-Adjective
+D4,kgy,Kyirong,Sino-Tibetan,Bodic,Eurasia,OV,Noun-Adjective
+D4,lac,Lacandón,Mayan,Mayan,North America,VO,Adjective-Noun
+D4,lad,Ladakhi,Sino-Tibetan,Bodic,Eurasia,OV,Noun-Adjective
+D4,lkt,Lakhota,Siouan,Mississippi Valley Siouan,North America,OV,Noun-Adjective
+D4,lal,Lalo,Sino-Tibetan,Burmese-Lolo,Eurasia,OV,Noun-Adjective
+D4,lar,Laragia,Darwin Region,Laragiya,Australia,OV,Noun-Adjective
+D4,lat,Latvian,Indo-European,Baltic,Eurasia,VO,Adjective-Noun
+D4,lav,Lavukaleve,Solomons East Papuan,Lavukaleve,Papunesia,OV,Noun-Adjective
+D4,lep,Lepcha,Sino-Tibetan,Himalayish,Eurasia,OV,Noun-Adjective
+D4,lil,Lillooet,Salishan,Interior Salish,North America,VO,Adjective-Noun
+D4,lnd,Linda,Niger-Congo,Ubangi,Africa,VO,Adjective-Noun
+D4,lis,Lisu,Sino-Tibetan,Burmese-Lolo,Eurasia,OV,Noun-Adjective
+D4,lit,Lithuanian,Indo-European,Baltic,Eurasia,VO,Adjective-Noun
+D4,ara,Lokono,Arawakan,Antillean Arawakan,South America,VO,Adjective-Noun
+D4,lot,Lotha,Sino-Tibetan,Central Naga,Eurasia,OV,Noun-Adjective
+D4,ma,Ma,Niger-Congo,Ubangi,Africa,VO,Adjective-Noun
+D4,mab,Maba,Maban,Maban,Africa,OV,Noun-Adjective
+D4,mcd,Macedonian,Indo-European,Slavic,Eurasia,VO,Adjective-Noun
+D4,mac,Macushi,Cariban,Cariban,South America,OV,Noun-Adjective
+D4,mdm,Madimadi,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,VO,Adjective-Noun
+D4,msn,Maisin,Austronesian,Oceanic,Papunesia,OV,Noun-Adjective
+D4,maj,Majang,Eastern Sudanic,Majang,Africa,VO,Adjective-Noun
+D4,mkj,Makasae,Greater West Bomberai,East Timor,Papunesia,OV,Noun-Adjective
+D4,mlk,Malakmalak,Northern Daly,Northern Daly,Australia,OV,Noun-Adjective
+D4,mnm,Manam,Austronesian,Oceanic,Papunesia,OV,Noun-Adjective
+D4,mdn,Mandan,Siouan,Mandan,North America,OV,Noun-Adjective
+D4,mnd,Mandarin,Sino-Tibetan,Chinese,Eurasia,VO,Adjective-Noun
+D4,mkg,Mandinka (Gambian),Mande,Western Mande,Africa,OV,Noun-Adjective
+D4,myi,Mangarrayi,Mangarrayi-Maran,Mangarrayi,Australia,OV,Noun-Adjective
+D4,maw,Maninka (Western),Mande,Western Mande,Africa,OV,Noun-Adjective
+D4,man,Mano,Mande,Eastern Mande,Africa,OV,Noun-Adjective
+D4,mwb,Manobo (Western Bukidnon),Austronesian,Greater Central Philippine,Papunesia,VO,Adjective-Noun
+D4,map,Mapudungun,Araucanian,Araucanian,South America,VO,Adjective-Noun
+D4,mku,Maranungku,Western Daly,Wagaydy,Australia,OV,Noun-Adjective
+D4,mar,Maricopa,Hokan,Yuman,North America,OV,Noun-Adjective
+D4,mrr,Maringarr,Western Daly,Bringen,Australia,OV,Noun-Adjective
+D4,mrh,Marrithiyel,Western Daly,Bringen,Australia,OV,Noun-Adjective
+D4,mru,Maru,Sino-Tibetan,Burmese-Lolo,Eurasia,OV,Noun-Adjective
+D4,msl,Masalit,Maban,Maban,Africa,OV,Noun-Adjective
+D4,mts,Matis,Pano-Tacanan,Panoan,South America,OV,Noun-Adjective
+D4,mdl,Matngele,Eastern Daly,Eastern Daly,Australia,OV,Noun-Adjective
+D4,myr,Matsés,Pano-Tacanan,Panoan,South America,OV,Noun-Adjective
+D4,mka,Mauka,Mande,Western Mande,Africa,OV,Noun-Adjective
+D4,mau,Maung,Iwaidjan,Iwaidjan,Australia,VO,Adjective-Noun
+D4,myg,Mayogo,Niger-Congo,Ubangi,Africa,VO,Adjective-Noun
+D4,mdo,Mbodomo,Niger-Congo,Gbaya-Manza-Ngbaka,Africa,VO,Adjective-Noun
+D4,mek,Mekens,Tupian,Tupari,South America,OV,Noun-Adjective
+D4,mke,Mekeo,Austronesian,Oceanic,Papunesia,OV,Noun-Adjective
+D4,mde,Mende,Mande,Western Mande,Africa,OV,Noun-Adjective
+D4,mey,Menya,Trans-New Guinea,Nuclear Angan,Papunesia,OV,Noun-Adjective
+D4,mpt,Mian,Trans-New Guinea,Ok,Papunesia,OV,Noun-Adjective
+D4,mii,Miisiirii,Eastern Sudanic,Taman,Africa,OV,Noun-Adjective
+D4,mij,Miju,Sino-Tibetan,Kman-Meyor,Eurasia,OV,Noun-Adjective
+D4,mnv,Minaveha,Austronesian,Oceanic,Papunesia,OV,Noun-Adjective
+D4,mis,Miskito,Misumalpan,Misumalpan,North America,OV,Noun-Adjective
+D4,miz,Mizo,Sino-Tibetan,Kuki-Chin,Eurasia,OV,Noun-Adjective
+D4,mbo,Monumbo,Bogia,Bogia,Papunesia,OV,Noun-Adjective
+D4,moe,Mordvin (Erzya),Uralic,Mordvin,Eurasia,VO,Adjective-Noun
+D4,mtu,Motu,Austronesian,Oceanic,Papunesia,OV,Noun-Adjective
+D4,mot,Motuna,South Bougainville,South Bougainville,Papunesia,OV,Noun-Adjective
+D4,msc,Muisca,Chibchan,Chibcha-Duit,South America,OV,Noun-Adjective
+D4,mpa,Murrinh-Patha,Southern Daly,Murrinh-Patha,Australia,OV,Noun-Adjective
+D4,msq,Musqueam,Salishan,Central Salish,North America,VO,Adjective-Noun
+D4,mus,Mussau,Austronesian,Oceanic,Papunesia,VO,Adjective-Noun
+D4,nab,Nabak,Trans-New Guinea,Huon,Papunesia,OV,Noun-Adjective
+D4,nma,Naga (Mao),Sino-Tibetan,Angami-Pochuri,Eurasia,OV,Noun-Adjective
+D4,ngt,Naga (Tangkhul),Sino-Tibetan,Tangkhul-Maring,Eurasia,OV,Noun-Adjective
+D4,nze,Naga (Zeme),Sino-Tibetan,Zemeic,Eurasia,OV,Noun-Adjective
+D4,nam,Namia,Sepik,Yellow River,Papunesia,OV,Noun-Adjective
+D4,nnk,Nankina,Trans-New Guinea,Finisterre,Papunesia,OV,Noun-Adjective
+D4,nph,Nar-Phu,Sino-Tibetan,Bodic,Eurasia,OV,Noun-Adjective
+D4,nar,Nara (in Ethiopia),Eastern Sudanic,Nara,Africa,OV,Noun-Adjective
+D4,nat,Natchez,Natchez,Natchez,North America,OV,Noun-Adjective
+D4,nav,Navajo,Na-Dene,Athapaskan,North America,OV,Noun-Adjective
+D4,ndj,Ndjébbana,Mangrida,Ndjébbana,Australia,OV,Noun-Adjective
+D4,ndy,Ndyuka,other,Creoles and Pidgins,South America,VO,Adjective-Noun
+D4,nnd,Nend,Trans-New Guinea,Sogeram,Papunesia,OV,Noun-Adjective
+D4,naj,Neo-Aramaic (Arbel Jewish),Afro-Asiatic,Semitic,Eurasia,OV,Noun-Adjective
+D4,ntj,Ngaanyatjarra,Pama-Nyungan,Western Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,ngj,Ngadjumaja,Pama-Nyungan,Western Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,nkb,Ngalkbun,Gunwinyguan,Marne,Australia,OV,Noun-Adjective
+D4,ngg,Ngan'gityemerri,Southern Daly,Ngankikurungkurr,Australia,OV,Noun-Adjective
+D4,ngn,Ngandi,Gunwinyguan,Eastern Gunwinyguan,Australia,OV,Noun-Adjective
+D4,nbr,Ngäbere,Chibchan,Guaymiic,North America,OV,Noun-Adjective
+D4,nca,Nicobarese (Car),Austro-Asiatic,Nicobarese,Eurasia,VO,Adjective-Noun
+D4,nsg,Nisgha,Tsimshianic,Tsimshianic,North America,VO,Adjective-Noun
+D4,noc,Nocte,Sino-Tibetan,Brahmaputran,Eurasia,OV,Noun-Adjective
+D4,nor,Norwegian,Indo-European,Germanic,Eurasia,VO,Adjective-Noun
+D4,nbd,Nubian (Dongolese),Eastern Sudanic,Nubian,Africa,OV,Noun-Adjective
+D4,nku,Nubian (Kunuz),Eastern Sudanic,Nubian,Africa,OV,Noun-Adjective
+D4,yi,Nuosu,Sino-Tibetan,Burmese-Lolo,Eurasia,OV,Noun-Adjective
+D4,nus,Nusu,Sino-Tibetan,Burmese-Lolo,Eurasia,OV,Noun-Adjective
+D4,nyk,Nyamkad,Sino-Tibetan,Bodic,Eurasia,OV,Noun-Adjective
+D4,nyi,Nyimang,Eastern Sudanic,Nyimang,Africa,OV,Noun-Adjective
+D4,nza,Nzakara,Niger-Congo,Ubangi,Africa,VO,Adjective-Noun
+D4,ood,O'odham,Uto-Aztecan,Tepiman,North America,VO,Adjective-Noun
+D4,ocu,Ocuilteco,Oto-Manguean,Matlatzincan,North America,VO,Adjective-Noun
+D4,obg,Ogbronuagum,Niger-Congo,Central Delta,Africa,VO,Adjective-Noun
+D4,omh,Omaha,Siouan,Mississippi Valley Siouan,North America,OV,Noun-Adjective
+D4,ori,Orig,Kordofanian,Rashad,Africa,OV,Noun-Adjective
+D4,ork,Orok,Altaic,Tungusic,Eurasia,OV,Noun-Adjective
+D4,oro,Orokaiva,Trans-New Guinea,Binanderean,Papunesia,OV,Noun-Adjective
+D4,orh,Oromo (Harar),Afro-Asiatic,Lowland East Cushitic,Africa,OV,Noun-Adjective
+D4,orw,Oromo (Waata),Afro-Asiatic,Lowland East Cushitic,Africa,OV,Noun-Adjective
+D4,ory,Orya,Tor-Kwerba,Tor-Orya,Papunesia,OV,Noun-Adjective
+D4,osa,Osage,Siouan,Mississippi Valley Siouan,North America,OV,Noun-Adjective
+D4,otm,Otomí (Mezquital),Oto-Manguean,Otomian,North America,VO,Adjective-Noun
+D4,paa,Pa'a,Afro-Asiatic,West Chadic,Africa,VO,Adjective-Noun
+D4,pkn,Paakantyi,Pama-Nyungan,Central Pama-Nyungan,Australia,VO,Adjective-Noun
+D4,pal,Palauan,Austronesian,Palauan,Papunesia,VO,Adjective-Noun
+D4,prs,Persian,Indo-European,Iranian,Eurasia,OV,Noun-Adjective
+D4,pia,Piaroa,Sáliban,Maco-Piaroa,South America,OV,Noun-Adjective
+D4,pip,Pipil,Uto-Aztecan,Aztecan,North America,VO,Adjective-Noun
+D4,prh,Pirahã,Mura,Mura,South America,OV,Noun-Adjective
+D4,pir,Piro,Arawakan,Purus,South America,OV,Noun-Adjective
+D4,pit,Pitjantjatjara,Pama-Nyungan,Western Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,pol,Polish,Indo-European,Slavic,Eurasia,VO,Adjective-Noun
+D4,pun,Pungupungu,Wandjiginy,Wandjiginy,Australia,OV,Noun-Adjective
+D4,pae,Páez,Páezan,Páezan,South America,OV,Noun-Adjective
+D4,par,Päri,Eastern Sudanic,Western Nilotic,Africa,OV,Noun-Adjective
+D4,qui,Quileute,Chimakuan,Chimakuan,North America,VO,Adjective-Noun
+D4,ral,Ralte,Sino-Tibetan,Kuki-Chin,Eurasia,OV,Noun-Adjective
+D4,ram,Rama,Chibchan,Rama,North America,OV,Noun-Adjective
+D4,rao,Rao,Ramu-Lower Sepik,Rao,Papunesia,OV,Noun-Adjective
+D4,ras,Rashad,Kordofanian,Rashad,Africa,OV,Noun-Adjective
+D4,rwa,Rawa,Trans-New Guinea,Finisterre,Papunesia,OV,Noun-Adjective
+D4,raw,Rawang,Sino-Tibetan,Nungish,Eurasia,OV,Noun-Adjective
+D4,rwe,Romani (Welsh),Indo-European,Indic,Eurasia,VO,Adjective-Noun
+D4,rum,Rumu,Trans-New Guinea,Turama-Kikorian,Papunesia,OV,Noun-Adjective
+D4,run,Runga,Maban,Maban,Africa,OV,Noun-Adjective
+D4,rus,Russian,Indo-European,Slavic,Eurasia,VO,Adjective-Noun
+D4,sno,Saami (Northern),Uralic,Saami,Eurasia,VO,Adjective-Noun
+D4,slb,Saliba (in Papua New Guinea),Austronesian,Oceanic,Papunesia,OV,Noun-Adjective
+D4,syu,Salt-Yui,Trans-New Guinea,Chimbu-Wahgi,Papunesia,OV,Noun-Adjective
+D4,sdw,Sandawe,Sandawe,Sandawe,Africa,OV,Noun-Adjective
+D4,san,Sango,Niger-Congo,Ubangi,Africa,VO,Adjective-Noun
+D4,snm,Sanuma,Yanomam,Yanomam,South America,OV,Noun-Adjective
+D4,src,Sarcee,Na-Dene,Athapaskan,North America,OV,Noun-Adjective
+D4,sem,Sema,Sino-Tibetan,Angami-Pochuri,Eurasia,OV,Noun-Adjective
+D4,sme,Seme,Siamou,Siamou,Africa,OV,Noun-Adjective
+D4,smn,Seminole,Muskogean,Muskogean,North America,OV,Noun-Adjective
+D4,snt,Sentani,Sentanic,Sentanic,Papunesia,OV,Noun-Adjective
+D4,scr,Serbian-Croatian,Indo-European,Slavic,Eurasia,VO,Adjective-Noun
+D4,she,Sherpa,Sino-Tibetan,Bodic,Eurasia,OV,Noun-Adjective
+D4,shi,Shiriana,Yanomam,Yanomam,South America,OV,Noun-Adjective
+D4,smp,Shompen,Shompen,Shompen,Eurasia,VO,Adjective-Noun
+D4,sia,Siane,Trans-New Guinea,Siane-Yagaria,Papunesia,OV,Noun-Adjective
+D4,sir,Siar,Austronesian,Oceanic,Papunesia,VO,Adjective-Noun
+D4,skk,Sikkimese,Sino-Tibetan,Bodic,Eurasia,OV,Noun-Adjective
+D4,sil,Sila,Eastern Sudanic,Daju,Africa,OV,Noun-Adjective
+D4,sng,Sinaugoro,Austronesian,Oceanic,Papunesia,OV,Noun-Adjective
+D4,qum,Sipakapense,Mayan,Mayan,North America,VO,Adjective-Noun
+D4,srn,Sirionó,Tupian,Maweti-Guarani,South America,OV,Noun-Adjective
+D4,sro,Siroi,Trans-New Guinea,Rai Coast,Papunesia,OV,Noun-Adjective
+D4,siu,Siuslaw,Oregon Coast,Siuslawan,North America,VO,Adjective-Noun
+D4,sko,Skou,Skou,Western Skou,Papunesia,OV,Noun-Adjective
+D4,sla,Slave,Na-Dene,Athapaskan,North America,OV,Noun-Adjective
+D4,slo,Slovene,Indo-European,Slavic,Eurasia,VO,Adjective-Noun
+D4,som,Somali,Afro-Asiatic,Lowland East Cushitic,Africa,OV,Noun-Adjective
+D4,snn,Soninke,Mande,Western Mande,Africa,OV,Noun-Adjective
+D4,spi,Spitian,Sino-Tibetan,Bodic,Eurasia,OV,Noun-Adjective
+D4,squ,Squamish,Salishan,Central Salish,North America,VO,Adjective-Noun
+D4,sue,Suena,Trans-New Guinea,Binanderean,Papunesia,OV,Noun-Adjective
+D4,sup,Supyire,Niger-Congo,Senufo,Africa,OV,Noun-Adjective
+D4,swe,Swedish,Indo-European,Germanic,Eurasia,VO,Adjective-Noun
+D4,tba,Tabare,Trans-New Guinea,Chimbu-Wahgi,Papunesia,OV,Noun-Adjective
+D4,tbl,Tabla,Sentanic,Sentanic,Papunesia,OV,Noun-Adjective
+D4,taj,Tajik,Indo-European,Iranian,Eurasia,OV,Noun-Adjective
+D4,tkl,Takelma,Takelma,Takelma,North America,OV,Noun-Adjective
+D4,tak,Takia,Austronesian,Oceanic,Papunesia,OV,Noun-Adjective
+D4,tma,Tama,Eastern Sudanic,Taman,Africa,OV,Noun-Adjective
+D4,tnc,Tanacross,Na-Dene,Athapaskan,North America,OV,Noun-Adjective
+D4,tao,Tarao,Sino-Tibetan,Kuki-Chin,Eurasia,OV,Noun-Adjective
+D4,tau,Tauya,Trans-New Guinea,Rai Coast,Papunesia,OV,Noun-Adjective
+D4,taw,Tawala,Austronesian,Oceanic,Papunesia,OV,Noun-Adjective
+D4,tlf,Telefol,Trans-New Guinea,Ok,Papunesia,OV,Noun-Adjective
+D4,tny,Tenyer,Niger-Congo,Senufo,Africa,OV,Noun-Adjective
+D4,tee,Tepehua (Huehuetla),Totonacan,Totonacan,North America,VO,Adjective-Noun
+D4,tep,Tepehua (Tlachichilco),Totonacan,Totonacan,North America,VO,Adjective-Noun
+D4,trb,Teribe,Chibchan,Western Isthmic Chibchan,North America,OV,Noun-Adjective
+D4,tho,Thompson,Salishan,Interior Salish,North America,VO,Adjective-Noun
+D4,tdi,Tibetan (Dingri),Sino-Tibetan,Bodic,Eurasia,OV,Noun-Adjective
+D4,tdr,Tibetan (Drokpa),Sino-Tibetan,Bodic,Eurasia,OV,Noun-Adjective
+D4,tmo,Tibetan (Modern Literary),Sino-Tibetan,Bodic,Eurasia,OV,Noun-Adjective
+D4,tib,Tibetan (Standard Spoken),Sino-Tibetan,Bodic,Eurasia,OV,Noun-Adjective
+D4,tin,Tinrin,Austronesian,Oceanic,Papunesia,VO,Adjective-Noun
+D4,tiw,Tiwi,Tiwian,Tiwian,Australia,VO,Adjective-Noun
+D4,tob,Toba,Guaicuruan,Qom,South America,VO,Adjective-Noun
+D4,tbt,Tobati,Austronesian,Oceanic,Papunesia,OV,Noun-Adjective
+D4,ton,Tonkawa,Tonkawa,Tonkawa,North America,OV,Noun-Adjective
+D4,txj,Totonac (Xicotepec de Juárez),Totonacan,Totonacan,North America,VO,Adjective-Noun
+D4,tsi,Tsimshian (Coast),Tsimshianic,Tsimshianic,North America,VO,Adjective-Noun
+D4,tbu,Tubu,Saharan,Western Saharan,Africa,OV,Noun-Adjective
+D4,tnn,Tunen,Niger-Congo,Bantu,Africa,OV,Noun-Adjective
+D4,tun,Tunica,Tunica,Tunica,North America,OV,Noun-Adjective
+D4,tvl,Tuvaluan,Austronesian,Oceanic,Papunesia,OV,Noun-Adjective
+D4,ukr,Ukrainian,Indo-European,Slavic,Eurasia,VO,Adjective-Noun
+D4,una,Una,Trans-New Guinea,Mek,Papunesia,OV,Noun-Adjective
+D4,ung,Ungarinjin,Worrorran,Worrorran,Australia,OV,Noun-Adjective
+D4,uhi,Uradhi,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,urn,Urarina,Urarina,Urarina,South America,OV,Noun-Adjective
+D4,urk,Urubú-Kaapor,Tupian,Maweti-Guarani,South America,OV,Noun-Adjective
+D4,usa,Usan,Trans-New Guinea,North Adelbert,Papunesia,OV,Noun-Adjective
+D4,ute,Ute,Uto-Aztecan,Northern Uto-Aztecan,North America,OV,Noun-Adjective
+D4,vaf,Vafsi,Indo-European,Iranian,Eurasia,OV,Noun-Adjective
+D4,vai,Vai,Mande,Western Mande,Africa,OV,Noun-Adjective
+D4,wag,Wagiman,Wagiman,Wagiman,Australia,OV,Noun-Adjective
+D4,wah,Wahgi,Trans-New Guinea,Chimbu-Wahgi,Papunesia,OV,Noun-Adjective
+D4,wbn,Wambon,Trans-New Guinea,Dumut,Papunesia,OV,Noun-Adjective
+D4,wna,Wan,Mande,Eastern Mande,Africa,OV,Noun-Adjective
+D4,wap,Wappo,Wappo-Yukian,Wappo,North America,OV,Noun-Adjective
+D4,wra,Warao,Warao,Warao,South America,OV,Noun-Adjective
+D4,wsk,Waskia,Trans-New Guinea,Kowan,Papunesia,OV,Noun-Adjective
+D4,wed,Wedau,Austronesian,Oceanic,Papunesia,OV,Noun-Adjective
+D4,wem,Wembawemba,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,VO,Adjective-Noun
+D4,wic,Wichita,Caddoan,Northern Caddoan,North America,OV,Noun-Adjective
+D4,wmu,Wik Munkan,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,wn,Wik Ngathana,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,woi,Woisika,Greater West Bomberai,Alor-Pantar,Papunesia,OV,Noun-Adjective
+D4,wom,Womo,Skou,Serra Hills,Papunesia,OV,Noun-Adjective
+D4,xas,Xasonga,Mande,Western Mande,Africa,OV,Noun-Adjective
+D4,xer,Xerénte,Macro-Ge,Je Central,South America,OV,Noun-Adjective
+D4,xar,Xârâcùù,Austronesian,Oceanic,Papunesia,VO,Adjective-Noun
+D4,yal,Yale (Kosarek),Trans-New Guinea,Mek,Papunesia,OV,Noun-Adjective
+D4,yam,Yaminahua,Pano-Tacanan,Panoan,South America,OV,Noun-Adjective
+D4,yel,Yelî Dnye,Yele,Yele,Papunesia,OV,Noun-Adjective
+D4,yid,Yidiny,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Noun-Adjective
+D4,yng,Yingkarta,Pama-Nyungan,Western Pama-Nyungan,Australia,VO,Adjective-Noun
+D4,yok,Yokuts (Yaudanchi),Penutian,Yokuts,North America,VO,Adjective-Noun
+D4,yuc,Yuchi,Yuchi,Yuchi,North America,OV,Noun-Adjective
+D4,ycn,Yucuna,Arawakan,Japura-Colombia,South America,VO,Adjective-Noun
+D4,zan,Zande,Niger-Congo,Ubangi,Africa,VO,Adjective-Noun
+D4,zaz,Zazaki,Indo-European,Iranian,Eurasia,OV,Noun-Adjective
+D4,zch,Zoque (Chimalapa),Mixe-Zoque,Mixe-Zoque,North America,VO,Adjective-Noun
+D4,zqc,Zoque (Copainalá),Mixe-Zoque,Mixe-Zoque,North America,VO,Adjective-Noun
+D4,zun,Zuni,Zuni,Zuni,North America,OV,Noun-Adjective
+D4,rgc,rGyalrong (Caodeng),Sino-Tibetan,Na-Qiangic,Eurasia,OV,Noun-Adjective
+D4,eme,Émérillon,Tupian,Maweti-Guarani,South America,OV,Noun-Adjective
+D4,omi,Ömie,Trans-New Guinea,Koiarian,Papunesia,OV,Noun-Adjective
+D5,arw,Armenian (Western),Indo-European,Armenian,Eurasia,OV,Initial subordinator word
+D5,bsk,Bashkir,Altaic,Turkic,Eurasia,OV,Initial subordinator word
+D5,bho,Bhojpuri,Indo-European,Indic,Eurasia,OV,Initial subordinator word
+D5,bbw,Bininj Gun-Wok,Gunwinyguan,Marne,Australia,OV,Initial subordinator word
+D5,bud,Buduma,Afro-Asiatic,Biu-Mandara,Africa,VO,Final subordinator word
+D5,bnu,Bularnu,Pama-Nyungan,Western Pama-Nyungan,Australia,OV,Initial subordinator word
+D5,chk,Chukchi,Chukotko-Kamchatkan,Northern Chukotko-Kamchatkan,Eurasia,OV,Initial subordinator word
+D5,djp,Djapu,Pama-Nyungan,Western Pama-Nyungan,Australia,OV,Initial subordinator word
+D5,geo,Georgian,Kartvelian,Kartvelian,Eurasia,OV,Initial subordinator word
+D5,gjj,Guajajara,Tupian,Maweti-Guarani,South America,VO,Final subordinator word
+D5,guj,Gujarati,Indo-European,Indic,Eurasia,OV,Initial subordinator word
+D5,gmw,Gumawana,Austronesian,Oceanic,Papunesia,OV,Initial subordinator word
+D5,hin,Hindi,Indo-European,Indic,Eurasia,OV,Initial subordinator word
+D5,ite,Itelmen,Chukotko-Kamchatkan,Southern Chukotko-Kamchatkan,Eurasia,OV,Initial subordinator word
+D5,krr,Kairiru,Austronesian,Oceanic,Papunesia,OV,Initial subordinator word
+D5,kno,Kanoê,Kapixana,Kapixana,South America,OV,Initial subordinator word
+D5,khl,Khalaj,Altaic,Turkic,Eurasia,OV,Initial subordinator word
+D5,kty,Khanty,Uralic,Ugric,Eurasia,OV,Initial subordinator word
+D5,kry,Koryak,Chukotko-Kamchatkan,Northern Chukotko-Kamchatkan,Eurasia,OV,Initial subordinator word
+D5,kse,Koyraboro Senni,Songhay,Songhay,Africa,OV,Initial subordinator word
+D5,kya,Kuku-Yalanji,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Initial subordinator word
+D5,krd,Kurdish (Central),Indo-European,Iranian,Eurasia,OV,Initial subordinator word
+D5,thy,Kuuk Thaayorre,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Initial subordinator word
+D5,mag,Magar,Sino-Tibetan,Himalayish,Eurasia,OV,Initial subordinator word
+D5,mai,Maithili,Indo-European,Indic,Eurasia,OV,Initial subordinator word
+D5,mkg,Mandinka (Gambian),Mande,Western Mande,Africa,OV,Initial subordinator word
+D5,myi,Mangarrayi,Mangarrayi-Maran,Mangarrayi,Australia,OV,Initial subordinator word
+D5,man,Mano,Mande,Eastern Mande,Africa,OV,Initial subordinator word
+D5,mka,Mauka,Mande,Western Mande,Africa,OV,Initial subordinator word
+D5,mek,Mekens,Tupian,Tupari,South America,OV,Initial subordinator word
+D5,mde,Mende,Mande,Western Mande,Africa,OV,Initial subordinator word
+D5,mer,Meryam Mir,Eastern Trans-Fly,Eastern Trans-Fly,Papunesia,OV,Initial subordinator word
+D5,mog,Moghol,Altaic,Mongolic,Eurasia,OV,Initial subordinator word
+D5,nav,Navajo,Na-Dene,Athapaskan,North America,OV,Initial subordinator word
+D5,naj,Neo-Aramaic (Arbel Jewish),Afro-Asiatic,Semitic,Eurasia,OV,Initial subordinator word
+D5,nyi,Nyimang,Eastern Sudanic,Nyimang,Africa,OV,Initial subordinator word
+D5,orh,Oromo (Harar),Afro-Asiatic,Lowland East Cushitic,Africa,OV,Initial subordinator word
+D5,pan,Panjabi,Indo-European,Indic,Eurasia,OV,Initial subordinator word
+D5,psh,Pashto,Indo-European,Iranian,Eurasia,OV,Initial subordinator word
+D5,prs,Persian,Indo-European,Iranian,Eurasia,OV,Initial subordinator word
+D5,par,Päri,Eastern Sudanic,Western Nilotic,Africa,OV,Initial subordinator word
+D5,sdw,Sandawe,Sandawe,Sandawe,Africa,OV,Initial subordinator word
+D5,sar,Sare,Sepik,Sepik Hill,Papunesia,OV,Initial subordinator word
+D5,som,Somali,Afro-Asiatic,Lowland East Cushitic,Africa,OV,Initial subordinator word
+D5,srb,Sorbian,Indo-European,Slavic,Eurasia,OV,Initial subordinator word
+D5,tou,Southern Toussian,Niger-Congo,Tusia,Africa,OV,Initial subordinator word
+D5,sue,Suena,Trans-New Guinea,Binanderean,Papunesia,OV,Initial subordinator word
+D5,sup,Supyire,Niger-Congo,Senufo,Africa,OV,Initial subordinator word
+D5,sus,Susu,Mande,Western Mande,Africa,OV,Initial subordinator word
+D5,taj,Tajik,Indo-European,Iranian,Eurasia,OV,Initial subordinator word
+D5,tao,Tarao,Sino-Tibetan,Kuki-Chin,Eurasia,OV,Initial subordinator word
+D5,tvo,Tatar,Altaic,Turkic,Eurasia,OV,Initial subordinator word
+D5,tbt,Tobati,Austronesian,Oceanic,Papunesia,OV,Initial subordinator word
+D5,tlo,Tobelo,North Halmaheran,North Halmaheran,Papunesia,OV,Initial subordinator word
+D5,tnn,Tunen,Niger-Congo,Bantu,Africa,OV,Initial subordinator word
+D5,udi,Udi,Nakh-Daghestanian,Lezgic,Eurasia,OV,Initial subordinator word
+D5,ung,Ungarinjin,Worrorran,Worrorran,Australia,OV,Initial subordinator word
+D5,urd,Urdu,Indo-European,Indic,Eurasia,OV,Initial subordinator word
+D5,uzb,Uzbek,Altaic,Turkic,Eurasia,OV,Initial subordinator word
+D5,vai,Vai,Mande,Western Mande,Africa,OV,Initial subordinator word
+D5,wme,Wambule,Sino-Tibetan,Himalayish,Eurasia,OV,Initial subordinator word
+D5,wic,Wichita,Caddoan,Northern Caddoan,North America,OV,Initial subordinator word
+D5,xas,Xasonga,Mande,Western Mande,Africa,OV,Initial subordinator word
+D6,abu,Abun,Abun,Abun,Papunesia,VO,Final
+D6,adi,Adioukrou,Niger-Congo,Agneby,Africa,VO,Final
+D6,amq,Ambai,Austronesian,South Halmahera - West New Guinea,Papunesia,VO,Final
+D6,amo,Amo,Niger-Congo,Central Kainji,Africa,VO,Final
+D6,anj,Anejom,Austronesian,Oceanic,Papunesia,VO,Final
+D6,anc,Angas,Afro-Asiatic,West Chadic,Africa,VO,Final
+D6,anu,Anufo,Niger-Congo,Tano,Africa,VO,Final
+D6,api,Apinayé,Macro-Ge,Je Setentrional,South America,OV,Initial
+D6,asy,Arabic (Syrian),Afro-Asiatic,Semitic,Eurasia,VO,Final
+D6,aab,Arapesh (Abu),Torricelli,Kombio-Arapesh,Papunesia,VO,Final
+D6,arp,Arapesh (Mountain),Torricelli,Kombio-Arapesh,Papunesia,VO,Final
+D6,aro,Arosi,Austronesian,Oceanic,Papunesia,VO,Final
+D6,ata,Atayal,Austronesian,Atayalic,Papunesia,VO,Final
+D6,avk,Avikam,Niger-Congo,Avikam-Alladian,Africa,VO,Final
+D6,bab,Babungo,Niger-Congo,Wide Grassfields,Africa,VO,Final
+D6,bag,Bagirmi,Central Sudanic,Bongo-Bagirmi,Africa,VO,Final
+D6,bai,Bai,Sino-Tibetan,Macro-Bai,Eurasia,VO,Final
+D6,bnj,Bandjalang,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,OV,Initial
+D6,brp,Barupu,Skou,Warapu,Papunesia,OV,Initial
+D6,ber,Berta,Berta,Berta,Africa,VO,Final
+D6,bho,Bhojpuri,Indo-European,Indic,Eurasia,OV,Initial
+D6,bbw,Bininj Gun-Wok,Gunwinyguan,Marne,Australia,OV,Initial
+D6,bir,Birom,Niger-Congo,Benue-Congo Plateau,Africa,VO,Final
+D6,bgo,Bongo,Central Sudanic,Bongo-Bagirmi,Africa,VO,Final
+D6,bra,Brao,Austro-Asiatic,Bahnaric,Eurasia,VO,Final
+D6,bud,Buduma,Afro-Asiatic,Biu-Mandara,Africa,VO,Final
+D6,bnu,Bularnu,Pama-Nyungan,Western Pama-Nyungan,Australia,OV,Initial
+D6,bya,Byansi,Sino-Tibetan,Bodic,Eurasia,OV,Initial
+D6,cnl,Canela,Macro-Ge,Je Setentrional,South America,OV,Initial
+D6,cga,Chaga,Niger-Congo,Bantu,Africa,VO,Final
+D6,chw,Cham (Western),Austronesian,Malayo-Sumbawan,Eurasia,VO,Final
+D6,cso,Chatino (Sierra Occidental),Oto-Manguean,Zapotecan,North America,VO,Final
+D6,chr,Chrau,Austro-Asiatic,Bahnaric,Eurasia,VO,Final
+D6,drm,Darma,Sino-Tibetan,Bodic,Eurasia,OV,Initial
+D6,djp,Djapu,Pama-Nyungan,Western Pama-Nyungan,Australia,OV,Initial
+D6,dji,Djingili,Mirndi,Djingili,Australia,OV,Initial
+D6,don,Dong (Southern),Tai-Kadai,Kam-Tai,Eurasia,VO,Final
+D6,doy,Doyayo,Niger-Congo,Samba-Duru,Africa,VO,Final
+D6,duk,Duka,Niger-Congo,Central Kainji,Africa,VO,Final
+D6,ega,Ega,Niger-Congo,Ega,Africa,VO,Final
+D6,egn,Engenni,Niger-Congo,Edoid,Africa,VO,Final
+D6,ese,Ese Ejja,Pano-Tacanan,Tacanan,South America,OV,Initial
+D6,eud,Eudeve,Uto-Aztecan,Opata-Eudeve,North America,OV,Initial
+D6,ewe,Ewe,Niger-Congo,Gbe,Africa,VO,Final
+D6,fua,Fulfulde (Adamawa),Niger-Congo,Peul-Serer,Africa,VO,Final
+D6,fut,Futuna-Aniwa,Austronesian,Oceanic,Papunesia,VO,Final
+D6,fye,Fyem,Niger-Congo,Benue-Congo Plateau,Africa,VO,Final
+D6,gav,Gavião,Tupian,Monde,South America,OV,Initial
+D6,gbb,Gbeya Bossangoa,Niger-Congo,Gbaya-Manza-Ngbaka,Africa,VO,Final
+D6,gel,Gela,Austronesian,Oceanic,Papunesia,VO,Final
+D6,goe,Goemai,Afro-Asiatic,West Chadic,Africa,VO,Final
+D6,gud,Gude,Afro-Asiatic,Biu-Mandara,Africa,VO,Final
+D6,gul,Gula (in Central African Republic),Central Sudanic,Bongo-Bagirmi,Africa,VO,Final
+D6,guw,Gungbe,Niger-Congo,Gbe,Africa,VO,Final
+D6,hat,Hatam,Hatim-Mansim,Hatim-Mansim,Papunesia,VO,Final
+D6,hau,Hausa,Afro-Asiatic,West Chadic,Africa,VO,Final
+D6,hdi,Hdi,Afro-Asiatic,Biu-Mandara,Africa,VO,Final
+D6,hin,Hindi,Indo-European,Indic,Eurasia,OV,Initial
+D6,hop,Hopi,Uto-Aztecan,Northern Uto-Aztecan,North America,OV,Initial
+D6,ifm,Ifumu,Niger-Congo,Bantu,Africa,VO,Final
+D6,ige,Igede,Niger-Congo,Idomoid,Africa,VO,Final
+D6,ik,Ik,Eastern Sudanic,Kuliak,Africa,VO,Final
+D6,jar,Izere,Niger-Congo,Benue-Congo Plateau,Africa,VO,Final
+D6,izi,Izi,Niger-Congo,Igboid,Africa,VO,Final
+D6,jab,Jabêm,Austronesian,Oceanic,Papunesia,VO,Final
+D6,juk,Jukun,Niger-Congo,Jukunoid,Africa,VO,Final
+D6,kby,Kabiyé,Niger-Congo,Grusi,Africa,VO,Final
+D6,knk,Kanakuru,Afro-Asiatic,West Chadic,Africa,VO,Final
+D6,kar,Kara (in Central African Republic),Central Sudanic,Bongo-Bagirmi,Africa,VO,Final
+D6,kbw,Karen (Bwe),Sino-Tibetan,Karen,Eurasia,VO,Final
+D6,kpw,Karen (Pwo),Sino-Tibetan,Karen,Eurasia,VO,Final
+D6,ksg,Karen (Sgaw),Sino-Tibetan,Karen,Eurasia,VO,Final
+D6,kmj,Karimojong,Eastern Sudanic,Eastern Nilotic,Africa,VO,Final
+D6,ksm,Kasem,Niger-Congo,Grusi,Africa,VO,Final
+D6,kau,Kaulong,Austronesian,Oceanic,Papunesia,VO,Final
+D6,kyl,Kayah Li (Eastern),Sino-Tibetan,Karen,Eurasia,VO,Final
+D6,kyp,Kayapó,Macro-Ge,Je Setentrional,South America,OV,Initial
+D6,kel,Kele,Austronesian,Oceanic,Papunesia,VO,Final
+D6,ken,Kenga,Central Sudanic,Bongo-Bagirmi,Africa,VO,Final
+D6,ker,Kera,Afro-Asiatic,East Chadic,Africa,VO,Final
+D6,ksa,Keresan (Santa Ana),Keresan,Keresan,North America,OV,Initial
+D6,khm,Khmer,Austro-Asiatic,Khmer,Eurasia,VO,Final
+D6,kmu,Khmu',Austro-Asiatic,Khmuic,Eurasia,VO,Final
+D6,khn,Khün,Tai-Kadai,Kam-Tai,Eurasia,VO,Final
+D6,kil,Kiluba,Niger-Congo,Bantu,Africa,VO,Final
+D6,kio,Kiowa,Kiowa-Tanoan,Kiowa-Tanoan,North America,OV,Initial
+D6,kfe,Koromfe,Niger-Congo,Koromfe,Africa,VO,Final
+D6,kre,Kresh,Central Sudanic,Kresh,Africa,VO,Final
+D6,kya,Kuku-Yalanji,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Initial
+D6,kwn,Kwangali,Niger-Congo,Bantu,Africa,VO,Final
+D6,lac,Lacandón,Mayan,Mayan,North America,VO,Final
+D6,lag,Lagwan,Afro-Asiatic,Biu-Mandara,Africa,VO,Final
+D6,lmg,Lamang,Afro-Asiatic,Biu-Mandara,Africa,VO,Final
+D6,lao,Lao,Tai-Kadai,Kam-Tai,Eurasia,VO,Final
+D6,lel,Lele,Afro-Asiatic,East Chadic,Africa,VO,Final
+D6,len,Lenakel,Austronesian,Oceanic,Papunesia,VO,Final
+D6,lew,Lewo,Austronesian,Oceanic,Papunesia,VO,Final
+D6,lnd,Linda,Niger-Congo,Ubangi,Africa,VO,Final
+D6,ldo,Londo,Niger-Congo,Bantu,Africa,VO,Final
+D6,mae,Mae,Austronesian,Oceanic,Papunesia,VO,Final
+D6,maj,Majang,Eastern Sudanic,Majang,Africa,VO,Final
+D6,mnd,Mandarin,Sino-Tibetan,Chinese,Eurasia,VO,Final
+D6,mmb,Mangap-Mbula,Austronesian,Oceanic,Papunesia,VO,Final
+D6,mns,Mansi,Uralic,Ugric,Eurasia,OV,Initial
+D6,mny,Margany,Pama-Nyungan,Northern Pama-Nyungan,Australia,OV,Initial
+D6,mrg,Margi,Afro-Asiatic,Biu-Mandara,Africa,VO,Final
+D6,mas,Masa,Afro-Asiatic,Masa,Africa,VO,Final
+D6,max,Maxakalí,Macro-Ge,Maxakalian,South America,OV,Initial
+D6,may,Maybrat,Maybrat,Maybrat,Papunesia,VO,Final
+D6,mbr,Mbara,Afro-Asiatic,Biu-Mandara,Africa,VO,Final
+D6,mby,Mbay,Central Sudanic,Bongo-Bagirmi,Africa,VO,Final
+D6,mdo,Mbodomo,Niger-Congo,Gbaya-Manza-Ngbaka,Africa,VO,Final
+D6,mbm,Mbum,Niger-Congo,Mbumic,Africa,VO,Final
+D6,mee,Me'en,Eastern Sudanic,South Surmic,Africa,VO,Final
+D6,mea,Meyah,East Bird's Head,East Bird's Head,Papunesia,VO,Final
+D6,mie,Mien,Hmong-Mien,Mienic,Eurasia,VO,Final
+D6,hna,Mina,Afro-Asiatic,Biu-Mandara,Africa,VO,Final
+D6,mxj,Mixtec (Jicaltepec),Oto-Manguean,Mixtec,North America,VO,Final
+D6,mxp,Mixtec (Peñoles),Oto-Manguean,Mixtec,North America,VO,Final
+D6,mxy,Mixtec (Yosondúa),Oto-Manguean,Mixtec,North America,VO,Final
+D6,miy,Miya,Afro-Asiatic,West Chadic,Africa,VO,Final
+D6,mon,Mon,Austro-Asiatic,Monic,Eurasia,VO,Final
+D6,moo,Mooré,Niger-Congo,Oti-Volta,Africa,VO,Final
+D6,mpu,Mpur,Mpur,Mpur,Papunesia,VO,Final
+D6,aoj,Mufian,Torricelli,Kombio-Arapesh,Papunesia,VO,Final
+D6,mum,Mumuye,Niger-Congo,Mumuye-Yandang,Africa,VO,Final
+D6,mgk,Mungaka,Niger-Congo,Wide Grassfields,Africa,VO,Final
+D6,mup,Mupun,Afro-Asiatic,West Chadic,Africa,VO,Final
+D6,mgu,Musgu,Afro-Asiatic,Biu-Mandara,Africa,VO,Final
+D6,mus,Mussau,Austronesian,Oceanic,Papunesia,VO,Final
+D6,nan,Nandi,Eastern Sudanic,Eastern Nilotic,Africa,VO,Final
+D6,ncm,Ncàm,Niger-Congo,Oti-Volta,Africa,VO,Final
+D6,ndb,Ndebele,Niger-Congo,Bantu,Africa,VO,Final
+D6,nev,Nevome,Uto-Aztecan,Tepiman,North America,OV,Initial
+D6,nkb,Ngalkbun,Gunwinyguan,Marne,Australia,OV,Initial
+D6,ngm,Ngambay,Central Sudanic,Bongo-Bagirmi,Africa,VO,Final
+D6,ngn,Ngandi,Gunwinyguan,Eastern Gunwinyguan,Australia,OV,Initial
+D6,nbm,Ngbaka (Ma'bo),Niger-Congo,Ubangi,Africa,VO,Final
+D6,nsg,Nisgha,Tsimshianic,Tsimshianic,North America,VO,Final
+D6,nke,Nkem,Niger-Congo,Ekoid-Mbe,Africa,VO,Final
+D6,nkn,Nkonya,Niger-Congo,Tano,Africa,VO,Final
+D6,nko,Nkore-Kiga,Niger-Congo,Bantu,Africa,VO,Final
+D6,non,Noni,Niger-Congo,Beboid,Africa,VO,Final
+D6,noo,Noon,Niger-Congo,Cangin,Africa,VO,Final
+D6,nun,Nung (in Vietnam),Tai-Kadai,Kam-Tai,Eurasia,VO,Final
+D6,obg,Ogbronuagum,Niger-Congo,Central Delta,Africa,VO,Final
+D6,olo,Olo,Torricelli,Central Wapei,Papunesia,VO,Final
+D6,ong,Onge,South Andamanese,South Andamanese,Eurasia,OV,Initial
+D6,pan,Panjabi,Indo-European,Indic,Eurasia,OV,Initial
+D6,per,Pero,Afro-Asiatic,West Chadic,Africa,VO,Final
+D6,prs,Persian,Indo-European,Iranian,Eurasia,OV,Initial
+D6,pod,Podoko,Afro-Asiatic,Biu-Mandara,Africa,VO,Final
+D6,res,Resígaro,Arawakan,Japura-Colombia,South America,OV,Initial
+D6,ret,Retuarã,Tucanoan,Tucanoan,South America,OV,Initial
+D6,ron,Ron,Afro-Asiatic,West Chadic,Africa,VO,Final
+D6,sle,Samba Leko,Niger-Congo,Samba-Duru,Africa,VO,Final
+D6,san,Sango,Niger-Congo,Ubangi,Africa,VO,Final
+D6,sap,Sapuan,Austro-Asiatic,Bahnaric,Eurasia,VO,Final
+D6,sio,Sio,Austronesian,Oceanic,Papunesia,VO,Final
+D6,sla,Slave,Na-Dene,Athapaskan,North America,OV,Initial
+D6,so,So,Eastern Sudanic,Kuliak,Africa,VO,Final
+D6,sob,Sobei,Austronesian,Oceanic,Papunesia,VO,Final
+D6,sre,Sre,Austro-Asiatic,Bahnaric,Eurasia,VO,Final
+D6,sti,Stieng,Austro-Asiatic,Bahnaric,Eurasia,VO,Final
+D6,swt,Swati,Niger-Congo,Bantu,Africa,VO,Final
+D6,tac,Tacana,Pano-Tacanan,Tacanan,South America,OV,Initial
+D6,tne,Temne,Niger-Congo,Northern Mel,Africa,VO,Final
+D6,ter,Tera,Afro-Asiatic,Biu-Mandara,Africa,VO,Final
+D6,tet,Tetela,Niger-Congo,Bantu,Africa,VO,Final
+D6,ttn,Tetun,Austronesian,Central Malayo-Polynesian,Papunesia,VO,Final
+D6,tha,Thai,Tai-Kadai,Kam-Tai,Eurasia,VO,Final
+D6,tgk,Tigak,Austronesian,Oceanic,Papunesia,VO,Final
+D6,tiw,Tiwi,Tiwian,Tiwian,Australia,VO,Final
+D6,tri,Trique (Copala),Oto-Manguean,Trique,North America,VO,Final
+D6,tuk,Tukang Besi,Austronesian,Celebic,Papunesia,VO,Final
+D6,tna,Turkana,Eastern Sudanic,Eastern Nilotic,Africa,VO,Final
+D6,uld,Uldeme,Afro-Asiatic,Biu-Mandara,Africa,VO,Final
+D6,url,Urak Lawoi',Austronesian,Malayo-Sumbawan,Eurasia,VO,Final
+D6,urt,Urat,Torricelli,Urat,Papunesia,VO,Final
+D6,urd,Urdu,Indo-European,Indic,Eurasia,OV,Initial
+D6,vie,Vietnamese,Austro-Asiatic,Vietic,Eurasia,VO,Final
+D6,wwa,Waama,Niger-Congo,Oti-Volta,Africa,VO,Final
+D6,wal,Walman,Torricelli,West Palei,Papunesia,VO,Final
+D6,yaq,Yaqui,Uto-Aztecan,Cahita,North America,OV,Initial
+D6,yin,Yindjibarndi,Pama-Nyungan,Western Pama-Nyungan,Australia,VO,Final
+D6,yuk,Yukulta,Tangkic,Tangkic,Australia,OV,Initial
+D6,yul,Yulu,Central Sudanic,Bongo-Bagirmi,Africa,VO,Final
+D6,yuw,Yuwaalaraay,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,OV,Initial
+D6,zai,Zapotec (Isthmus),Oto-Manguean,Zapotecan,North America,VO,Final
+D6,zhn,Zhuang (Northern),Tai-Kadai,Kam-Tai,Eurasia,VO,Final
+D6,zul,Zulu,Niger-Congo,Bantu,Africa,VO,Final
+P1,aht,Ahtna,Na-Dene,Athapaskan,North America,In fricatives alone,
+P1,aea,Aleut (Eastern),Eskimo-Aleut,Aleut,North America,In fricatives alone,
+P1,amu,Amuesha,Arawakan,Yanesha',South America,In fricatives alone,
+P1,ao,Ao,Sino-Tibetan,Central Naga,Eurasia,In fricatives alone,
+P1,arm,Armenian (Eastern),Indo-European,Armenian,Eurasia,In fricatives alone,
+P1,ata,Atayal,Austronesian,Atayalic,Papunesia,In fricatives alone,
+P1,awp,Awa Pit,Barbacoan,Barbacoan,South America,In fricatives alone,
+P1,bai,Bai,Sino-Tibetan,Macro-Bai,Eurasia,In fricatives alone,
+P1,bee,Beembe,Niger-Congo,Bantu,Africa,In fricatives alone,
+P1,chq,Chinantec (Quiotepec),Oto-Manguean,Chinantecan,North America,In fricatives alone,
+P1,chp,Chipewyan,Na-Dene,Athapaskan,North America,In fricatives alone,
+P1,die,Diegueño (Mesa Grande),Hokan,Yuman,North America,In fricatives alone,
+P1,fye,Fyem,Niger-Congo,Benue-Congo Plateau,Africa,In fricatives alone,
+P1,gla,Gelao,Tai-Kadai,Kadai,Eurasia,In fricatives alone,
+P1,grw,Greenlandic (West),Eskimo-Aleut,Eskimo,Eurasia,In fricatives alone,
+P1,gua,Guaraní,Tupian,Maweti-Guarani,South America,In fricatives alone,
+P1,ite,Itelmen,Chukotko-Kamchatkan,Southern Chukotko-Kamchatkan,Eurasia,In fricatives alone,
+P1,ksg,Karen (Sgaw),Sino-Tibetan,Karen,Eurasia,In fricatives alone,
+P1,kwo,Kwoma,Sepik,Nukuma,Papunesia,In fricatives alone,
+P1,lkt,Lakhota,Siouan,Mississippi Valley Siouan,North America,In fricatives alone,
+P1,luv,Luvale,Niger-Congo,Bantu,Africa,In fricatives alone,
+P1,mnd,Mandarin,Sino-Tibetan,Chinese,Eurasia,In fricatives alone,
+P1,mme,Mari (Meadow),Uralic,Mari,Eurasia,In fricatives alone,
+P1,mzc,Mazatec (Chiquihuitlán),Oto-Manguean,Popolocan,North America,In fricatives alone,
+P1,mxm,Mixtec (Molinos),Oto-Manguean,Mixtec,North America,In fricatives alone,
+P1,nav,Navajo,Na-Dene,Athapaskan,North America,In fricatives alone,
+P1,niv,Nivkh,Nivkh,Nivkh,Eurasia,In fricatives alone,
+P1,poa,Po-Ai,Austronesian,Oceanic,Papunesia,In fricatives alone,
+P1,qco,Quechua (Cochabamba),Quechuan,Quechuan,South America,In fricatives alone,
+P1,svs,Savosavo,Solomons East Papuan,Savosavo,Papunesia,In fricatives alone,
+P1,sla,Slave,Na-Dene,Athapaskan,North America,In fricatives alone,
+P1,spa,Spanish,Indo-European,Romance,Eurasia,In fricatives alone,
+P1,tso,Tsou,Austronesian,Tsou,Papunesia,In fricatives alone,
+P1,umb,UMbundu,Niger-Congo,Bantu,Africa,In fricatives alone,
+P1,vie,Vietnamese,Austro-Asiatic,Vietic,Eurasia,In fricatives alone,
+P1,wuc,Wu,Sino-Tibetan,Chinese,Eurasia,In fricatives alone,
+P1,yus,Yupik (Siberian),Eskimo-Aleut,Eskimo,Eurasia,In fricatives alone,
+P1,zul,Zulu,Niger-Congo,Bantu,Africa,In fricatives alone,
+P2,adk,Andoke,Andoke,Andoke,South America,No nasals,
+P2,cub,Cubeo,Tucanoan,Tucanoan,South America,No nasals,
+P2,epe,Epena Pedee,Choco,Choco,South America,No nasals,
+P2,eya,Eyak,Na-Dene,Eyak,North America,No bilabials or nasals,
+P2,kng,Kaingang,Macro-Ge,Je Meridional,South America,No nasals,
+P2,kla,Klao,Niger-Congo,Kru,Africa,No nasals,
+P2,kpa,Kpan,Niger-Congo,Jukunoid,Africa,No nasals,
+P2,max,Maxakalí,Macro-Ge,Maxakalian,South America,No fricatives or nasals,
+P2,prh,Pirahã,Mura,Mura,South America,No nasals,
+P2,qui,Quileute,Chimakuan,Chimakuan,North America,No nasals,
+P2,rtk,Rotokas,North Bougainville,North Bougainville,Papunesia,No nasals,
+P2,bno,Waimaha,Tucanoan,Tucanoan,South America,No nasals,
